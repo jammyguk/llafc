@@ -1,5 +1,5 @@
 {
-    "updated": "2026-11-29 09:19:24 UTC",
+    "updated": "2026-11-29 17:12:36 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -10,7 +10,7 @@
                     "awayTeam": "Studs Junior U12",
                     "location": "Charnwood College LE11 4SQ",
                     "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
@@ -254,6 +254,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Reds",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Studs Junior U12",
+                    "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Beaumont Park U12 Jaguars",
@@ -612,35 +621,11 @@
             "fixtures": [
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Beaumont Park U12 Pumas",
-                    "awayTeam": "Coalville Town Ravens U12 Raptors",
-                    "location": "BEAUMONT LEYS SCHOOL",
-                    "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Blaby &amp; Whetstone U12 Rangers",
-                    "awayTeam": "Iannis FC U12",
-                    "location": "BLABY AND WHETSTONE YOUTH CLUB",
-                    "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Blaby &amp; Whetstone U12 Rangers",
                     "awayTeam": "Anstey Nomads U12 23's",
                     "location": "BLABY AND WHETSTONE YOUTH CLUB",
                     "competition": "U12 Div2 The Black Horse Aylestone",
                     "status": "Postponed"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Oadby Owls U12 Juniors",
-                    "awayTeam": "Mountsorrel Juniors U12 Shadowcats",
-                    "location": "Coombe Park Coombe Rise, Oadby, LE2 4TU",
-                    "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
                 },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
@@ -974,11 +959,38 @@
             "results": [
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Beaumont Park U12 Pumas",
+                    "score": "3 - 1",
+                    "homeScore": "3",
+                    "awayScore": "1",
+                    "awayTeam": "Coalville Town Ravens U12 Raptors",
+                    "division": "U12 Div2 The Black Horse Aylestone"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Blaby &amp; Whetstone U12 Rangers",
+                    "score": "1 - 3",
+                    "homeScore": "1",
+                    "awayScore": "3",
+                    "awayTeam": "Iannis FC U12",
+                    "division": "U12 Div2 The Black Horse Aylestone"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Blaby &amp; Whetstone U12 Rangers",
                     "score": "Postponed P - P",
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Anstey Nomads U12 23's",
+                    "division": "U12 Div2 The Black Horse Aylestone"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Oadby Owls U12 Juniors",
+                    "score": "2 - 1",
+                    "homeScore": "2",
+                    "awayScore": "1",
+                    "awayTeam": "Mountsorrel Juniors U12 Shadowcats",
                     "division": "U12 Div2 The Black Horse Aylestone"
                 },
                 {
@@ -1410,38 +1422,6 @@
             "name": "U12 Division 3",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Community Football Academy U12 Foxes",
-                    "awayTeam": "Harborough Town Juniors U12 Rangers",
-                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
-                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "East Goscote United U12 Boys",
-                    "awayTeam": "Wigston Willow U12 Panthers",
-                    "location": "WREAKE VALLEY ACADEMY",
-                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Ingles U12 Reds",
-                    "awayTeam": "Hinckley Town Juniors U12 Hurricanes",
-                    "location": "LITTLE HAW LANE PLAYING FIELDS",
-                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Royce Rangers U12 Raptors",
-                    "awayTeam": "Leicester Nirvana Juniors U12 Reds",
-                    "location": "ROYCE RANGERS FC",
-                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Leicester Nirvana Juniors U12 Reds",
                     "awayTeam": "Royce Rangers U12 Raptors",
@@ -1779,6 +1759,42 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Community Football Academy U12 Foxes",
+                    "score": "2 - 8 (HT 0-0)",
+                    "homeScore": "2",
+                    "awayScore": "8",
+                    "awayTeam": "Harborough Town Juniors U12 Rangers",
+                    "division": "U12 ESF26 - The Ultimate Tour Div 3"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "East Goscote United U12 Boys",
+                    "score": "0 - 2 (HT 0-1)",
+                    "homeScore": "0",
+                    "awayScore": "2",
+                    "awayTeam": "Wigston Willow U12 Panthers",
+                    "division": "U12 ESF26 - The Ultimate Tour Div 3"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Ingles U12 Reds",
+                    "score": "1 - 4",
+                    "homeScore": "1",
+                    "awayScore": "4",
+                    "awayTeam": "Hinckley Town Juniors U12 Hurricanes",
+                    "division": "U12 ESF26 - The Ultimate Tour Div 3"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Royce Rangers U12 Raptors",
+                    "score": "2 - 1",
+                    "homeScore": "2",
+                    "awayScore": "1",
+                    "awayTeam": "Leicester Nirvana Juniors U12 Reds",
+                    "division": "U12 ESF26 - The Ultimate Tour Div 3"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 14:00",
                     "homeTeam": "Harborough Town Juniors U12 Rangers",
@@ -2190,14 +2206,6 @@
             "name": "U12 Division 4",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Rothley Imps Junior U12 Warriors",
-                    "awayTeam": "Uppingham Town U12",
-                    "location": "ROTHLEY SPORTS &amp; SOCIAL CLUB",
-                    "competition": "Under 12 Division 4 Cotton Counselling",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "AFC Andrews U12 Foxes",
                     "awayTeam": "Whetstone Athletic U12 Panthers",
@@ -2535,6 +2543,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Rothley Imps Junior U12 Warriors",
+                    "score": "3 - 3 (HT 0-0)",
+                    "homeScore": "3",
+                    "awayScore": "3",
+                    "awayTeam": "Uppingham Town U12",
+                    "division": "Under 12 Division 4 Cotton Counselling"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 10:30",
                     "homeTeam": "AFC Andrews U12 Foxes",
@@ -2937,38 +2954,6 @@
             "name": "U12 Division 5",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Groby Juniors U12 Spartans",
-                    "awayTeam": "Anstey Nomads U12 Swifts",
-                    "location": "Groby Community College LE6 0FP",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Wigston Willow U12 Pumas",
-                    "awayTeam": "Lutterworth Athletic Youth U12 Thunder",
-                    "location": "WIGSTON ACADEMY",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Mowbray Rangers U12 Jaguars",
-                    "awayTeam": "Karma Leicester F.C. U12",
-                    "location": "MOWBRAY RANGERS FC",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Rothley Imps Junior U12 Raptors",
-                    "awayTeam": "Oadby Owls U12 Eagles",
-                    "location": "ROTHLEY SPORTS &amp; SOCIAL CLUB",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Anstey Nomads U12 Swifts",
                     "awayTeam": "Rothley Imps Junior U12 Raptors",
@@ -3275,6 +3260,42 @@
             ],
             "results": [
                 {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Mowbray Rangers U12 Jaguars",
+                    "score": "0 - 5",
+                    "homeScore": "0",
+                    "awayScore": "5",
+                    "awayTeam": "Karma Leicester F.C. U12",
+                    "division": "U12 Industrial Laundry Equipment Div 5"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Rothley Imps Junior U12 Raptors",
+                    "score": "3 - 2",
+                    "homeScore": "3",
+                    "awayScore": "2",
+                    "awayTeam": "Oadby Owls U12 Eagles",
+                    "division": "U12 Industrial Laundry Equipment Div 5"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Groby Juniors U12 Spartans",
+                    "score": "1 - 4",
+                    "homeScore": "1",
+                    "awayScore": "4",
+                    "awayTeam": "Anstey Nomads U12 Swifts",
+                    "division": "U12 Industrial Laundry Equipment Div 5"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Wigston Willow U12 Pumas",
+                    "score": "2 - 6",
+                    "homeScore": "2",
+                    "awayScore": "6",
+                    "awayTeam": "Lutterworth Athletic Youth U12 Thunder",
+                    "division": "U12 Industrial Laundry Equipment Div 5"
+                },
+                {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Harborough Town Juniors U12 2012",
                     "score": "4 - 3 (HT 2-2)",
@@ -3576,22 +3597,6 @@
         "u12-div6": {
             "name": "U12 Division 6",
             "fixtures": [
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Fleckney Athletic Junior U12 Foxes",
-                    "awayTeam": "Anstey Nomads U12 Reds",
-                    "location": "LODGE ROAD RECREATION GROUND",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Hinckley Town Juniors U12 Warriors",
-                    "awayTeam": "Borough Alliance Junior U12 Wolves",
-                    "location": "CLARENDON PARK",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": ""
-                },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Kibworth Town U12 Eagles",
@@ -3922,6 +3927,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Fleckney Athletic Junior U12 Foxes",
+                    "score": "0 - 3",
+                    "homeScore": "0",
+                    "awayScore": "3",
+                    "awayTeam": "Anstey Nomads U12 Reds",
+                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Hinckley Town Juniors U12 Warriors",
+                    "score": "2 - 0",
+                    "homeScore": "2",
+                    "awayScore": "0",
+                    "awayTeam": "Borough Alliance Junior U12 Wolves",
+                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 14:00",
                     "homeTeam": "Borough Alliance Junior U12 Wolves",
@@ -4297,14 +4320,6 @@
             "name": "U12 Division 7",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Queniborough Athletic Juniors FC U12",
-                    "awayTeam": "Whetstone Athletic U12 Tigers",
-                    "location": "REARSBY ROAD",
-                    "competition": "Under 12 Division 7",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Melton Foxes FC U12 Lions",
                     "awayTeam": "Stoke Golding U12 Dragons",
@@ -4578,6 +4593,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Queniborough Athletic Juniors FC U12",
+                    "score": "2 - 2",
+                    "homeScore": "2",
+                    "awayScore": "2",
+                    "awayTeam": "Whetstone Athletic U12 Tigers",
+                    "division": "Under 12 Division 7"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Community Football Academy U12 Shubaan",
@@ -4890,30 +4914,6 @@
             "name": "U12 Division 8",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Coalville Town Ravens U12 Rooks",
-                    "awayTeam": "Aylestone Park Youth U12 94",
-                    "location": "Scotland Playing Fields LE67 3SJ",
-                    "competition": "Under 12 Division 8",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Loughborough Lions AFC U12 Bronzes",
-                    "awayTeam": "Harborough Town Juniors U12 2016",
-                    "location": "Charnwood College LE11 4SQ",
-                    "competition": "Under 12 Division 8",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Mountsorrel Juniors U12 Tigers",
-                    "awayTeam": "FC Burbage U12 Jaguars",
-                    "location": "HALSTEAD ROAD PLAYING FIELDS",
-                    "competition": "Under 12 Division 8",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Aylestone Park Youth U12 94",
                     "awayTeam": "Quorn U12 Panthers",
@@ -5203,6 +5203,33 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Coalville Town Ravens U12 Rooks",
+                    "score": "1 - 2",
+                    "homeScore": "1",
+                    "awayScore": "2",
+                    "awayTeam": "Aylestone Park Youth U12 94",
+                    "division": "Under 12 Division 8"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Bronzes",
+                    "score": "5 - 1",
+                    "homeScore": "5",
+                    "awayScore": "1",
+                    "awayTeam": "Harborough Town Juniors U12 2016",
+                    "division": "Under 12 Division 8"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Mountsorrel Juniors U12 Tigers",
+                    "score": "4 - 0 (HT 4-0)",
+                    "homeScore": "4",
+                    "awayScore": "0",
+                    "awayTeam": "FC Burbage U12 Jaguars",
+                    "division": "Under 12 Division 8"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Harborough Town Juniors U12 2016",
@@ -5515,22 +5542,6 @@
             "name": "U12 Division 9",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Leicester St Andrews Junior U12 Corinthi",
-                    "awayTeam": "Loughborough Lions AFC U12 Yellows",
-                    "location": "ST ANDREWS SPORTS CLUB",
-                    "competition": "Under 12 Division 9",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Anstey Nomads U12 22's",
-                    "awayTeam": "Stoke Golding U12 Swords",
-                    "location": "BEAUMONT PARK",
-                    "competition": "Under 12 Division 9",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "AFC Andrews U12 Ants",
                     "awayTeam": "Asfordby U12 Foxes",
@@ -5812,6 +5823,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Anstey Nomads U12 22's",
+                    "score": "1 - 6",
+                    "homeScore": "1",
+                    "awayScore": "6",
+                    "awayTeam": "Stoke Golding U12 Swords",
+                    "division": "Under 12 Division 9"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Leicester St Andrews Junior U12 Corinthi",
+                    "score": "1 - 5",
+                    "homeScore": "1",
+                    "awayScore": "5",
+                    "awayTeam": "Loughborough Lions AFC U12 Yellows",
+                    "division": "Under 12 Division 9"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 10:30",
                     "homeTeam": "AFC Andrews U12 Ants",
@@ -6673,14 +6702,6 @@
             "name": "U12 Division 11",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Shepshed Dynamo Youth &amp; Junior U12 Viper",
-                    "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
-                    "location": "IVESHEAD SCHOOL",
-                    "competition": "Under 12 Division 11",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Coalville Town Ravens U12 Ruffs",
                     "awayTeam": "Hathern Juniors U12 Falcons",
@@ -6922,6 +6943,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Shepshed Dynamo Youth &amp; Junior U12 Viper",
+                    "score": "1 - 0 (HT 0-0)",
+                    "homeScore": "1",
+                    "awayScore": "0",
+                    "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
+                    "division": "Under 12 Division 11"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Royce Rangers U12 Raiders",
@@ -7169,14 +7199,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Leicester Nirvana Juniors U12 Greens",
-                    "awayTeam": "Anstey Nomads U12 47's",
-                    "location": "HAMILTON PARK",
-                    "competition": "Under 12 Division 12",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Borough Alliance Junior U12 Pumas",
                     "awayTeam": "AFC Barwell U12 Raptors",
@@ -7386,6 +7408,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Leicester Nirvana Juniors U12 Greens",
+                    "score": "1 - 1 (HT 0-0)",
+                    "homeScore": "1",
+                    "awayScore": "1",
+                    "awayTeam": "Anstey Nomads U12 47's",
+                    "division": "Under 12 Division 12"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Anstey Nomads U12 47's",
@@ -7652,22 +7683,6 @@
         "u12-div13": {
             "name": "U12 Division 13",
             "fixtures": [
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Beaumont Town 2012 U12 Pumas",
-                    "awayTeam": "Loughborough Lions AFC U12 Silvers",
-                    "location": "MOWMACRE SPORTS GROUND",
-                    "competition": "Under 12 Division 13",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Karma Leicester F.C. U12 Blue",
-                    "awayTeam": "Glenfield United FC U12 Foxes",
-                    "location": "THE GROVE COMMUNITY HUB",
-                    "competition": "Under 12 Division 13",
-                    "status": ""
-                },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Glenfield United FC U12 Foxes",
@@ -7942,6 +7957,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Beaumont Town 2012 U12 Pumas",
+                    "score": "6 - 0",
+                    "homeScore": "6",
+                    "awayScore": "0",
+                    "awayTeam": "Loughborough Lions AFC U12 Silvers",
+                    "division": "Under 12 Division 13"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Karma Leicester F.C. U12 Blue",
+                    "score": "1 - 2",
+                    "homeScore": "1",
+                    "awayScore": "2",
+                    "awayTeam": "Glenfield United FC U12 Foxes",
+                    "division": "Under 12 Division 13"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Amanah All Stars U12 Amanah All Stars",
@@ -8254,22 +8287,6 @@
             "name": "U12 Division 14",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Harborough Town Juniors U12 2022",
-                    "awayTeam": "Riverside United Junior U12 Seahawks",
-                    "location": "Harborough Town FC LE16 9HF",
-                    "competition": "Under 12 Division 14",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Oadby Owls U12 Falcons",
-                    "awayTeam": "Quorn U12 Wildcats",
-                    "location": "Beauchamp College 3G LE2 5TP",
-                    "competition": "Under 12 Division 14",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Narborough Foxes U12",
                     "awayTeam": "Oadby Owls U12 Falcons",
@@ -8511,6 +8528,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Harborough Town Juniors U12 2022",
+                    "score": "7 - 0",
+                    "homeScore": "7",
+                    "awayScore": "0",
+                    "awayTeam": "Riverside United Junior U12 Seahawks",
+                    "division": "Under 12 Division 14"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Oadby Owls U12 Falcons",
+                    "score": "9 - 0 (HT 1-0)",
+                    "homeScore": "9",
+                    "awayScore": "0",
+                    "awayTeam": "Quorn U12 Wildcats",
+                    "division": "Under 12 Division 14"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Sileby Juniors U12 Stingrays",
@@ -8778,14 +8813,6 @@
             "name": "U13 Division 1",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "East Goscote United U13 Boys",
-                    "awayTeam": "Anstey Nomads U13 Reds",
-                    "location": "Cedars academy 3G Wanlip Lane Birstall LE4 4GH",
-                    "competition": "Under 13 Div 1D&amp;J Mobile Catering Ltd",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 12:30",
                     "homeTeam": "Coalville Town Ravens U13 Ravens",
                     "awayTeam": "East Goscote United U13 Boys",
@@ -9003,6 +9030,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "East Goscote United U13 Boys",
+                    "score": "1 - 4",
+                    "homeScore": "1",
+                    "awayScore": "4",
+                    "awayTeam": "Anstey Nomads U13 Reds",
+                    "division": "Under 13 Div 1D&amp;J Mobile Catering Ltd"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Aylestone Park Youth U13 94",
@@ -9270,22 +9306,6 @@
             "name": "U13 Division 2",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Beaumont Park U13 Lions",
-                    "awayTeam": "Blaby &amp; Whetstone U13 Blues",
-                    "location": "BEAUMONT LEYS SCHOOL",
-                    "competition": "U13s Norths of Leicester Div 2",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Community Football Academy U13 Kickstart",
-                    "awayTeam": "Dunton &amp; Broughton United Jnrs U13 Puma",
-                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
-                    "competition": "U13s Norths of Leicester Div 2",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Corby Kingswood U13 Vikings",
                     "awayTeam": "Community Football Academy U13 Kickstart",
@@ -9527,6 +9547,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Beaumont Park U13 Lions",
+                    "score": "0 - 3",
+                    "homeScore": "0",
+                    "awayScore": "3",
+                    "awayTeam": "Blaby &amp; Whetstone U13 Blues",
+                    "division": "U13s Norths of Leicester Div 2"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Community Football Academy U13 Kickstart",
+                    "score": "3 - 6 (HT 1-3)",
+                    "homeScore": "3",
+                    "awayScore": "6",
+                    "awayTeam": "Dunton &amp; Broughton United Jnrs U13 Puma",
+                    "division": "U13s Norths of Leicester Div 2"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Beaumont Park U13 Lions",
@@ -9797,7 +9835,7 @@
                     "awayTeam": "Market Bosworth Town Juniors U13 Knights",
                     "location": "AYLESTONE PARK",
                     "competition": "U13s MG Digital Div 3",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
@@ -10075,6 +10113,15 @@
                     "division": "U13s MG Digital Div 3"
                 },
                 {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Aylestone Park Youth U13 Youth",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Market Bosworth Town Juniors U13 Knights",
+                    "division": "U13s MG Digital Div 3"
+                },
+                {
                     "fixtureDateTime": "22\/11\/26 10:30",
                     "homeTeam": "Allexton &amp; New Parks Junior U13 Hawks",
                     "score": "3 - 1",
@@ -10331,22 +10378,6 @@
         "u13-div4": {
             "name": "U13 Division 4",
             "fixtures": [
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Coalville Town Ravens U13 Spartans",
-                    "awayTeam": "FC Burbage U13 Panthers",
-                    "location": "THE NEWBRIDGE SCHOOL",
-                    "competition": "Under 13 Division 4",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Kibworth Town U13 Cobras",
-                    "awayTeam": "AFC Andrews U13 Cobras",
-                    "location": "KIBWORTH MEAD ACADEMY",
-                    "competition": "Under 13 Division 4",
-                    "status": ""
-                },
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Loughborough Lions AFC U13 Reds",
@@ -10631,6 +10662,24 @@
             "results": [
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Coalville Town Ravens U13 Spartans",
+                    "score": "1 - 4 (HT 1-2)",
+                    "homeScore": "1",
+                    "awayScore": "4",
+                    "awayTeam": "FC Burbage U13 Panthers",
+                    "division": "Under 13 Division 4"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Kibworth Town U13 Cobras",
+                    "score": "0 - 1",
+                    "homeScore": "0",
+                    "awayScore": "1",
+                    "awayTeam": "AFC Andrews U13 Cobras",
+                    "division": "Under 13 Division 4"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Loughborough Lions AFC U13 Reds",
                     "score": "Postponed P - P",
                     "homeScore": "Postponed P",
@@ -10905,14 +10954,6 @@
             "name": "U13 Division 5",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Thurlaston Magpies Junior U13 Magpies",
-                    "awayTeam": "Kirby Muxloe U13 Knights",
-                    "location": "THURLASTON FOOTBALL CLUB",
-                    "competition": "Under 13 Division 5",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Studs Junior U13",
                     "awayTeam": "Thurlaston Magpies Junior U13 Magpies",
@@ -11170,6 +11211,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Thurlaston Magpies Junior U13 Magpies",
+                    "score": "4 - 5",
+                    "homeScore": "4",
+                    "awayScore": "5",
+                    "awayTeam": "Kirby Muxloe U13 Knights",
+                    "division": "Under 13 Division 5"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Birstall United U13 Foxes",
@@ -11492,14 +11542,6 @@
             "fixtures": [
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Dunton &amp; Broughton United Jnrs U13 Panth",
-                    "awayTeam": "Mowbray Rangers U13 Lions",
-                    "location": "BROUGHTON ASTLEY LEISURE CENTRE",
-                    "competition": "Under 13 Division 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Loughborough Dynamo Junior U13 Ambers",
                     "awayTeam": "Oadby Owls U13 Greys",
                     "location": "NANPANTAN SPORTS GROUND",
@@ -11788,6 +11830,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Dunton &amp; Broughton United Jnrs U13 Panth",
+                    "score": "1 - 5 (HT 0-3)",
+                    "homeScore": "1",
+                    "awayScore": "5",
+                    "awayTeam": "Mowbray Rangers U13 Lions",
+                    "division": "Under 13 Division 6"
+                },
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Loughborough Dynamo Junior U13 Ambers",
@@ -12162,30 +12213,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Anstey Nomads U13 Swift Boys",
-                    "awayTeam": "GNG Juniors U13 Tigers",
-                    "location": "BEAUMONT PARK",
-                    "competition": "Under 13 Division 7",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Community Football Academy U13 Shubaan",
-                    "awayTeam": "Coalville Town Ravens U13 Robins",
-                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
-                    "competition": "Under 13 Division 7",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Kegworth Imps U13",
-                    "awayTeam": "Hinckley AFC U13 Phoenix",
-                    "location": "Kegworth Imps JFC LE12 5HD",
-                    "competition": "Under 13 Division 7",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "GNG Juniors U13 Tigers",
                     "awayTeam": "Kegworth Imps U13",
@@ -12411,6 +12438,33 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Anstey Nomads U13 Swift Boys",
+                    "score": "4 - 1 (HT 3-0)",
+                    "homeScore": "4",
+                    "awayScore": "1",
+                    "awayTeam": "GNG Juniors U13 Tigers",
+                    "division": "Under 13 Division 7"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Community Football Academy U13 Shubaan",
+                    "score": "3 - 2",
+                    "homeScore": "3",
+                    "awayScore": "2",
+                    "awayTeam": "Coalville Town Ravens U13 Robins",
+                    "division": "Under 13 Division 7"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Kegworth Imps U13",
+                    "score": "1 - 0",
+                    "homeScore": "1",
+                    "awayScore": "0",
+                    "awayTeam": "Hinckley AFC U13 Phoenix",
+                    "division": "Under 13 Division 7"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Melton Foxes FC U13 Foxes",
@@ -12751,14 +12805,6 @@
             "fixtures": [
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Anstey Nomads U13 47's",
-                    "awayTeam": "Loughborough Phoenix FC U13 Juniors",
-                    "location": "ANSTEY NOMADS FC",
-                    "competition": "Under 13 Division 8",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Croft Juniors 2013 U13 Diamonds",
                     "awayTeam": "Asfordby U13 Tigers",
                     "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
@@ -12772,14 +12818,6 @@
                     "location": "Towels Field LE12 5TD",
                     "competition": "Under 13 Division 8",
                     "status": "Postponed"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Groby Juniors U13 Spartans",
-                    "awayTeam": "Hinckley Borough FC U13 Colts",
-                    "location": "BROOKVALE GROBY LEARNING CAMPUS",
-                    "competition": "Under 13 Division 8",
-                    "status": ""
                 },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
@@ -13127,6 +13165,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Groby Juniors U13 Spartans",
+                    "score": "3 - 2 (HT 1-0)",
+                    "homeScore": "3",
+                    "awayScore": "2",
+                    "awayTeam": "Hinckley Borough FC U13 Colts",
+                    "division": "Under 13 Division 8"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Anstey Nomads U13 47's",
+                    "score": "0 - 9",
+                    "homeScore": "0",
+                    "awayScore": "9",
+                    "awayTeam": "Loughborough Phoenix FC U13 Juniors",
+                    "division": "Under 13 Division 8"
+                },
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Croft Juniors 2013 U13 Diamonds",
@@ -13529,30 +13585,6 @@
             "name": "U13 Division 9",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Thompsons United U13 Blazes",
-                    "awayTeam": "Glen Villa Juniors U13",
-                    "location": "ULLESTHORPE PLAYING FIELD",
-                    "competition": "Under 13 Division 9",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Wigston Willow U13 Typhoons",
-                    "awayTeam": "Harborough Town Juniors U13 2012",
-                    "location": "WIGSTON ACADEMY",
-                    "competition": "Under 13 Division 9",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Oadby Owls U13 Falcons",
-                    "awayTeam": "Thurlaston Magpies Junior U13 Eagles",
-                    "location": "Beauchamp College 3G LE2 5TP",
-                    "competition": "Under 13 Division 9",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Desford FC U13 Blues",
                     "awayTeam": "Melton Foxes FC U13 United",
@@ -13914,6 +13946,33 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Oadby Owls U13 Falcons",
+                    "score": "1 - 4",
+                    "homeScore": "1",
+                    "awayScore": "4",
+                    "awayTeam": "Thurlaston Magpies Junior U13 Eagles",
+                    "division": "Under 13 Division 9"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Thompsons United U13 Blazes",
+                    "score": "6 - 5",
+                    "homeScore": "6",
+                    "awayScore": "5",
+                    "awayTeam": "Glen Villa Juniors U13",
+                    "division": "Under 13 Division 9"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Wigston Willow U13 Typhoons",
+                    "score": "4 - 2 (HT 2-2)",
+                    "homeScore": "4",
+                    "awayScore": "2",
+                    "awayTeam": "Harborough Town Juniors U13 2012",
+                    "division": "Under 13 Division 9"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Narborough Foxes U13 Orange",
@@ -14307,30 +14366,6 @@
             "name": "U13 Division 10",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Friar Lane &amp; Epworth Juniors &amp; Youth U13",
-                    "awayTeam": "Narborough Foxes U13 Blues",
-                    "location": "Aylestone Recreation Ground LE2 6LU",
-                    "competition": "Under 13 Division 10",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Shepshed Dynamo Youth &amp; Junior U13 Viper",
-                    "awayTeam": "Wigston Youth U13",
-                    "location": "IVESHEAD SCHOOL",
-                    "competition": "Under 13 Division 10",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Narborough Foxes U13 White",
-                    "awayTeam": "Wigston Willow U13 Jaguars",
-                    "location": "BROCKINGTON COLLEGE",
-                    "competition": "Under 13 Division 10",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Coalville Town Ravens U13 Roosters",
                     "awayTeam": "Fleckney Athletic Junior U13 Foxes",
@@ -14628,6 +14663,33 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Narborough Foxes U13 White",
+                    "score": "2 - 1",
+                    "homeScore": "2",
+                    "awayScore": "1",
+                    "awayTeam": "Wigston Willow U13 Jaguars",
+                    "division": "Under 13 Division 10"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Friar Lane &amp; Epworth Juniors &amp; Youth U13",
+                    "score": "1 - 1",
+                    "homeScore": "1",
+                    "awayScore": "1",
+                    "awayTeam": "Narborough Foxes U13 Blues",
+                    "division": "Under 13 Division 10"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Shepshed Dynamo Youth &amp; Junior U13 Viper",
+                    "score": "3 - 0",
+                    "homeScore": "3",
+                    "awayScore": "0",
+                    "awayTeam": "Wigston Youth U13",
+                    "division": "Under 13 Division 10"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 12:30",
                     "homeTeam": "Fleckney Athletic Junior U13 Foxes",
@@ -14939,54 +15001,6 @@
         "u13-div11": {
             "name": "U13 Division 11",
             "fixtures": [
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Ambleside Junior U13 Nomads",
-                    "awayTeam": "Fleckney Athletic Junior U13 Fire",
-                    "location": "SANDON PARK",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Coalville Town Ravens U13 Ruffs",
-                    "awayTeam": "Riverside United Junior U13 Eagles",
-                    "location": "COALVILLE FC (VOLTAGE SOLUTIONS STADIUM)",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Birstall United U13 Wolves",
-                    "awayTeam": "Beaumont Town 2012 U13 Panthers",
-                    "location": "BIRSTALL UNITED FOOTBALL CLUB",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Loughborough Lions AFC U13 Silvers",
-                    "awayTeam": "Royce Rangers U13 Spartans",
-                    "location": "Charnwood College LE11 4SQ",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 12:30",
-                    "homeTeam": "Mountsorrel Juniors U13 Tigers",
-                    "awayTeam": "AFC Barwell U13 Rhinos",
-                    "location": "Cedars academy 3G Wanlip Lane Birstall LE4 4GH",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 14:00",
-                    "homeTeam": "Melton Foxes FC U13 Pumas",
-                    "awayTeam": "Lutterworth Dynamos FC U13",
-                    "location": "Mars Sports Ground, Saxby Rd, Melton, LE13 1BP.",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "AFC Barwell U13 Rhinos",
@@ -15341,6 +15355,60 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "29\/11\/26 14:00",
+                    "homeTeam": "Melton Foxes FC U13 Pumas",
+                    "score": "6 - 1",
+                    "homeScore": "6",
+                    "awayScore": "1",
+                    "awayTeam": "Lutterworth Dynamos FC U13",
+                    "division": "Under 13 Division 11"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Birstall United U13 Wolves",
+                    "score": "4 - 4 (HT 2-2)",
+                    "homeScore": "4",
+                    "awayScore": "4",
+                    "awayTeam": "Beaumont Town 2012 U13 Panthers",
+                    "division": "Under 13 Division 11"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Loughborough Lions AFC U13 Silvers",
+                    "score": "3 - 5 (HT 0-0)",
+                    "homeScore": "3",
+                    "awayScore": "5",
+                    "awayTeam": "Royce Rangers U13 Spartans",
+                    "division": "Under 13 Division 11"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 12:30",
+                    "homeTeam": "Mountsorrel Juniors U13 Tigers",
+                    "score": "2 - 2",
+                    "homeScore": "2",
+                    "awayScore": "2",
+                    "awayTeam": "AFC Barwell U13 Rhinos",
+                    "division": "Under 13 Division 11"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Ambleside Junior U13 Nomads",
+                    "score": "5 - 2",
+                    "homeScore": "5",
+                    "awayScore": "2",
+                    "awayTeam": "Fleckney Athletic Junior U13 Fire",
+                    "division": "Under 13 Division 11"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Coalville Town Ravens U13 Ruffs",
+                    "score": "0 - 2 (HT 0-2)",
+                    "homeScore": "0",
+                    "awayScore": "2",
+                    "awayTeam": "Riverside United Junior U13 Eagles",
+                    "division": "Under 13 Division 11"
+                },
                 {
                     "fixtureDateTime": "22\/11\/26 14:00",
                     "homeTeam": "Melton Foxes FC U13 Pumas",
