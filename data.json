@@ -1,5 +1,5 @@
 {
-    "updated": "2026-11-29 17:12:36 UTC",
+    "updated": "2026-11-29 18:10:51 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6183,7 +6183,7 @@
                     "awayTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
                     "location": "Groby Community College LE6 0FP",
                     "competition": "Under 12 Division 10",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "29\/11\/26 12:30",
@@ -6442,6 +6442,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Coalville Town Ravens U12 Robins",
+                    "division": "Under 12 Division 10"
+                },
+                {
+                    "fixtureDateTime": "29\/11\/26 10:30",
+                    "homeTeam": "Groby Juniors U12 Gladiators",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
                     "division": "Under 12 Division 10"
                 },
                 {
