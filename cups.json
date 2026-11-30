@@ -1,5 +1,5 @@
 {
- "updated": "29 NOV 26",
+ "updated": "30 NOV 26",
  "cups": [
   {
    "name": "Soar Valley Press Sunday Youth U12 County Cup",
@@ -1703,11 +1703,10 @@
    "name": "U12 Chairmans Cup",
    "fixtures": [
     {
-     "date": "29/11/26 10:30",
-     "home": "Amanah All Stars U12 Amanah All Stars",
-     "away": "Royce Rangers U12 Raiders",
-     "venue": "CHETWYND JUNIOR SCHOOL",
-     "status": "Postponed"
+     "date": "06/12/26 10:30",
+     "home": "Royce Rangers U12 Raiders",
+     "away": "Amanah All Stars U12 Amanah All Stars",
+     "venue": "Rutland Showground, Oakham, LE15 6US"
     }
    ],
    "results": [
@@ -2202,22 +2201,22 @@
    "name": "U12 League Cup",
    "fixtures": [
     {
-     "date": "TBC",
-     "home": "Community Football Academy U12",
-     "away": "Whetstone Athletic U12 Panthers",
-     "venue": "JUDGEMEADOW COMMUNITY COLLEGE"
+     "date": "13/12/26 10:30",
+     "home": "Glen Villa Juniors U12 Panthers",
+     "away": "Cosby United Youth & Junior U12 Sharks",
+     "venue": "Great Glen Recreation Ground LE8 9FA"
     },
     {
-     "date": "TBC",
+     "date": "13/12/26 10:30",
      "home": "Kegworth Imps U12",
      "away": "Barrow Town U12 Eagles",
      "venue": "Kegworth Imps JFC LE12 5HD"
     },
     {
-     "date": "TBC",
-     "home": "Glen Villa Juniors U12 Panthers",
-     "away": "Cosby United Youth & Junior U12 Sharks",
-     "venue": "Great Glen Recreation Ground LE8 9FA"
+     "date": "13/12/26 10:30",
+     "home": "Whetstone Athletic U12 Panthers",
+     "away": "Community Football Academy U12",
+     "venue": "ELIZABETH PARK"
     }
    ],
    "results": []
