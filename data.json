@@ -1,5 +1,5 @@
 {
-    "updated": "2026-11-30 09:43:02 UTC",
+    "updated": "2026-12-01 12:07:42 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -10388,14 +10388,6 @@
             "name": "U13 Division 4",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Loughborough Lions AFC U13 Reds",
-                    "awayTeam": "Barrow Town U13 Falcons",
-                    "location": "Charnwood College LE11 4SQ",
-                    "competition": "Under 13 Division 4",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Coalville Town Ravens U13 Spartans",
                     "awayTeam": "Wigston Willow U13 Hurricanes",
@@ -10645,17 +10637,25 @@
                 },
                 {
                     "fixtureDateTime": "31\/01\/27 10:30",
-                    "homeTeam": "Kirby Muxloe U13 Kings",
-                    "awayTeam": "AFC Andrews U13 Cobras",
-                    "location": "MOSSDALE MEADOWS",
+                    "homeTeam": "Barrow Town U13 Falcons",
+                    "awayTeam": "Wigston Willow U13 Hurricanes",
+                    "location": "RIVERSIDE PARK (BARROW UPON SOAR)",
                     "competition": "Under 13 Division 4",
                     "status": ""
                 },
                 {
                     "fixtureDateTime": "31\/01\/27 10:30",
-                    "homeTeam": "Wigston Willow U13 Hurricanes",
-                    "awayTeam": "Coalville Town Ravens U13 Spartans",
-                    "location": "WIGSTON ACADEMY",
+                    "homeTeam": "FC Burbage U13 Panthers",
+                    "awayTeam": "Royce Rangers U13 Avengers",
+                    "location": "RUGBY ROAD RECREATION GROUND",
+                    "competition": "Under 13 Division 4",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "31\/01\/27 10:30",
+                    "homeTeam": "Kirby Muxloe U13 Kings",
+                    "awayTeam": "AFC Andrews U13 Cobras",
+                    "location": "MOSSDALE MEADOWS",
                     "competition": "Under 13 Division 4",
                     "status": ""
                 },
@@ -10685,15 +10685,6 @@
                     "homeScore": "0",
                     "awayScore": "1",
                     "awayTeam": "AFC Andrews U13 Cobras",
-                    "division": "Under 13 Division 4"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Loughborough Lions AFC U13 Reds",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Barrow Town U13 Falcons",
                     "division": "Under 13 Division 4"
                 },
                 {
@@ -11550,14 +11541,6 @@
             "name": "U13 Division 6",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Loughborough Dynamo Junior U13 Ambers",
-                    "awayTeam": "Oadby Owls U13 Greys",
-                    "location": "NANPANTAN SPORTS GROUND",
-                    "competition": "Under 13 Division 6",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Mowbray Rangers U13 Lions",
                     "awayTeam": "Coalville Town Ravens U13 Redwings",
@@ -11846,15 +11829,6 @@
                     "homeScore": "1",
                     "awayScore": "5",
                     "awayTeam": "Mowbray Rangers U13 Lions",
-                    "division": "Under 13 Division 6"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Loughborough Dynamo Junior U13 Ambers",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Oadby Owls U13 Greys",
                     "division": "Under 13 Division 6"
                 },
                 {
@@ -12813,22 +12787,6 @@
             "name": "U13 Division 8",
             "fixtures": [
                 {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Croft Juniors 2013 U13 Diamonds",
-                    "awayTeam": "Asfordby U13 Tigers",
-                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
-                    "competition": "Under 13 Division 8",
-                    "status": "Postponed"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Loughborough Phoenix FC U13 Juniors",
-                    "awayTeam": "Anstey Nomads U13 47's",
-                    "location": "Towels Field LE12 5TD",
-                    "competition": "Under 13 Division 8",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Heather Juniors U13 Hurricanes",
                     "awayTeam": "Anstey Nomads U13 47's",
@@ -13190,24 +13148,6 @@
                     "homeScore": "0",
                     "awayScore": "9",
                     "awayTeam": "Loughborough Phoenix FC U13 Juniors",
-                    "division": "Under 13 Division 8"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Croft Juniors 2013 U13 Diamonds",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Asfordby U13 Tigers",
-                    "division": "Under 13 Division 8"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "Loughborough Phoenix FC U13 Juniors",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Anstey Nomads U13 47's",
                     "division": "Under 13 Division 8"
                 },
                 {
