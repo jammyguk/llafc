@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-04 08:32:45 UTC",
+    "updated": "2026-12-04 17:25:09 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -2257,7 +2257,7 @@
                     "awayTeam": "Anstey Nomads U12 24's",
                     "location": "BROUGHTON ASTLEY LEISURE CENTRE",
                     "competition": "Under 12 Division 4 Cotton Counselling",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
@@ -2282,14 +2282,6 @@
                     "location": "ELIZABETH PARK",
                     "competition": "Under 12 Division 4 Cotton Counselling",
                     "status": "Postponed Match Notes: 14 days Houghton"
-                },
-                {
-                    "fixtureDateTime": "03\/01\/27 10:30",
-                    "homeTeam": "Anstey Nomads U12 24's",
-                    "awayTeam": "Sileby Juniors U12 Snow Leopards",
-                    "location": "RATBY SPORTS CLUB",
-                    "competition": "Under 12 Division 4 Cotton Counselling",
-                    "status": "Postponed Match Notes: 14 days Anstey"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -2501,6 +2493,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "03\/01\/27 10:30",
+                    "homeTeam": "Anstey Nomads U12 24's",
+                    "score": "-",
+                    "homeScore": "",
+                    "awayScore": "",
+                    "awayTeam": "Sileby Juniors U12 Snow Leopards",
+                    "division": "Under 12 Division 4 Cotton Counselling"
+                },
                 {
                     "fixtureDateTime": "29\/11\/26 10:30",
                     "homeTeam": "Rothley Imps Junior U12 Warriors",
@@ -2989,7 +2990,7 @@
                     "awayTeam": "Anstey Nomads U12 Swifts",
                     "location": "Steve Rendall Park Hall Lane LE17 4LN",
                     "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
@@ -11727,6 +11728,46 @@
                     "location": "Whetstone Juniors Lutterworth Road LE8 6NA",
                     "competition": "Under 13 Division 6",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "AFC Barwell U13 Arrows",
+                    "awayTeam": "Wigston Willow U13 Spitfires",
+                    "location": "AFC BARWELL",
+                    "competition": "Under 13 Division 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Loughborough Dynamo Junior U13 Ambers",
+                    "awayTeam": "AFC Andrews U13 Lions",
+                    "location": "NANPANTAN SPORTS GROUND",
+                    "competition": "Under 13 Division 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Rothley Imps Junior U13 Rockets",
+                    "awayTeam": "Dunton &amp; Broughton United Jnrs U13 Panth",
+                    "location": "ROTHLEY SPORTS &amp; SOCIAL CLUB",
+                    "competition": "Under 13 Division 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Coalville Town Ravens U13 Redwings",
+                    "awayTeam": "Thompsons United U13 Sparks",
+                    "location": "THE NEWBRIDGE SCHOOL",
+                    "competition": "Under 13 Division 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Oadby Owls U13 Greys",
+                    "awayTeam": "Whetstone Athletic U13 Jaguars",
+                    "location": "Beauchamp College 3G LE2 5TP",
+                    "competition": "Under 13 Division 6",
+                    "status": ""
                 }
             ],
             "results": [
@@ -12372,6 +12413,38 @@
                     "homeTeam": "Melton Foxes FC U13 Foxes",
                     "awayTeam": "Coalville Town Ravens U13 Robins",
                     "location": "MARS SPORTS GROUND",
+                    "competition": "Under 13 Division 7",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Groby Juniors U13 Titans",
+                    "awayTeam": "Hinckley AFC U13 Phoenix",
+                    "location": "BROOKVALE GROBY LEARNING CAMPUS",
+                    "competition": "Under 13 Division 7",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Ibstock United Juniors U13 Lions",
+                    "awayTeam": "Melton Foxes FC U13 Foxes",
+                    "location": "ASHBY ROAD PLAYING FIELDS",
+                    "competition": "Under 13 Division 7",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Kegworth Imps U13",
+                    "awayTeam": "GNG Juniors U13 Tigers",
+                    "location": "Kegworth Imps JFC LE12 5HD",
+                    "competition": "Under 13 Division 7",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Houghton Rangers Junior U13",
+                    "awayTeam": "Community Football Academy U13 Shubaan",
+                    "location": "HOUGHTON FIELD",
                     "competition": "Under 13 Division 7",
                     "status": ""
                 }
@@ -13083,6 +13156,54 @@
                     "homeTeam": "Thurmaston Magpies Junior U13 Storm",
                     "awayTeam": "Croft Juniors 2013 U13 Diamonds",
                     "location": "JUBILEE PARK (THURMASTON)",
+                    "competition": "Under 13 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Croft Juniors 2013 U13 Diamonds",
+                    "awayTeam": "Anstey Nomads U13 47's",
+                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
+                    "competition": "Under 13 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Groby Juniors U13 Spartans",
+                    "awayTeam": "Thurmaston Magpies Junior U13 Storm",
+                    "location": "BROOKVALE GROBY LEARNING CAMPUS",
+                    "competition": "Under 13 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Hinckley Borough FC U13 Colts",
+                    "awayTeam": "Thurnby Rangers U13 Youth",
+                    "location": "WEAVERS SPRINGS PARK",
+                    "competition": "Under 13 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Loughborough Phoenix FC U13 Juniors",
+                    "awayTeam": "Asfordby U13 Tigers",
+                    "location": "Towels Field LE12 5TD",
+                    "competition": "Under 13 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Whetstone Athletic U13 Lions",
+                    "awayTeam": "Harborough Town Juniors U13 2022",
+                    "location": "ELIZABETH PARK",
+                    "competition": "Under 13 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Heather Juniors U13 Hurricanes",
+                    "awayTeam": "Shepshed Dynamo Youth &amp; Junior U13 Cobra",
+                    "location": "HEATHER ST JOHNS FC (ST JOHNS PARK)",
                     "competition": "Under 13 Division 8",
                     "status": ""
                 }
@@ -13840,6 +13961,46 @@
                     "location": "Beauchamp College 3G LE2 5TP",
                     "competition": "Under 13 Division 9",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Melton Foxes FC U13 United",
+                    "awayTeam": "Wigston Willow U13 Typhoons",
+                    "location": "MARS SPORTS GROUND",
+                    "competition": "Under 13 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Narborough Foxes U13 Orange",
+                    "awayTeam": "Allexton &amp; New Parks Junior U13 Eagles",
+                    "location": "BROCKINGTON COLLEGE",
+                    "competition": "Under 13 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Thompsons United U13 Blazes",
+                    "awayTeam": "Desford FC U13 Blues",
+                    "location": "ULLESTHORPE PLAYING FIELD",
+                    "competition": "Under 13 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Weddington Sports U13 Wolves",
+                    "awayTeam": "Glen Villa Juniors U13",
+                    "location": "Etone School Playing Fields CV11 6YA",
+                    "competition": "Under 13 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Harborough Town Juniors U13 2012",
+                    "awayTeam": "Thurlaston Magpies Junior U13 Eagles",
+                    "location": "Harborough Town FC LE16 9HF",
+                    "competition": "Under 13 Division 9",
+                    "status": ""
                 }
             ],
             "results": [
@@ -14565,6 +14726,46 @@
                     "location": "OAKFIELD PARK",
                     "competition": "Under 13 Division 10",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Countesthorpe C.F. U13",
+                    "awayTeam": "Narborough Foxes U13 Blues",
+                    "location": "Countersthorpe College LE8 5PR",
+                    "competition": "Under 13 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Croft Juniors 2013 U13 Royals",
+                    "awayTeam": "Fleckney Athletic Junior U13 Foxes",
+                    "location": "Stoney Stanton Playing Fields LE9 4LA",
+                    "competition": "Under 13 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Shepshed Dynamo Youth &amp; Junior U13 Viper",
+                    "awayTeam": "Friar Lane &amp; Epworth Juniors &amp; Youth U13",
+                    "location": "IVESHEAD SCHOOL",
+                    "competition": "Under 13 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Wigston Willow U13 Jaguars",
+                    "awayTeam": "Rothley Imps Junior U13 Raptors",
+                    "location": "WIGSTON ACADEMY",
+                    "competition": "Under 13 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Narborough Foxes U13 White",
+                    "awayTeam": "Coalville Town Ravens U13 Roosters",
+                    "location": "BROCKINGTON COLLEGE",
+                    "competition": "Under 13 Division 10",
+                    "status": ""
                 }
             ],
             "results": [
@@ -15043,14 +15244,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Royce Rangers U13 Spartans",
-                    "awayTeam": "Lutterworth Dynamos FC U13",
-                    "location": "ROYCE RANGERS FC",
-                    "competition": "Under 13 Division 11",
-                    "status": "Postponed Match Notes: 14 days Lutterworth"
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "AFC Barwell U13 Rhinos",
                     "awayTeam": "Royce Rangers U13 Spartans",
@@ -15255,6 +15448,54 @@
                     "homeTeam": "Melton Foxes FC U13 Pumas",
                     "awayTeam": "Coalville Town Ravens U13 Ruffs",
                     "location": "Mars Sports Ground, Saxby Rd, Melton, LE13 1BP.",
+                    "competition": "Under 13 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Ambleside Junior U13 Nomads",
+                    "awayTeam": "Melton Foxes FC U13 Pumas",
+                    "location": "SANDON PARK",
+                    "competition": "Under 13 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Coalville Town Ravens U13 Ruffs",
+                    "awayTeam": "Mountsorrel Juniors U13 Tigers",
+                    "location": "COALVILLE FC (VOLTAGE SOLUTIONS STADIUM)",
+                    "competition": "Under 13 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Fleckney Athletic Junior U13 Fire",
+                    "awayTeam": "Beaumont Town 2012 U13 Panthers",
+                    "location": "FLECKNEY SPORTS AND LEISURE CENTRE",
+                    "competition": "Under 13 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Loughborough Lions AFC U13 Silvers",
+                    "awayTeam": "Riverside United Junior U13 Eagles",
+                    "location": "Charnwood College LE11 4SQ",
+                    "competition": "Under 13 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Royce Rangers U13 Spartans",
+                    "awayTeam": "Lutterworth Dynamos FC U13",
+                    "location": "ROYCE RANGERS FC",
+                    "competition": "Under 13 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Birstall United U13 Wolves",
+                    "awayTeam": "AFC Barwell U13 Rhinos",
+                    "location": "BIRSTALL UNITED FOOTBALL CLUB",
                     "competition": "Under 13 Division 11",
                     "status": ""
                 }
