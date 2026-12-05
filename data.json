@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-04 17:25:09 UTC",
+    "updated": "2026-12-05 17:28:34 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3006,7 +3006,7 @@
                     "awayTeam": "Sporting Markfield U12 Foxes",
                     "location": "THE GROVE COMMUNITY HUB",
                     "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": "Match Notes: game reversed due college at charnwood closed"
+                    "status": "Postponed Match Notes: 14 days Sporting"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
@@ -11511,7 +11511,7 @@
                     "awayTeam": "Oadby Owls U13 Greys",
                     "location": "AFC BARWELL",
                     "competition": "Under 13 Division 6",
-                    "status": ""
+                    "status": "Postponed Match Notes: Broken fixture Oadby"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
@@ -11551,7 +11551,7 @@
                     "awayTeam": "Oadby Owls U13 Greys",
                     "location": "Aylestone Recreation Ground LE2 6LU",
                     "competition": "Under 13 Division 6",
-                    "status": ""
+                    "status": "Postponed Match Notes: 14 days Oadby"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
