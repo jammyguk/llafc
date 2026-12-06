@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 16:50:36 UTC",
+    "updated": "2026-12-06 19:07:33 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -4293,6 +4293,14 @@
                     "location": "CLARENDON PARK",
                     "competition": "Under 12 Division 7",
                     "status": "Postponed"
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 10:30",
+                    "homeTeam": "Oadby Owls U12 Tawnys",
+                    "awayTeam": "Thurlaston Magpies Junior U12 Raptors",
+                    "location": "BEAUCHAMP COLLEGE",
+                    "competition": "Under 12 Division 7",
+                    "status": ""
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
