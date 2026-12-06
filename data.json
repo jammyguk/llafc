@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 16:01:08 UTC",
+    "updated": "2026-12-06 16:10:01 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3855,18 +3855,18 @@
                     "location": "SYMINGTONS RECREATION GROUND",
                     "competition": "U12 A.B. WALLACE TROPHIES Div 6",
                     "status": ""
-                },
-                {
-                    "fixtureDateTime": "06\/12\/26 14:00",
-                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
-                    "awayTeam": "Hinckley Town Juniors U12 Warriors",
-                    "location": "COSBY RECREATION GROUND",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": "",
-                    "removed": true
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "06\/12\/26 14:00",
+                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
+                    "score": "1 - 5",
+                    "homeScore": "1",
+                    "awayScore": "5",
+                    "awayTeam": "Hinckley Town Juniors U12 Warriors",
+                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
+                },
                 {
                     "fixtureDateTime": "06\/12\/26 12:30",
                     "homeTeam": "Borough Alliance Junior U12 Wolves",
