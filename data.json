@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 15:33:39 UTC",
+    "updated": "2026-12-06 16:01:08 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3577,14 +3577,6 @@
             "name": "U12 Division 6",
             "fixtures": [
                 {
-                    "fixtureDateTime": "06\/12\/26 14:00",
-                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
-                    "awayTeam": "Hinckley Town Juniors U12 Warriors",
-                    "location": "COSBY RECREATION GROUND",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Birstall United U12 Bears",
                     "awayTeam": "Chetwynd A U12 Cobras",
@@ -3863,6 +3855,15 @@
                     "location": "SYMINGTONS RECREATION GROUND",
                     "competition": "U12 A.B. WALLACE TROPHIES Div 6",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "06\/12\/26 14:00",
+                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
+                    "awayTeam": "Hinckley Town Juniors U12 Warriors",
+                    "location": "COSBY RECREATION GROUND",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": "",
+                    "removed": true
                 }
             ],
             "results": [
@@ -6166,22 +6167,6 @@
                     "status": "Postponed"
                 },
                 {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "Allexton &amp; New Parks Junior U12 Hawks",
-                    "awayTeam": "Ibstock United Juniors U12 Tigers",
-                    "location": "THE HEREWOODE ACADEMY",
-                    "competition": "Under 12 Division 10",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "Kibworth Town U12 Falcons",
-                    "awayTeam": "Beaumont Park U12 Tigers",
-                    "location": "Birds Barn, Fleckney Road LE8 0HJ",
-                    "competition": "Under 12 Division 10",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
                     "awayTeam": "Loughborough Dynamo Junior U12 Golds",
@@ -6383,6 +6368,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "06\/12\/26 12:30",
+                    "homeTeam": "Allexton &amp; New Parks Junior U12 Hawks",
+                    "score": "2 - 5 (HT 0-1)",
+                    "homeScore": "2",
+                    "awayScore": "5",
+                    "awayTeam": "Ibstock United Juniors U12 Tigers",
+                    "division": "Under 12 Division 10"
+                },
+                {
+                    "fixtureDateTime": "06\/12\/26 12:30",
+                    "homeTeam": "Kibworth Town U12 Falcons",
+                    "score": "0 - 8 (HT 0-5)",
+                    "homeScore": "0",
+                    "awayScore": "8",
+                    "awayTeam": "Beaumont Park U12 Tigers",
+                    "division": "Under 12 Division 10"
+                },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Coalville Town Ravens U12 Robins",
@@ -10672,18 +10675,18 @@
                     "location": "JUDGEMEADOW COMMUNITY COLLEGE",
                     "competition": "Under 13 Division 4",
                     "status": ""
-                },
-                {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "AFC Andrews U13 Cobras",
-                    "awayTeam": "Barrow Town U13 Falcons",
-                    "location": "AYLESTONE RECREATION GROUND",
-                    "competition": "Under 13 Division 4",
-                    "status": "",
-                    "removed": true
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "06\/12\/26 12:30",
+                    "homeTeam": "AFC Andrews U13 Cobras",
+                    "score": "0 - 0",
+                    "homeScore": "0",
+                    "awayScore": "0",
+                    "awayTeam": "Barrow Town U13 Falcons",
+                    "division": "Under 13 Division 4"
+                },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Coalville Town Ravens U13 Spartans",
