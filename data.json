@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 19:53:41 UTC",
+    "updated": "2026-12-06 20:19:02 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -604,14 +604,6 @@
             "fixtures": [
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Beaumont Park U12 Pumas",
-                    "awayTeam": "Mountsorrel Juniors U12 Shadowcats",
-                    "location": "BEAUMONT LEYS SCHOOL",
-                    "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Blaby &amp; Whetstone U12 Rangers",
                     "awayTeam": "Kirby Muxloe U12 Kings",
                     "location": "BLABY AND WHETSTONE YOUTH CLUB",
@@ -649,6 +641,14 @@
                     "location": "RIVERSIDE PARK (BARROW UPON SOAR)",
                     "competition": "U12 Div2 The Black Horse Aylestone",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 12:30",
+                    "homeTeam": "Beaumont Park U12 Pumas",
+                    "awayTeam": "Mountsorrel Juniors U12 Shadowcats",
+                    "location": "BEAUMONT LEYS SCHOOL",
+                    "competition": "U12 Div2 The Black Horse Aylestone",
+                    "status": "Match Notes: moved to 12.30 pitch availability"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
