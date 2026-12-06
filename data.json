@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 16:10:01 UTC",
+    "updated": "2026-12-06 16:19:25 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -11007,14 +11007,6 @@
                     "status": "Postponed Match Notes: broken fixture Thurlaston"
                 },
                 {
-                    "fixtureDateTime": "06\/12\/26 14:00",
-                    "homeTeam": "Borough Alliance Junior U13 Falcons",
-                    "awayTeam": "Highfield Rangers J&amp;Y U13 Jaguars",
-                    "location": "SYMINGTONS RECREATION GROUND",
-                    "competition": "Under 13 Division 5",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Borough Alliance Junior U13 Bears",
                     "awayTeam": "Kirby Muxloe U13 Knights",
@@ -11237,6 +11229,15 @@
                     "location": "BIRSTALL UNITED FOOTBALL CLUB",
                     "competition": "Under 13 Division 5",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "06\/12\/26 14:00",
+                    "homeTeam": "Borough Alliance Junior U13 Falcons",
+                    "awayTeam": "Highfield Rangers J&amp;Y U13 Jaguars",
+                    "location": "SYMINGTONS RECREATION GROUND",
+                    "competition": "Under 13 Division 5",
+                    "status": "",
+                    "removed": true
                 }
             ],
             "results": [
