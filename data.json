@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 19:07:33 UTC",
+    "updated": "2026-12-06 19:25:47 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -4512,15 +4512,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Oadby Owls U12 Tawnys",
-                    "score": "5 - 0 (HT 2-0)",
-                    "homeScore": "5",
-                    "awayScore": "0",
-                    "awayTeam": "Thurlaston Magpies Junior U12 Raptors",
-                    "division": "Under 12 Division 7"
-                },
                 {
                     "fixtureDateTime": "06\/12\/26 12:30",
                     "homeTeam": "Community Football Academy U12 Shubaan",
