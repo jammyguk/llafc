@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 19:39:14 UTC",
+    "updated": "2026-12-06 19:53:41 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6724,7 +6724,7 @@
                     "awayTeam": "Royce Rangers U12 Raiders",
                     "location": "SOUTH KILWORTH RECREATION GROUND",
                     "competition": "Under 12 Division 11",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
@@ -7761,7 +7761,7 @@
                     "awayTeam": "Birstall United U12 Lions",
                     "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 13",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -7777,7 +7777,7 @@
                     "awayTeam": "Hinckley RFC U12 Stars",
                     "location": "BIRSTALL UNITED FOOTBALL CLUB",
                     "competition": "Under 12 Division 13",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -13098,7 +13098,7 @@
                     "awayTeam": "Heather Juniors U13 Hurricanes",
                     "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
                     "competition": "Under 13 Division 8",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
