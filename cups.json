@@ -11,18 +11,6 @@
      "venue": "Barrow Town U11 Eagles"
     },
     {
-     "date": "06/12/26 10:30",
-     "home": "Harborough Town Juniors U12 ETP Sunday",
-     "away": "Anstey Nomads U12 24's",
-     "venue": "Harborough Town Juniors U12 ETP Sunday"
-    },
-    {
-     "date": "06/12/26 12:30",
-     "home": "Beaumont Park U12 Panthers",
-     "away": "Anstey Nomads U12 23's",
-     "venue": "BEAUMONT PARK"
-    },
-    {
      "date": "06/12/26 12:30",
      "home": "Coalville Town Ravens U12 Raptors",
      "away": "Hinckley RFC U12 Tigers",
@@ -30,33 +18,9 @@
     },
     {
      "date": "06/12/26 12:30",
-     "home": "Croft Juniors 2013 U12 Blues",
-     "away": "Blaby & Whetstone U12 Rangers",
-     "venue": "Croft Juniors 2013 U12 Blues"
-    },
-    {
-     "date": "06/12/26 12:30",
-     "home": "Heather Juniors U12 Lions",
-     "away": "Loughborough Lions AFC U12 Reds",
-     "venue": "Heather Juniors U11 Lions"
-    },
-    {
-     "date": "06/12/26 12:30",
-     "home": "Mountsorrel Juniors U12 Shadowcats",
-     "away": "Castle Donington U12 Lions",
-     "venue": "Mountsorrel Juniors U12 Shadowcats"
-    },
-    {
-     "date": "06/12/26 12:30",
      "home": "Oadby Owls U12 Eagles",
      "away": "Whetstone Athletic U12 Jaguars",
      "venue": "Oadby Owls U12 Eagles"
-    },
-    {
-     "date": "06/12/26 12:30",
-     "home": "Whetstone Athletic U12 Lions",
-     "away": "Studs Junior U12",
-     "venue": "Whetstone Athletic U12 Lions"
     }
    ],
    "results": [
@@ -2416,186 +2380,7 @@
      "venue": "ELIZABETH PARK"
     }
    ],
-   "results": [
-    {
-     "date": "15/11/26",
-     "home": "Glen Villa Juniors U12 Panthers",
-     "away": "Karma Leicester F.C. U12",
-     "hs": 4,
-     "as": 1
-    },
-    {
-     "date": "15/11/26",
-     "home": "Anstey Nomads U12 24's",
-     "away": "Rothley Imps Junior U12 Warriors",
-     "hs": 4,
-     "as": 4,
-     "pens": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "15/11/26",
-     "home": "Anstey Nomads U12 Reds",
-     "away": "Birstall United U12 Bears",
-     "hs": 1,
-     "as": 2
-    },
-    {
-     "date": "15/11/26",
-     "home": "Anstey Nomads U12 Swifts",
-     "away": "Whetstone Athletic U12 Panthers",
-     "hs": 0,
-     "as": 4
-    },
-    {
-     "date": "15/11/26",
-     "home": "Barrow Town U12 Eagles",
-     "away": "Borough Alliance Junior U12 Wolves",
-     "hs": 3,
-     "as": 1
-    },
-    {
-     "date": "15/11/26",
-     "home": "Chetwynd A U12 Cobras",
-     "away": "GNG Juniors U12 Lions",
-     "hs": 2,
-     "as": 2,
-     "pens": [
-      4,
-      3
-     ]
-    },
-    {
-     "date": "15/11/26",
-     "home": "Dunton & Broughton United Jnrs U12 Tiger",
-     "away": "Oadby Owls U12 Eagles",
-     "hs": 4,
-     "as": 3
-    },
-    {
-     "date": "15/11/26",
-     "home": "Fleckney Athletic Junior U12 Foxes",
-     "away": "Saffron Dynamo U12 Phoenix",
-     "hs": 0,
-     "as": 5
-    },
-    {
-     "date": "15/11/26",
-     "home": "Hinckley Town Juniors U12 Warriors",
-     "away": "Community Football Academy U12",
-     "hs": 2,
-     "as": 2,
-     "pens": [
-      2,
-      4
-     ]
-    },
-    {
-     "date": "15/11/26",
-     "home": "Houghton Rangers Junior U12 Foxes",
-     "away": "Uppingham Town U12",
-     "hs": 6,
-     "as": 3
-    },
-    {
-     "date": "15/11/26",
-     "home": "Lutterworth Athletic Youth U12 Thunder",
-     "away": "Kibworth Town U12 Eagles",
-     "hs": 4,
-     "as": 5
-    },
-    {
-     "date": "15/11/26",
-     "home": "Mowbray Rangers U12 Jaguars",
-     "away": "Kegworth Imps U12",
-     "hs": 1,
-     "as": 12
-    },
-    {
-     "date": "15/11/26",
-     "home": "Rothley Imps Junior U12 Raptors",
-     "away": "Coalville Town Ravens U12 Ravens",
-     "hs": 1,
-     "as": 1,
-     "pens": [
-      1,
-      3
-     ]
-    },
-    {
-     "date": "15/11/26",
-     "home": "Sporting Markfield U12 Foxes",
-     "away": "Groby Juniors U12 Spartans",
-     "hs": 4,
-     "as": 1
-    },
-    {
-     "date": "15/11/26",
-     "home": "Wigston Willow U12 Pumas",
-     "away": "Harborough Town Juniors U12 2012",
-     "hs": 0,
-     "as": 9
-    },
-    {
-     "date": "29/11/26",
-     "home": "Cosby United Youth & Junior U12 Sharks",
-     "away": "Birstall United U12 Bears",
-     "hs": 3,
-     "as": 1
-    },
-    {
-     "date": "29/11/26",
-     "home": "Coalville Town Ravens U12 Ravens",
-     "away": "Anstey Nomads U12 24's",
-     "hs": 3,
-     "as": 0
-    },
-    {
-     "date": "29/11/26",
-     "home": "Community Football Academy U12",
-     "away": "Stoneygate Lions U12 Blues",
-     "hs": 1,
-     "as": 1,
-     "pens": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "29/11/26",
-     "home": "Houghton Rangers Junior U12 Foxes",
-     "away": "Saffron Dynamo U12 Phoenix",
-     "hs": 2,
-     "as": 2,
-     "pens": [
-      3,
-      5
-     ]
-    },
-    {
-     "date": "29/11/26",
-     "home": "Kibworth Town U12 Eagles",
-     "away": "Harborough Town Juniors U12 2012",
-     "hs": 4,
-     "as": 2
-    },
-    {
-     "date": "29/11/26",
-     "home": "Kirby Muxloe U12 88's",
-     "away": "Barrow Town U12 Eagles",
-     "hs": 3,
-     "as": 4
-    },
-    {
-     "date": "29/11/26",
-     "home": "Sporting Markfield U12 Foxes",
-     "away": "Chetwynd A U12 Cobras",
-     "hs": 5,
-     "as": 2
-    }
-   ]
+   "results": []
   },
   {
    "name": "U13 League Cup",
