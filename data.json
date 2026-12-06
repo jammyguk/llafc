@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-06 16:42:49 UTC",
+    "updated": "2026-12-06 16:50:36 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -602,14 +602,6 @@
         "u12-div2": {
             "name": "U12 Division 2",
             "fixtures": [
-                {
-                    "fixtureDateTime": "06\/12\/26 14:00",
-                    "homeTeam": "Iannis FC U12",
-                    "awayTeam": "Oadby Owls U12 Juniors",
-                    "location": "THE GROVE COMMUNITY HUB",
-                    "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
-                },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Beaumont Park U12 Pumas",
