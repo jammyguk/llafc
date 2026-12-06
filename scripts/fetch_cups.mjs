@@ -104,6 +104,7 @@ const cups = Object.values(by).map(c => {
   const prev = oldBy[c.name.toLowerCase()] || oldBy[nice(c.name).toLowerCase()];
   const out = { name: nice(c.name).replace(/^Under 12 /i, 'U12 ').replace(/^Under 13 /i, 'U13 ') };
   if (prev && prev.bracket) out.bracket = prev.bracket;   // hand-kept knockout draws survive
+  if (prev && prev.last16) out.last16 = prev.last16;      // pairings for the round before the quarter-finals
   out.fixtures = c.fixtures;
   out.results = haveR ? c.results : (prev ? prev.results || [] : []);
   return out;

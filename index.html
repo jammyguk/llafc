@@ -390,6 +390,40 @@ function bindPicks(root){
   });
 }
 // ---- Cup road: who is still in, who we could draw, and every tie so far (all collapsed until opened) ----
+// The round before the quarter-finals ("last 16"): every tie with its score, winners marked, plus the quarter-finals once drawn.
+// cups.json holds just the pairings ("last16":[{home,away}]); scores come from the cup's results, so they fill in as games are played.
+function last16Html(c,us){
+  const ties=c.last16||[]; if(!ties.length)return "";
+  const find=t=>(c.results||[]).find(r=>(U(r.home)==U(t.home)&&U(r.away)==U(t.away))||(U(r.home)==U(t.away)&&U(r.away)==U(t.home)));
+  const winOf=r=>{let d=r.hs-r.as;if(!d&&r.pens)d=r.pens[0]-r.pens[1];return d>0?r.home:d<0?r.away:"";};
+  const isUs=n=>U(n)==us||U(n).includes("LOUGHBOROUGH LIONS");
+  const nmx=n=>short(U(n).replace(/^LOUGHBOROUGH LIONS (AFC )?(U\d+ )?/,"LIONS "),16);
+  let o=band("LAST 16")+ln("");
+  let played=0;
+  ties.forEach(t=>{
+    const r=find(t);
+    let sc="  v  ",w="";
+    if(r){played++;w=winOf(r);
+      const hs=U(r.home)==U(t.home)?r.hs:r.as, as=U(r.home)==U(t.home)?r.as:r.hs;
+      sc=(hs+"-"+as+(r.pens?"p":"")).padStart(4).padEnd(5);}
+    const hn=nmx(t.home).padEnd(16), an=nmx(t.away).padEnd(16);
+    const hw=w&&U(w)==U(t.home), aw=w&&U(w)==U(t.away);
+    const cls=n=>isUs(n)?"y":"w";
+    o+=`<div class="ln"><span class="${hw?"g":cls(t.home)}">${esc(hn)}</span><span class="m"> ${esc(sc)}</span> <span class="${aw?"g":cls(t.away)}">${esc(an)}</span></div>`;
+  });
+  o+=ln("")+ln("GREEN = THROUGH   P = PENS","m");
+  if(played<ties.length)o+=ln((ties.length-played)+" TIE"+(ties.length-played>1?"S":"")+" STILL TO PLAY","w");
+  // Quarter-finals, once Full-Time has them fixed.
+  const qfs=(c.fixtures||[]).filter(f=>pdate(f.date));
+  if(qfs.length){
+    o+=ln("")+band("QUARTER-FINALS")+ln("");
+    qfs.forEach(f=>{const p=pdate(f.date);
+      o+=ln(`${String(p.date.day).padStart(2,"0")} ${MON[p.date.mon-1]} ${p.time||""}`,"m");
+      o+=ln(nmx(f.home).padEnd(16)+" V "+nmx(f.away),(isUs(f.home)||isUs(f.away))?"y":"w");});
+  }
+  return o+ln("");
+}
+
 function cupRoad(c,nm,us){
   const tsd=d=>d.yr*10000+d.mon*100+d.day;
   const winOf=r=>{let d=r.hs-r.as;if(!d&&r.pens)d=r.pens[0]-r.pens[1];return d>0?r.home:d<0?r.away:"";};
@@ -638,7 +672,7 @@ function page(p){
       });
       h+=ln("");
       if(c.bracket)h+=bracketHtml(c,us);
-      else h+=cupRoad(c,nm,us);
+      else h+=last16Html(c,us)+cupRoad(c,nm,us);
     });
     if(!shown.length)h+=ln("NOT IN ANY CUP YET","w");
   }

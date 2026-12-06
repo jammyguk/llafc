@@ -912,6 +912,20 @@
      "away": "Anstey Nomads U12 24's",
      "hs": 5,
      "as": 0
+    },
+    {
+     "date": "06/12/26",
+     "home": "Coalville Town Ravens U12 Raptors",
+     "away": "Hinckley RFC U12 Tigers",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "date": "06/12/26",
+     "home": "Barrow Town U12 Eagles",
+     "away": "Carib Sport & Social Football Club U12 S",
+     "hs": 1,
+     "as": 3
     }
    ]
   },
@@ -1691,6 +1705,27 @@
      "away": "Community Football Academy U13",
      "hs": 3,
      "as": 2
+    },
+    {
+     "date": "06/12/26",
+     "home": "Aylestone Park Youth U13 94",
+     "away": "Lutterworth Athletic Youth U13 Lightning",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "date": "06/12/26",
+     "home": "Beaumont Park U13 Lions",
+     "away": "Harborough Town Juniors U13 ETP Sunday",
+     "hs": 0,
+     "as": 6
+    },
+    {
+     "date": "06/12/26",
+     "home": "Dunton & Broughton United Jnrs U13 Puma",
+     "away": "Harborough Town Juniors U13 2022",
+     "hs": 9,
+     "as": 2
     }
    ]
   },
@@ -1921,6 +1956,40 @@
      "hs": 5,
      "as": 3
     }
+   ],
+   "last16": [
+    {
+     "home": "Royce Rangers U12 Raiders",
+     "away": "Amanah All Stars U12 Amanah All Stars"
+    },
+    {
+     "home": "Iannis FC U12 Reds",
+     "away": "Croft Juniors 2013 U12 Royals"
+    },
+    {
+     "home": "AFC Barwell U12 Raptors",
+     "away": "Borough Alliance Junior U12 Pumas"
+    },
+    {
+     "home": "Melton Foxes FC U12 Foxes",
+     "away": "Birstall United U12 Lions"
+    },
+    {
+     "home": "Hinckley Borough FC U12 Boys",
+     "away": "Coalville Town Ravens U12 Redwings"
+    },
+    {
+     "home": "Loughborough Dynamo Junior U12 Ambers",
+     "away": "Hinckley RFC U12 Stars"
+    },
+    {
+     "home": "Loughborough Lions AFC U12 Golds",
+     "away": "Rothley Imps Junior U12 Renegades"
+    },
+    {
+     "home": "Lutterworth Town Juniors U12 AFC",
+     "away": "Coalville Town Ravens U12 Ruffs"
+    }
    ]
   },
   {
@@ -2117,6 +2186,40 @@
      "away": "Harborough Town Juniors U12 ETP Sunday",
      "hs": 1,
      "as": 2
+    }
+   ],
+   "last16": [
+    {
+     "home": "Beaumont Park U12 Panthers",
+     "away": "Harborough Town Juniors U12 94"
+    },
+    {
+     "home": "Kirby Muxloe U12 Kings",
+     "away": "Whetstone Athletic U12 Jaguars"
+    },
+    {
+     "home": "Anstey Nomads U12 23's",
+     "away": "Narborough Foxes U12 Reds"
+    },
+    {
+     "home": "Carib Sport & Social Football Club U12 S",
+     "away": "Melton Town U12 Tigers"
+    },
+    {
+     "home": "Harborough Town Juniors U12 Reds Sunday",
+     "away": "Beaumont Park U12 Jaguars"
+    },
+    {
+     "home": "Heather Juniors U12 Lions",
+     "away": "Quorn U12 Jaguars"
+    },
+    {
+     "home": "Sporting Markfield U12 Tigers",
+     "away": "Croft Juniors 2013 U12 Blues"
+    },
+    {
+     "home": "Whetstone Athletic U12 Lions",
+     "away": "Harborough Town Juniors U12 ETP Sunday"
     }
    ]
   },
@@ -2368,6 +2471,40 @@
      "hs": 1,
      "as": 5
     }
+   ],
+   "last16": [
+    {
+     "home": "Thurlaston Magpies Junior U12 Raptors",
+     "away": "Beaumont Park U12 Tigers"
+    },
+    {
+     "home": "Asfordby U12 Foxes",
+     "away": "Thompsons United U12 Blazes"
+    },
+    {
+     "home": "Hinckley Town Juniors U12 Dragons",
+     "away": "Community Football Academy U12 Shubaan"
+    },
+    {
+     "home": "Ibstock United Juniors U12 Tigers",
+     "away": "Oadby Owls U12 Tawnys"
+    },
+    {
+     "home": "Market Bosworth Town Juniors U12",
+     "away": "Thurmaston Magpies Junior U12 Lightning"
+    },
+    {
+     "home": "Quorn U12 Panthers",
+     "away": "Stoke Golding U12 Dragons"
+    },
+    {
+     "home": "Thurmaston Magpies Junior U12 Storm",
+     "away": "AFC Barwell U12 Dragons"
+    },
+    {
+     "home": "Highfield Rangers J&Y U12 Tigers",
+     "away": "AFC Market Bosworth Juniors U12 Wolves"
+    }
    ]
   },
   {
@@ -2392,7 +2529,216 @@
      "venue": "ELIZABETH PARK"
     }
    ],
-   "results": []
+   "results": [
+    {
+     "date": "29/11/26",
+     "home": "Cosby United Youth & Junior U12 Sharks",
+     "away": "Birstall United U12 Bears",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "date": "29/11/26",
+     "home": "Coalville Town Ravens U12 Ravens",
+     "away": "Anstey Nomads U12 24's",
+     "hs": 3,
+     "as": 0
+    },
+    {
+     "date": "29/11/26",
+     "home": "Community Football Academy U12",
+     "away": "Stoneygate Lions U12 Blues",
+     "hs": 1,
+     "as": 1,
+     "pens": [
+      3,
+      1
+     ]
+    },
+    {
+     "date": "29/11/26",
+     "home": "Houghton Rangers Junior U12 Foxes",
+     "away": "Saffron Dynamo U12 Phoenix",
+     "hs": 2,
+     "as": 2,
+     "pens": [
+      3,
+      5
+     ]
+    },
+    {
+     "date": "29/11/26",
+     "home": "Kibworth Town U12 Eagles",
+     "away": "Harborough Town Juniors U12 2012",
+     "hs": 4,
+     "as": 2
+    },
+    {
+     "date": "29/11/26",
+     "home": "Kirby Muxloe U12 88's",
+     "away": "Barrow Town U12 Eagles",
+     "hs": 3,
+     "as": 4
+    },
+    {
+     "date": "29/11/26",
+     "home": "Sporting Markfield U12 Foxes",
+     "away": "Chetwynd A U12 Cobras",
+     "hs": 5,
+     "as": 2
+    },
+    {
+     "date": "15/11/26",
+     "home": "Glen Villa Juniors U12 Panthers",
+     "away": "Karma Leicester F.C. U12",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "date": "15/11/26",
+     "home": "Anstey Nomads U12 24's",
+     "away": "Rothley Imps Junior U12 Warriors",
+     "hs": 4,
+     "as": 4,
+     "pens": [
+      3,
+      1
+     ]
+    },
+    {
+     "date": "15/11/26",
+     "home": "Anstey Nomads U12 Reds",
+     "away": "Birstall United U12 Bears",
+     "hs": 1,
+     "as": 2
+    },
+    {
+     "date": "15/11/26",
+     "home": "Anstey Nomads U12 Swifts",
+     "away": "Whetstone Athletic U12 Panthers",
+     "hs": 0,
+     "as": 4
+    },
+    {
+     "date": "15/11/26",
+     "home": "Barrow Town U12 Eagles",
+     "away": "Borough Alliance Junior U12 Wolves",
+     "hs": 3,
+     "as": 1
+    },
+    {
+     "date": "15/11/26",
+     "home": "Chetwynd A U12 Cobras",
+     "away": "GNG Juniors U12 Lions",
+     "hs": 2,
+     "as": 2,
+     "pens": [
+      4,
+      3
+     ]
+    },
+    {
+     "date": "15/11/26",
+     "home": "Dunton & Broughton United Jnrs U12 Tiger",
+     "away": "Oadby Owls U12 Eagles",
+     "hs": 4,
+     "as": 3
+    },
+    {
+     "date": "15/11/26",
+     "home": "Fleckney Athletic Junior U12 Foxes",
+     "away": "Saffron Dynamo U12 Phoenix",
+     "hs": 0,
+     "as": 5
+    },
+    {
+     "date": "15/11/26",
+     "home": "Hinckley Town Juniors U12 Warriors",
+     "away": "Community Football Academy U12",
+     "hs": 2,
+     "as": 2,
+     "pens": [
+      2,
+      4
+     ]
+    },
+    {
+     "date": "15/11/26",
+     "home": "Houghton Rangers Junior U12 Foxes",
+     "away": "Uppingham Town U12",
+     "hs": 6,
+     "as": 3
+    },
+    {
+     "date": "15/11/26",
+     "home": "Lutterworth Athletic Youth U12 Thunder",
+     "away": "Kibworth Town U12 Eagles",
+     "hs": 4,
+     "as": 5
+    },
+    {
+     "date": "15/11/26",
+     "home": "Mowbray Rangers U12 Jaguars",
+     "away": "Kegworth Imps U12",
+     "hs": 1,
+     "as": 12
+    },
+    {
+     "date": "15/11/26",
+     "home": "Rothley Imps Junior U12 Raptors",
+     "away": "Coalville Town Ravens U12 Ravens",
+     "hs": 1,
+     "as": 1,
+     "pens": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "15/11/26",
+     "home": "Sporting Markfield U12 Foxes",
+     "away": "Groby Juniors U12 Spartans",
+     "hs": 4,
+     "as": 1
+    },
+    {
+     "date": "15/11/26",
+     "home": "Wigston Willow U12 Pumas",
+     "away": "Harborough Town Juniors U12 2012",
+     "hs": 0,
+     "as": 9
+    }
+   ],
+   "last16": [
+    {
+     "home": "Cosby United Youth & Junior U12 Sharks",
+     "away": "Birstall United U12 Bears"
+    },
+    {
+     "home": "Coalville Town Ravens U12 Ravens",
+     "away": "Anstey Nomads U12 24's"
+    },
+    {
+     "home": "Community Football Academy U12",
+     "away": "Stoneygate Lions U12 Blues"
+    },
+    {
+     "home": "Houghton Rangers Junior U12 Foxes",
+     "away": "Saffron Dynamo U12 Phoenix"
+    },
+    {
+     "home": "Kibworth Town U12 Eagles",
+     "away": "Harborough Town Juniors U12 2012"
+    },
+    {
+     "home": "Kirby Muxloe U12 88's",
+     "away": "Barrow Town U12 Eagles"
+    },
+    {
+     "home": "Sporting Markfield U12 Foxes",
+     "away": "Chetwynd A U12 Cobras"
+    }
+   ]
   },
   {
    "name": "U13 League Cup",
@@ -2616,6 +2962,40 @@
       4,
       3
      ]
+    }
+   ],
+   "last16": [
+    {
+     "home": "AFC Barwell U13 Arrows",
+     "away": "Oadby Owls U13 Greys"
+    },
+    {
+     "home": "AFC Andrews U13 Lions",
+     "away": "Rothley Imps Junior U13 Rockets"
+    },
+    {
+     "home": "Coalville Town Ravens U13 Redwings",
+     "away": "Ibstock United Juniors U13 Lions"
+    },
+    {
+     "home": "Highfield Rangers J&Y U13 Jaguars",
+     "away": "Borough Alliance Junior U13 Falcons"
+    },
+    {
+     "home": "Houghton Rangers Junior U13",
+     "away": "Thurmaston Magpies Junior U13 Storm"
+    },
+    {
+     "home": "Heather Juniors U13 Jaguars",
+     "away": "Wigston Willow U13 Spitfires"
+    },
+    {
+     "home": "Studs Junior U13",
+     "away": "Glenfield United FC U13 Hawks"
+    },
+    {
+     "home": "Whetstone Athletic U13 Jaguars",
+     "away": "Oadby Owls U13 Hawks"
     }
    ]
   },
@@ -2846,6 +3226,40 @@
      "hs": 2,
      "as": 3
     }
+   ],
+   "last16": [
+    {
+     "home": "Aylestone Park Youth U13 94",
+     "away": "Coalville Town Ravens U13 Ravens"
+    },
+    {
+     "home": "Coalville Town Ravens U13 Rooks",
+     "away": "Harborough Town Juniors U13 94"
+    },
+    {
+     "home": "Allexton & New Parks Junior U13 Hawks",
+     "away": "North Kilworth Junior & Youth U13 Lions"
+    },
+    {
+     "home": "Corby Kingswood U13 Vikings",
+     "away": "Royce Rangers U13 Avengers"
+    },
+    {
+     "home": "Harborough Town Juniors U13 ETP Sunday",
+     "away": "Saffron Dynamo U13 Sparks"
+    },
+    {
+     "home": "Hinckley Borough FC U13 Youth",
+     "away": "Community Football Academy U13"
+    },
+    {
+     "home": "Leicester Nirvana Juniors U13 Reds",
+     "away": "Melton Town U13 Panthers"
+    },
+    {
+     "home": "Lutterworth Athletic Youth U13 Lightning",
+     "away": "Allexton & New Parks Junior U13 Magpies"
+    }
    ]
   },
   {
@@ -3069,6 +3483,36 @@
      "away": "Thurnby Rangers U13 Youth",
      "hs": 3,
      "as": 4
+    }
+   ],
+   "last16": [
+    {
+     "home": "Allexton & New Parks Junior U13 Eagles",
+     "away": "Desford FC U13 Blues"
+    },
+    {
+     "home": "Countesthorpe C.F. U13",
+     "away": "Whetstone Athletic U13 Lions"
+    },
+    {
+     "home": "Narborough Foxes U13 Orange",
+     "away": "Coalville Town Ravens U13 Roosters"
+    },
+    {
+     "home": "FC Burbage U13 Leopards",
+     "away": "Croft Juniors 2013 U13 Royals"
+    },
+    {
+     "home": "Melton Foxes FC U13 United",
+     "away": "Weddington Sports U13 Wolves"
+    },
+    {
+     "home": "Rothley Imps Junior U13 Raptors",
+     "away": "Harborough Town Juniors U13 2022"
+    },
+    {
+     "home": "Shepshed Dynamo Youth & Junior U13 Cobra",
+     "away": "Thurnby Rangers U13 Youth"
     }
    ]
   }
