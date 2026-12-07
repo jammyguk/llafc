@@ -434,8 +434,12 @@ function cupRoad(c,nm,us){
   // Teams still in: winners of the latest round of results; or, if the next round is already fixed, the teams in it.
   let alive=[],lastScore={};
   if(rkeys.length){rounds[rkeys[rkeys.length-1]].ties.forEach(r=>{const w=winOf(r);if(w){alive.push(w);lastScore[w]=(U(w)==U(r.home)?r.hs+"-"+r.as:r.as+"-"+r.hs)+(r.pens?"p":"");}});}
-  const fixedRound=futFx.length>0;
-  if(fixedRound){alive=[];futFx.forEach(x=>{alive.push(x.f.home,x.f.away);});}
+  // Fixtures dated on or before the latest results are unplayed ties of that same round, so those teams are still in but the next round is not drawn.
+  const lastKey=rkeys.length?+rkeys[rkeys.length-1]:0;
+  const nextFx=futFx.filter(x=>tsd(x.p.date)>lastKey), sameFx=futFx.filter(x=>tsd(x.p.date)<=lastKey);
+  const fixedRound=nextFx.length>0;
+  if(fixedRound){alive=[];nextFx.forEach(x=>{alive.push(x.f.home,x.f.away);});}
+  else sameFx.forEach(x=>{alive.push(x.f.home,x.f.away);});
   const inCup=alive.some(t=>U(t)==us);
   const open=k=>STATE.cx[nm+"|"+k];
   const tog=(k,label)=>pick("cx",nm+"|"+k,(open(k)?"- ":"+ ")+label,false);
