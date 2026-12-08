@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-07 14:06:12 UTC",
+    "updated": "2026-12-08 15:23:05 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -9891,46 +9891,6 @@
             "name": "U13 Division 3",
             "fixtures": [
                 {
-                    "fixtureDateTime": "22\/11\/26 10:30",
-                    "homeTeam": "Oadby Owls U13 Juniors",
-                    "awayTeam": "AFC Andrews U13 Warriors",
-                    "location": "Beauchamp College 3G LE2 5TP",
-                    "competition": "U13s MG Digital Div 3",
-                    "status": "Postponed Match Notes: 14 days AFC Andrews"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "AFC Andrews U13 Warriors",
-                    "awayTeam": "Oadby Owls U13 Juniors",
-                    "location": "AYLESTONE RECREATION GROUND",
-                    "competition": "U13s MG Digital Div 3",
-                    "status": "Postponed"
-                },
-                {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "AFC Andrews U13 Warriors",
-                    "awayTeam": "Leicester Nirvana Juniors U13 Reds",
-                    "location": "AYLESTONE RECREATION GROUND",
-                    "competition": "U13s MG Digital Div 3",
-                    "status": "Postponed"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "AFC Andrews U13 Warriors",
-                    "awayTeam": "Oadby Owls U13 Tawnys",
-                    "location": "AYLESTONE RECREATION GROUND",
-                    "competition": "U13s MG Digital Div 3",
-                    "status": "Postponed"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "AFC Andrews U13 Warriors",
-                    "awayTeam": "North Kilworth Junior &amp; Youth U13 Lions",
-                    "location": "AYLESTONE RECREATION GROUND",
-                    "competition": "U13s MG Digital Div 3",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Aylestone Park Youth U13 Youth",
                     "awayTeam": "Anstey Nomads U13 78's",
@@ -9980,27 +9940,11 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "North Kilworth Junior &amp; Youth U13 Lions",
-                    "awayTeam": "AFC Andrews U13 Warriors",
-                    "location": "SOUTH KILWORTH RECREATION GROUND",
-                    "competition": "U13s MG Digital Div 3",
-                    "status": "Postponed"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Oadby Owls U13 Juniors",
                     "awayTeam": "Hinckley Borough FC U13 Youth",
                     "location": "Beauchamp College 3G LE2 5TP",
                     "competition": "U13s MG Digital Div 3",
                     "status": ""
-                },
-                {
-                    "fixtureDateTime": "03\/01\/27 10:30",
-                    "homeTeam": "AFC Andrews U13 Warriors",
-                    "awayTeam": "Market Bosworth Town Juniors U13 Knights",
-                    "location": "AYLESTONE RECREATION GROUND",
-                    "competition": "U13s MG Digital Div 3",
-                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -10161,18 +10105,27 @@
                     "location": "BEAUCHAMP COLLEGE",
                     "competition": "U13s MG Digital Div 3",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 10:30",
+                    "homeTeam": "AFC Andrews U13 Warriors",
+                    "awayTeam": "Oadby Owls U13 Tawnys",
+                    "location": "AYLESTONE RECREATION GROUND",
+                    "competition": "U13s MG Digital Div 3",
+                    "status": "Postponed",
+                    "removed": true
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 10:30",
+                    "homeTeam": "AFC Andrews U13 Warriors",
+                    "awayTeam": "North Kilworth Junior &amp; Youth U13 Lions",
+                    "location": "AYLESTONE RECREATION GROUND",
+                    "competition": "U13s MG Digital Div 3",
+                    "status": "Postponed",
+                    "removed": true
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "AFC Andrews U13 Warriors",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Leicester Nirvana Juniors U13 Reds",
-                    "division": "U13s MG Digital Div 3"
-                },
                 {
                     "fixtureDateTime": "06\/12\/26 10:30",
                     "homeTeam": "Allexton &amp; New Parks Junior U13 Hawks",
@@ -10198,15 +10151,6 @@
                     "homeScore": "1",
                     "awayScore": "0",
                     "awayTeam": "North Kilworth Junior &amp; Youth U13 Lions",
-                    "division": "U13s MG Digital Div 3"
-                },
-                {
-                    "fixtureDateTime": "29\/11\/26 10:30",
-                    "homeTeam": "AFC Andrews U13 Warriors",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Oadby Owls U13 Juniors",
                     "division": "U13s MG Digital Div 3"
                 },
                 {
@@ -10243,15 +10187,6 @@
                     "homeScore": "0",
                     "awayScore": "4",
                     "awayTeam": "Leicester Nirvana Juniors U13 Reds",
-                    "division": "U13s MG Digital Div 3"
-                },
-                {
-                    "fixtureDateTime": "22\/11\/26 10:30",
-                    "homeTeam": "Oadby Owls U13 Juniors",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "AFC Andrews U13 Warriors",
                     "division": "U13s MG Digital Div 3"
                 },
                 {
@@ -10309,15 +10244,6 @@
                     "division": "U13s MG Digital Div 3"
                 },
                 {
-                    "fixtureDateTime": "25\/10\/26 10:30",
-                    "homeTeam": "Market Bosworth Town Juniors U13 Knights",
-                    "score": "5 - 0 (HT 0-0)",
-                    "homeScore": "5",
-                    "awayScore": "0",
-                    "awayTeam": "AFC Andrews U13 Warriors",
-                    "division": "U13s MG Digital Div 3"
-                },
-                {
                     "fixtureDateTime": "11\/10\/26 10:30",
                     "homeTeam": "Aylestone Park Youth U13 Youth",
                     "score": "2 - 2",
@@ -10350,15 +10276,6 @@
                     "score": "0 - 0 (HT 0-0)",
                     "homeScore": "0",
                     "awayScore": "0",
-                    "awayTeam": "Allexton &amp; New Parks Junior U13 Hawks",
-                    "division": "U13s MG Digital Div 3"
-                },
-                {
-                    "fixtureDateTime": "04\/10\/26 10:30",
-                    "homeTeam": "AFC Andrews U13 Warriors",
-                    "score": "0 - 3",
-                    "homeScore": "0",
-                    "awayScore": "3",
                     "awayTeam": "Allexton &amp; New Parks Junior U13 Hawks",
                     "division": "U13s MG Digital Div 3"
                 },
@@ -10417,30 +10334,12 @@
                     "division": "U13s MG Digital Div 3"
                 },
                 {
-                    "fixtureDateTime": "20\/09\/26 10:30",
-                    "homeTeam": "Oadby Owls U13 Tawnys",
-                    "score": "9 - 0",
-                    "homeScore": "9",
-                    "awayScore": "0",
-                    "awayTeam": "AFC Andrews U13 Warriors",
-                    "division": "U13s MG Digital Div 3"
-                },
-                {
                     "fixtureDateTime": "06\/09\/26 10:30",
                     "homeTeam": "Allexton &amp; New Parks Junior U13 Hawks",
                     "score": "0 - 7",
                     "homeScore": "0",
                     "awayScore": "7",
                     "awayTeam": "North Kilworth Junior &amp; Youth U13 Lions",
-                    "division": "U13s MG Digital Div 3"
-                },
-                {
-                    "fixtureDateTime": "06\/09\/26 10:30",
-                    "homeTeam": "Anstey Nomads U13 78's",
-                    "score": "4 - 1",
-                    "homeScore": "4",
-                    "awayScore": "1",
-                    "awayTeam": "AFC Andrews U13 Warriors",
                     "division": "U13s MG Digital Div 3"
                 },
                 {
@@ -11090,7 +10989,7 @@
                     "awayTeam": "Borough Alliance Junior U13 Falcons",
                     "location": "BEAUMONT LEYS SCHOOL",
                     "competition": "Under 13 Division 5",
-                    "status": ""
+                    "status": "Postponed Match Notes: broken fixture Borough"
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
@@ -11952,14 +11851,6 @@
                     "homeTeam": "Whetstone Athletic U13 Jaguars",
                     "awayTeam": "Coalville Town Ravens U13 Redwings",
                     "location": "Whetstone Juniors Lutterworth Road LE8 6NA",
-                    "competition": "Under 13 Division 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "07\/02\/27 10:30",
-                    "homeTeam": "AFC Barwell U13 Arrows",
-                    "awayTeam": "Wigston Willow U13 Spitfires",
-                    "location": "AFC BARWELL",
                     "competition": "Under 13 Division 6",
                     "status": ""
                 },
@@ -15454,20 +15345,20 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Mountsorrel Juniors U13 Tigers",
-                    "awayTeam": "Riverside United Junior U13 Eagles",
-                    "location": "Cedars academy 3G Wanlip Lane Birstall LE4 4GH",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Birstall United U13 Wolves",
                     "awayTeam": "Royce Rangers U13 Spartans",
                     "location": "BIRSTALL UNITED FOOTBALL CLUB",
                     "competition": "Under 13 Division 11",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 12:30",
+                    "homeTeam": "Mountsorrel Juniors U13 Tigers",
+                    "awayTeam": "Riverside United Junior U13 Eagles",
+                    "location": "Cedars academy 3G Wanlip Lane Birstall LE4 4GH",
+                    "competition": "Under 13 Division 11",
+                    "status": "Match Notes: due to unfit Halstead road ground"
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 14:00",
