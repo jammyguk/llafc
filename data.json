@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-09 15:09:49 UTC",
+    "updated": "2026-12-10 20:48:21 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -608,7 +608,7 @@
                     "awayTeam": "Kirby Muxloe U12 Kings",
                     "location": "BLABY AND WHETSTONE YOUTH CLUB",
                     "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
+                    "status": "Postponed"
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
@@ -12265,7 +12265,7 @@
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Anstey Nomads U13 Swift Boys",
                     "awayTeam": "Kegworth Imps U13",
-                    "location": "ANSTEY NOMADS FC",
+                    "location": "BEAUMONT PARK",
                     "competition": "Under 13 Division 7",
                     "status": ""
                 },
@@ -12948,7 +12948,7 @@
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Anstey Nomads U13 47's",
                     "awayTeam": "Asfordby U13 Tigers",
-                    "location": "THE MARTIN HIGH SCHOOL",
+                    "location": "ANSTEY NOMADS FC",
                     "competition": "Under 13 Division 8",
                     "status": "Match Notes: KO change on the 14 day rule"
                 },
