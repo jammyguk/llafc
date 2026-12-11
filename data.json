@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-10 20:48:21 UTC",
+    "updated": "2026-12-11 10:53:08 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -178,7 +178,7 @@
                     "awayTeam": "Harborough Town Juniors U12 Reds Sunday",
                     "location": "Harborough Town FC LE16 9HF",
                     "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Harborough ETP"
                 },
                 {
                     "fixtureDateTime": "24\/01\/27 10:30",
@@ -2230,7 +2230,7 @@
                     "awayTeam": "Anstey Nomads U12 24's",
                     "location": "BROUGHTON ASTLEY LEISURE CENTRE",
                     "competition": "Under 12 Division 4 Cotton Counselling",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Anstey"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
@@ -2922,14 +2922,6 @@
             "name": "U12 Division 5",
             "fixtures": [
                 {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "Harborough Town Juniors U12 2012",
-                    "awayTeam": "Groby Juniors U12 Spartans",
-                    "location": "Harborough Town FC LE16 9HF",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Anstey Nomads U12 Swifts",
                     "awayTeam": "Harborough Town Juniors U12 2012",
@@ -2943,7 +2935,7 @@
                     "awayTeam": "Lutterworth Athletic Youth U12 Thunder",
                     "location": "MOWBRAY RANGERS FC",
                     "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Lutterworth"
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
@@ -2975,7 +2967,7 @@
                     "awayTeam": "Anstey Nomads U12 Swifts",
                     "location": "Steve Rendall Park Hall Lane LE17 4LN",
                     "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Anstey"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
@@ -3203,15 +3195,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "Harborough Town Juniors U12 2012",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Groby Juniors U12 Spartans",
-                    "division": "U12 Industrial Laundry Equipment Div 5"
-                },
                 {
                     "fixtureDateTime": "06\/12\/26 12:30",
                     "homeTeam": "Saffron Dynamo U12 Phoenix",
@@ -4292,7 +4275,7 @@
                     "awayTeam": "Melton Foxes FC U12 Lions",
                     "location": "CLARENDON PARK",
                     "competition": "Under 12 Division 7",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Melton"
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
@@ -4878,14 +4861,6 @@
             "name": "U12 Division 8",
             "fixtures": [
                 {
-                    "fixtureDateTime": "06\/12\/26 10:30",
-                    "homeTeam": "Aylestone Park Youth U12 94",
-                    "awayTeam": "Quorn U12 Panthers",
-                    "location": "AYLESTONE PARK",
-                    "competition": "Under 12 Division 8",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Mountsorrel Juniors U12 Tigers",
                     "awayTeam": "Aylestone Park Youth U12 94",
@@ -5159,15 +5134,6 @@
                     "homeScore": "1",
                     "awayScore": "2",
                     "awayTeam": "Coalville Town Ravens U12 Rooks",
-                    "division": "Under 12 Division 8"
-                },
-                {
-                    "fixtureDateTime": "06\/12\/26 10:30",
-                    "homeTeam": "Aylestone Park Youth U12 94",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Quorn U12 Panthers",
                     "division": "Under 12 Division 8"
                 },
                 {
@@ -5587,7 +5553,7 @@
                     "awayTeam": "Asfordby U12 Foxes",
                     "location": "RATBY SPORTS CLUB",
                     "competition": "Under 12 Division 9",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Anstey"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -6220,7 +6186,7 @@
                     "awayTeam": "Sileby Juniors U12 Sparrow Hawks",
                     "location": "BEAUMONT PARK",
                     "competition": "Under 12 Division 10",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 day Sileby"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -6724,7 +6690,7 @@
                     "awayTeam": "Royce Rangers U12 Raiders",
                     "location": "SOUTH KILWORTH RECREATION GROUND",
                     "competition": "Under 12 Division 11",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Royce"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
@@ -6756,7 +6722,7 @@
                     "awayTeam": "Coalville Town Ravens U12 Redwings",
                     "location": "IVESHEAD SCHOOL",
                     "competition": "Under 12 Division 11",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Shepshed"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 12:30",
@@ -7729,7 +7695,7 @@
                     "awayTeam": "Birstall United U12 Lions",
                     "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 13",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Birstall"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -7745,7 +7711,7 @@
                     "awayTeam": "Hinckley RFC U12 Stars",
                     "location": "BIRSTALL UNITED FOOTBALL CLUB",
                     "competition": "Under 12 Division 13",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Birstall"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -7761,7 +7727,7 @@
                     "awayTeam": "Thurlaston Magpies Junior U12 Falcons",
                     "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 13",
-                    "status": "Postponed Match Notes: Venue nit available"
+                    "status": "Postponed Match Notes: Venue not available"
                 },
                 {
                     "fixtureDateTime": "10\/01\/27 10:30",
@@ -8326,7 +8292,7 @@
                     "awayTeam": "Riverside United Junior U12 Seahawks",
                     "location": "SILEBY MEMORIAL PARK",
                     "competition": "Under 12 Division 14",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Sileby"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 14:00",
@@ -13054,7 +13020,7 @@
                     "awayTeam": "Heather Juniors U13 Hurricanes",
                     "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
                     "competition": "Under 13 Division 8",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Heather"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
