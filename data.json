@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-11 10:53:08 UTC",
+    "updated": "2026-12-12 20:07:33 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -608,7 +608,7 @@
                     "awayTeam": "Kirby Muxloe U12 Kings",
                     "location": "BLABY AND WHETSTONE YOUTH CLUB",
                     "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": "Postponed"
+                    "status": ""
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
@@ -688,7 +688,7 @@
                     "awayTeam": "Blaby &amp; Whetstone U12 Rangers",
                     "location": "Halstead Rd Playing Fields Mountsorrel LE12 7HD",
                     "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
+                    "status": "Postponed Match Notes: 14 days Blaby"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 14:00",
@@ -3007,7 +3007,7 @@
                     "awayTeam": "Lutterworth Athletic Youth U12 Thunder",
                     "location": "RATBY SPORTS CLUB",
                     "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": ""
+                    "status": "Postponed Match Notes: 14 days Anstey"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -8952,6 +8952,14 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Lutterworth Athletic Youth U13 Lightning",
+                    "awayTeam": "East Goscote United U13 Boys",
+                    "location": "LUTTERWORTH FOOTBALL ACADEMY",
+                    "competition": "Under 13 Div 1D&amp;J Mobile Catering Ltd",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "07\/02\/27 12:30",
                     "homeTeam": "Allexton &amp; New Parks Junior U13 Magpies",
                     "awayTeam": "Saffron Dynamo U13 Sparks",
@@ -9471,6 +9479,14 @@
                 },
                 {
                     "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Corby Kingswood U13 Vikings",
+                    "awayTeam": "Blaby &amp; Whetstone U13 Blues",
+                    "location": "CORBY KINGSWOOD JUNIORS FC",
+                    "competition": "U13s Norths of Leicester Div 2",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
                     "homeTeam": "Melton Town U13",
                     "awayTeam": "Beaumont Park U13 Lions",
                     "location": "MELTON SPORTS VILLAGE",
@@ -9482,14 +9498,6 @@
                     "homeTeam": "Coalville Town Ravens U13 Rooks",
                     "awayTeam": "Melton Town U13 Panthers",
                     "location": "COALVILLE FC (VOLTAGE SOLUTIONS STADIUM)",
-                    "competition": "U13s Norths of Leicester Div 2",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "07\/02\/27 12:30",
-                    "homeTeam": "Community Football Academy U13 Kickstart",
-                    "awayTeam": "Coalville Town Ravens U13 Rooks",
-                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
                     "competition": "U13s Norths of Leicester Div 2",
                     "status": ""
                 }
@@ -9981,17 +9989,25 @@
                 },
                 {
                     "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Market Bosworth Town Juniors U13 Knights",
+                    "awayTeam": "Oadby Owls U13 Tawnys",
+                    "location": "MARKET BOSWORTH SPORTS CLUB",
+                    "competition": "U13s MG Digital Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
                     "homeTeam": "North Kilworth Junior &amp; Youth U13 Lions",
-                    "awayTeam": "Oadby Owls U13 Juniors",
+                    "awayTeam": "Anstey Nomads U13 78's",
                     "location": "SOUTH KILWORTH RECREATION GROUND",
                     "competition": "U13s MG Digital Div 3",
                     "status": ""
                 },
                 {
                     "fixtureDateTime": "07\/02\/27 10:30",
-                    "homeTeam": "Oadby Owls U13 Tawnys",
-                    "awayTeam": "Anstey Nomads U13 78's",
-                    "location": "BEAUCHAMP COLLEGE",
+                    "homeTeam": "Oadby Owls U13 Juniors",
+                    "awayTeam": "Allexton &amp; New Parks Junior U13 Hawks",
+                    "location": "Beauchamp College 3G LE2 5TP",
                     "competition": "U13s MG Digital Div 3",
                     "status": ""
                 },
@@ -10865,14 +10881,6 @@
             "name": "U13 Division 5",
             "fixtures": [
                 {
-                    "fixtureDateTime": "06\/12\/26 10:30",
-                    "homeTeam": "Studs Junior U13",
-                    "awayTeam": "Thurlaston Magpies Junior U13 Magpies",
-                    "location": "WINSTANLEY COMMUNITY COLLEGE",
-                    "competition": "Under 13 Division 5",
-                    "status": "Postponed Match Notes: broken fixture Thurlaston"
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Borough Alliance Junior U13 Bears",
                     "awayTeam": "Kirby Muxloe U13 Knights",
@@ -11146,15 +11154,6 @@
                     "homeScore": "4",
                     "awayScore": "1",
                     "awayTeam": "Borough Alliance Junior U13 Bears",
-                    "division": "Under 13 Division 5"
-                },
-                {
-                    "fixtureDateTime": "06\/12\/26 10:30",
-                    "homeTeam": "Studs Junior U13",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Thurlaston Magpies Junior U13 Magpies",
                     "division": "Under 13 Division 5"
                 },
                 {
@@ -11753,22 +11752,6 @@
                 },
                 {
                     "fixtureDateTime": "07\/02\/27 10:30",
-                    "homeTeam": "Dunton &amp; Broughton United Jnrs U13 Panth",
-                    "awayTeam": "Thompsons United U13 Sparks",
-                    "location": "BROUGHTON ASTLEY LEISURE CENTRE",
-                    "competition": "Under 13 Division 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "07\/02\/27 10:30",
-                    "homeTeam": "Loughborough Dynamo Junior U13 Ambers",
-                    "awayTeam": "AFC Andrews U13 Lions",
-                    "location": "NANPANTAN SPORTS GROUND",
-                    "competition": "Under 13 Division 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "07\/02\/27 10:30",
                     "homeTeam": "Loughborough Dynamo Junior U13 Ambers",
                     "awayTeam": "Wigston Willow U13 Spitfires",
                     "location": "NANPANTAN SPORTS GROUND",
@@ -11804,14 +11787,6 @@
                     "homeTeam": "Coalville Town Ravens U13 Redwings",
                     "awayTeam": "Whetstone Athletic U13 Jaguars",
                     "location": "THE NEWBRIDGE SCHOOL",
-                    "competition": "Under 13 Division 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "07\/02\/27 12:30",
-                    "homeTeam": "Oadby Owls U13 Greys",
-                    "awayTeam": "Whetstone Athletic U13 Jaguars",
-                    "location": "Beauchamp College 3G LE2 5TP",
                     "competition": "Under 13 Division 6",
                     "status": ""
                 }
