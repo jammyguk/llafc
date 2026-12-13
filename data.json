@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-13 15:48:35 UTC",
+    "updated": "2026-12-13 16:23:29 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -15417,14 +15417,6 @@
             "name": "U13 Division 11",
             "fixtures": [
                 {
-                    "fixtureDateTime": "13\/12\/26 14:00",
-                    "homeTeam": "Melton Foxes FC U13 Pumas",
-                    "awayTeam": "Ambleside Junior U13 Nomads",
-                    "location": "Mars Sports Ground, Saxby Rd, Melton, LE13 1BP.",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "AFC Barwell U13 Rhinos",
                     "awayTeam": "Melton Foxes FC U13 Pumas",
@@ -15722,6 +15714,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "13\/12\/26 14:00",
+                    "homeTeam": "Melton Foxes FC U13 Pumas",
+                    "score": "8 - 0 (HT 4-0)",
+                    "homeScore": "8",
+                    "awayScore": "0",
+                    "awayTeam": "Ambleside Junior U13 Nomads",
+                    "division": "Under 13 Division 11"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Birstall United U13 Wolves",
