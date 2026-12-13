@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-13 16:58:49 UTC",
+    "updated": "2026-12-13 17:33:39 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -2199,7 +2199,7 @@
                     "awayTeam": "GNG Juniors U12 Lions",
                     "location": "RATBY SPORTS CLUB",
                     "competition": "Under 12 Division 4 Cotton Counselling",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: broken fixture GNG"
                 },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
@@ -2967,14 +2967,6 @@
                     "status": "Postponed Match Notes: 14 days Lutterworth"
                 },
                 {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Sporting Markfield U12 Foxes",
-                    "awayTeam": "Oadby Owls U12 Eagles",
-                    "location": "SOUTH CHARNWOOD HIGH SCHOOL",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Lutterworth Athletic Youth U12 Thunder",
                     "awayTeam": "Anstey Nomads U12 Swifts",
@@ -3233,6 +3225,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Lutterworth Athletic Youth U12 Thunder",
+                    "division": "U12 Industrial Laundry Equipment Div 5"
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 10:30",
+                    "homeTeam": "Sporting Markfield U12 Foxes",
+                    "score": "0 - 1",
+                    "homeScore": "0",
+                    "awayScore": "1",
+                    "awayTeam": "Oadby Owls U12 Eagles",
                     "division": "U12 Industrial Laundry Equipment Div 5"
                 },
                 {
@@ -4323,14 +4324,6 @@
                     "status": "Postponed Match Notes: 14 days Melton"
                 },
                 {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "Community Football Academy U12 Shubaan",
-                    "awayTeam": "Highfield Rangers J&amp;Y U12 Tigers",
-                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
-                    "competition": "Under 12 Division 7",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Highfield Rangers J&amp;Y U12 Tigers",
                     "awayTeam": "Oadby Owls U12 Tawnys",
@@ -4524,6 +4517,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "13\/12\/26 12:30",
+                    "homeTeam": "Community Football Academy U12 Shubaan",
+                    "score": "2 - 0",
+                    "homeScore": "2",
+                    "awayScore": "0",
+                    "awayTeam": "Highfield Rangers J&amp;Y U12 Tigers",
+                    "division": "Under 12 Division 7"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "AFC Barwell U12 Dragons",
@@ -4925,14 +4927,6 @@
         "u12-div8": {
             "name": "U12 Division 8",
             "fixtures": [
-                {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "AFC Market Bosworth Juniors U12 Wolves",
-                    "awayTeam": "Thurmaston Magpies Junior U12 Storm",
-                    "location": "ALANS WAY SPORTS FIELD",
-                    "competition": "Under 12 Division 8",
-                    "status": ""
-                },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Aylestone Park Youth U12 94",
@@ -10704,8 +10698,8 @@
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "AFC Andrews U13 Cobras",
-                    "score": "6 - 2",
-                    "homeScore": "6",
+                    "score": "5 - 2",
+                    "homeScore": "5",
                     "awayScore": "2",
                     "awayTeam": "FC Burbage U13 Panthers",
                     "division": "Under 13 Division 4"
