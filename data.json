@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-13 18:08:23 UTC",
+    "updated": "2026-12-13 18:43:32 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6227,14 +6227,6 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Beaumont Park U12 Tigers",
-                    "awayTeam": "Kibworth Town U12 Falcons",
-                    "location": "BEAUMONT PARK",
-                    "competition": "Under 12 Division 10",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Croft Juniors 2013 U12 Diamonds",
                     "awayTeam": "Groby Juniors U12 Gladiators",
                     "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
@@ -6246,6 +6238,14 @@
                     "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
                     "awayTeam": "Allexton &amp; New Parks Junior U12 Hawks",
                     "location": "BROUGHTON ASTLEY LEISURE CENTRE",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Beaumont Park U12 Tigers",
+                    "awayTeam": "Kibworth Town U12 Falcons",
+                    "location": "BEAUMONT PARK",
                     "competition": "Under 12 Division 10",
                     "status": ""
                 },
@@ -7801,6 +7801,14 @@
                     "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 13",
                     "status": "Postponed Match Notes: Venue not available"
+                },
+                {
+                    "fixtureDateTime": "10\/01\/27 10:30",
+                    "homeTeam": "Glenfield United FC U12 Foxes",
+                    "awayTeam": "Birstall United U12 Lions",
+                    "location": "BEAUMONT LEYS SCHOOL",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
                 },
                 {
                     "fixtureDateTime": "10\/01\/27 10:30",
