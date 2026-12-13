@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-13 15:13:33 UTC",
+    "updated": "2026-12-13 15:48:35 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -5765,7 +5765,7 @@
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Anstey Nomads U12 22's",
-                    "score": "0 - 5",
+                    "score": "0 - 5 (HT 0-3)",
                     "homeScore": "0",
                     "awayScore": "5",
                     "awayTeam": "Kirby Muxloe U12 Knights",
@@ -6223,14 +6223,6 @@
                     "status": "Postponed"
                 },
                 {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "Allexton &amp; New Parks Junior U12 Hawks",
-                    "awayTeam": "Coalville Town Ravens U12 Robins",
-                    "location": "THE HEREWOODE ACADEMY",
-                    "competition": "Under 12 Division 10",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Beaumont Park U12 Tigers",
                     "awayTeam": "Kibworth Town U12 Falcons",
@@ -6408,6 +6400,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "13\/12\/26 12:30",
+                    "homeTeam": "Allexton &amp; New Parks Junior U12 Hawks",
+                    "score": "2 - 4",
+                    "homeScore": "2",
+                    "awayScore": "4",
+                    "awayTeam": "Coalville Town Ravens U12 Robins",
+                    "division": "Under 12 Division 10"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
@@ -8337,14 +8338,6 @@
             "name": "U12 Division 14",
             "fixtures": [
                 {
-                    "fixtureDateTime": "13\/12\/26 14:00",
-                    "homeTeam": "Iannis FC U12 Reds",
-                    "awayTeam": "Sileby Juniors U12 Stingrays",
-                    "location": "THE GROVE COMMUNITY HUB",
-                    "competition": "Under 12 Division 14",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Narborough Foxes U12",
                     "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Cobra",
@@ -8522,6 +8515,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "13\/12\/26 14:00",
+                    "homeTeam": "Iannis FC U12 Reds",
+                    "score": "2 - 0",
+                    "homeScore": "2",
+                    "awayScore": "0",
+                    "awayTeam": "Sileby Juniors U12 Stingrays",
+                    "division": "Under 12 Division 14"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Harborough Town Juniors U12 2022",
@@ -12412,14 +12414,6 @@
             "name": "U13 Division 7",
             "fixtures": [
                 {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "Houghton Rangers Junior U13",
-                    "awayTeam": "Hinckley AFC U13 Phoenix",
-                    "location": "HOUGHTON FIELD",
-                    "competition": "Under 13 Division 7",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "GNG Juniors U13 Tigers",
                     "awayTeam": "Anstey Nomads U13 Swift Boys",
@@ -12661,6 +12655,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "13\/12\/26 12:30",
+                    "homeTeam": "Houghton Rangers Junior U13",
+                    "score": "7 - 2",
+                    "homeScore": "7",
+                    "awayScore": "2",
+                    "awayTeam": "Hinckley AFC U13 Phoenix",
+                    "division": "Under 13 Division 7"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Anstey Nomads U13 Swift Boys",
@@ -15414,14 +15417,6 @@
             "name": "U13 Division 11",
             "fixtures": [
                 {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "Birstall United U13 Wolves",
-                    "awayTeam": "Royce Rangers U13 Spartans",
-                    "location": "BIRSTALL UNITED FOOTBALL CLUB",
-                    "competition": "Under 13 Division 11",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 14:00",
                     "homeTeam": "Melton Foxes FC U13 Pumas",
                     "awayTeam": "Ambleside Junior U13 Nomads",
@@ -15727,6 +15722,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "13\/12\/26 12:30",
+                    "homeTeam": "Birstall United U13 Wolves",
+                    "score": "3 - 2 (HT 1-1)",
+                    "homeScore": "3",
+                    "awayScore": "2",
+                    "awayTeam": "Royce Rangers U13 Spartans",
+                    "division": "Under 13 Division 11"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Mountsorrel Juniors U13 Tigers",
