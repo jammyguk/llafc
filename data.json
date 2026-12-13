@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-13 16:23:29 UTC",
+    "updated": "2026-12-13 16:58:49 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -5151,6 +5151,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "13\/12\/26 12:30",
+                    "homeTeam": "AFC Market Bosworth Juniors U12 Wolves",
+                    "score": "3 - 0 (HT 0-0)",
+                    "homeScore": "3",
+                    "awayScore": "0",
+                    "awayTeam": "Thurmaston Magpies Junior U12 Storm",
+                    "division": "Under 12 Division 8"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Coalville Town Ravens U12 Rooks",
