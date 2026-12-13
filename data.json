@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-13 17:33:39 UTC",
+    "updated": "2026-12-13 18:08:23 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7238,22 +7238,6 @@
             "name": "U12 Division 12",
             "fixtures": [
                 {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
-                    "awayTeam": "Anstey Nomads U12 47's",
-                    "location": "MOORBARNS LANE",
-                    "competition": "Under 12 Division 12",
-                    "status": "Postponed Match Notes: 14 days Lutterworth"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
-                    "awayTeam": "Loughborough Dynamo Junior U12 Ambers",
-                    "location": "MOORBARNS LANE",
-                    "competition": "Under 12 Division 12",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Borough Alliance Junior U12 Pumas",
                     "awayTeam": "Rothley Imps Junior U12 Renegades",
@@ -7412,6 +7396,24 @@
                     "location": "AFC BARWELL",
                     "competition": "Under 12 Division 12",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 10:30",
+                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
+                    "awayTeam": "Anstey Nomads U12 47's",
+                    "location": "MOORBARNS LANE",
+                    "competition": "Under 12 Division 12",
+                    "status": "Postponed Match Notes: 14 days Lutterworth",
+                    "removed": true
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 10:30",
+                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
+                    "awayTeam": "Loughborough Dynamo Junior U12 Ambers",
+                    "location": "MOORBARNS LANE",
+                    "competition": "Under 12 Division 12",
+                    "status": "Postponed",
+                    "removed": true
                 }
             ],
             "results": [
@@ -7440,24 +7442,6 @@
                     "homeScore": "6",
                     "awayScore": "1",
                     "awayTeam": "Loughborough Lions AFC U12 Golds",
-                    "division": "Under 12 Division 12"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Anstey Nomads U12 47's",
-                    "division": "Under 12 Division 12"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Loughborough Dynamo Junior U12 Ambers",
                     "division": "Under 12 Division 12"
                 },
                 {
@@ -10438,14 +10422,6 @@
             "name": "U13 Division 4",
             "fixtures": [
                 {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Coalville Town Ravens U13 Spartans",
-                    "awayTeam": "Royce Rangers U13 Avengers",
-                    "location": "THE NEWBRIDGE SCHOOL",
-                    "competition": "Under 13 Division 4",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Coalville Town Ravens U13 Spartans",
                     "awayTeam": "Barrow Town U13 Falcons",
@@ -10692,6 +10668,15 @@
                     "location": "AYLESTONE RECREATION GROUND",
                     "competition": "Under 13 Division 4",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "13\/12\/26 10:30",
+                    "homeTeam": "Coalville Town Ravens U13 Spartans",
+                    "awayTeam": "Royce Rangers U13 Avengers",
+                    "location": "THE NEWBRIDGE SCHOOL",
+                    "competition": "Under 13 Division 4",
+                    "status": "Postponed",
+                    "removed": true
                 }
             ],
             "results": [
@@ -10711,15 +10696,6 @@
                     "homeScore": "7",
                     "awayScore": "0",
                     "awayTeam": "Loughborough Lions AFC U13 Reds",
-                    "division": "Under 13 Division 4"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Coalville Town Ravens U13 Spartans",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Royce Rangers U13 Avengers",
                     "division": "Under 13 Division 4"
                 },
                 {
@@ -12661,7 +12637,7 @@
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Houghton Rangers Junior U13",
-                    "score": "7 - 2",
+                    "score": "7 - 2 (HT 5-1)",
                     "homeScore": "7",
                     "awayScore": "2",
                     "awayTeam": "Hinckley AFC U13 Phoenix",
