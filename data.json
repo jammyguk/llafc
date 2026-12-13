@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-13 18:43:32 UTC",
+    "updated": "2026-12-13 19:18:31 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -1678,7 +1678,7 @@
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Royce Rangers U12 Raptors",
-                    "score": "4 - 4",
+                    "score": "4 - 4 (HT 0-4)",
                     "homeScore": "4",
                     "awayScore": "4",
                     "awayTeam": "Ingles U12 Reds",
@@ -6247,7 +6247,7 @@
                     "awayTeam": "Kibworth Town U12 Falcons",
                     "location": "BEAUMONT PARK",
                     "competition": "Under 12 Division 10",
-                    "status": ""
+                    "status": "Match Notes: NEW TIME DUE TO GIRLS COUNTY CUP FIXTURE"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
