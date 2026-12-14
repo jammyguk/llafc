@@ -732,7 +732,7 @@ document.addEventListener("keydown",e=>{if(e.target&&e.target.tagName==="INPUT")
 
 load();
 // Loads data.json, cups.json and veo.json. First load opens the home page; later loads (pull down, or coming back to the app) redraw the page you are on.
-const APPV="14 DEC 09:45";
+const APPV="14 DEC 10:15";
 // If the site has been updated since this copy of the app loaded, reload it once so installed apps never get stuck on an old version.
 function checkVersion(){
   fetch("index.html?_="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{
