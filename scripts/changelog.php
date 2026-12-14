@@ -5,6 +5,8 @@ $j = fn($f) => json_decode(@file_get_contents($f ?? ''), true);
 [$oldD, $newD, $oldC, $newC] = [$j($argv[1] ?? ''), $j($argv[2] ?? ''), $j($argv[3] ?? ''), $j($argv[4] ?? '')];
 $when = $argv[5] ?? gmdate('Y-m-d H:i:s') . ' UTC';
 $out = $argv[6] ?? 'changes.json';
+// Use the same time the site shows as "last Full-Time update".
+if (!empty($newD['updated'])) $when = $newD['updated'];
 $clean = fn($s) => trim(html_entity_decode((string)$s, ENT_QUOTES));
 $pair = fn($h, $a) => $clean($h) . ' v ' . $clean($a);
 $isNum = fn($v) => $v !== null && $v !== '' && ctype_digit((string)$v);
