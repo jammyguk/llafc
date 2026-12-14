@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-14 10:02:56 UTC",
+    "updated": "2026-12-14 11:03:04 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3628,6 +3628,14 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
+                    "awayTeam": "Glen Villa Juniors U12 Panthers",
+                    "location": "COSBY RECREATION GROUND",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Kibworth Town U12 Eagles",
                     "awayTeam": "Birstall United U12 Bears",
                     "location": "BIRDS BARN",
@@ -3639,14 +3647,6 @@
                     "homeTeam": "Borough Alliance Junior U12 Wolves",
                     "awayTeam": "Fleckney Athletic Junior U12 Foxes",
                     "location": "SYMINGTONS RECREATION GROUND",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 14:00",
-                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
-                    "awayTeam": "Glen Villa Juniors U12 Panthers",
-                    "location": "COSBY RECREATION GROUND",
                     "competition": "U12 A.B. WALLACE TROPHIES Div 6",
                     "status": ""
                 },
