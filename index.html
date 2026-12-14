@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <title>Lionstext - Loughborough Lions AFC</title>
 <link rel="preload" href="vt323.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:"VT323";font-style:normal;font-weight:400;font-display:swap;src:url(vt323.woff2) format("woff2")}</style>
+<style>html{background:#000}@font-face{font-family:"VT323";font-style:normal;font-weight:400;font-display:swap;src:url(vt323.woff2) format("woff2")}</style>
 <style>
 :root{
   --black:#000; --red:#ff0000; --green:#00ff00; --yellow:#ffff00; --blue:#0000ff; --magenta:#ff00ff; --cyan:#00ffff; --white:#fff;
@@ -66,6 +66,13 @@ html{overscroll-behavior-y:contain}
 </head>
 <body>
 <div class="tv" id="tv"></div>
+<script>
+// Safety net: if nothing has appeared after a few seconds, say so (and why) instead of leaving a blank screen.
+(function(){var last="";addEventListener("error",function(e){last=(e.message||"")+" @"+(e.lineno||"");});
+setTimeout(function(){var tv=document.getElementById("tv");if(tv&&!tv.textContent.trim()){
+tv.innerHTML='<div style="color:#0ff;padding:3em 1em;font-size:1.1em;line-height:1.3">LIONSTEXT IS TAKING TOO LONG TO LOAD.<br><br><span style="color:#ff0">TAP HERE TO TRY AGAIN</span><br><br><span style="color:#888;font-size:.7em">'+String(last).replace(/[<>&]/g,"")+'</span></div>';
+tv.onclick=function(){try{navigator.serviceWorker.getRegistrations().then(function(r){return Promise.all(r.map(function(x){return x.unregister();}));}).catch(function(){}).then(function(){location.reload();});}catch(e){location.reload();}};}},6000);})();
+</script>
 <div id="inst" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:50;background:#000;border-top:2px solid #0ff;text-align:center;font:20px VT323,monospace;padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px))"></div>
 <script>
 if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
