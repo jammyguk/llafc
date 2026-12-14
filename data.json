@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-14 17:23:30 UTC",
+    "updated": "2026-12-14 23:23:24 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -1535,7 +1535,7 @@
                     "awayTeam": "Whetstone Athletic U12 Jaguars",
                     "location": "Harborough Town Juniors U12 Rangers",
                     "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
+                    "status": "Postponed Match Notes: 14 days Whetstone"
                 },
                 {
                     "fixtureDateTime": "17\/01\/27 10:30",
@@ -4933,7 +4933,7 @@
                     "awayTeam": "Thurmaston Magpies Junior U12 Lightning",
                     "location": "AYLESTONE PARK",
                     "competition": "Under 12 Division 8",
-                    "status": ""
+                    "status": "Postponed Match Notes: Broken fixture Thurmaston"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
@@ -8352,7 +8352,7 @@
                     "awayTeam": "Croft Juniors 2013 U12 Cobalts",
                     "location": "Harborough Town FC LE16 9HF",
                     "competition": "Under 12 Division 14",
-                    "status": ""
+                    "status": "Postponed Match Notes: 14 days Croft"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 12:30",
