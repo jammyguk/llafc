@@ -713,7 +713,6 @@ function page(p){
   if(DATA.updated){
     h+=ln(("LAST FULL-TIME UPDATE "+updTxt(DATA.updated)).slice(0,W),"m");
     if(CHECKED)h+=ln(("LAST REFRESHED FROM FA "+updTxt(CHECKED)).slice(0,W),"m");
-    h+=ln("APP VERSION "+APPV,"m");
   } else h+=ln(STATE.note,"m");
   const keys=[["fr",100,"HOME"],["fg",101,"FIXTURES"],["fy",102,"RESULTS"],["fc",103,"TABLE"],["fm",110,"TEAMS"]];
   if(CUPS.length)keys.splice(4,0,["fw",104,"CUP"]);

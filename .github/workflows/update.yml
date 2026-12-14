@@ -171,8 +171,9 @@ jobs:
           git add checked.json
           if ! git diff --staged --quiet; then
             git commit -m "$([ $changed = 1 ] && echo 'Update data' || echo 'Checked Full-Time, no changes')"
-            git pull --rebase origin main
-            git push
+            # Two runs can overlap now; if they touch the same file, keep this run's newer copy.
+            git pull --rebase -X theirs origin main || { git rebase --abort; git pull --rebase -X theirs origin main; }
+            git push || { git pull --rebase -X theirs origin main && git push; }
             # Private Div 1 alerts (ntfy). Safe to fail: never blocks the data update.
             if [ "$changed" = 1 ]; then php notify.php /tmp/old.json data.json || true; fi
           fi
