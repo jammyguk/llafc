@@ -144,7 +144,7 @@ let RAW={leagues:{},updated:null};
 let LOADED=null, CHECKED=null;
 let DATA={results:[],league:[],fixtures:[],table:[],teams:[],leagueFx:[],leagueName:"",updated:null};
 let cur=100;
-let CUPS=[];
+let CUPS=[], CHANGES=[];
 let VEO=[];
 // Veo footage link for the selected team's game on a date (from veo.json).
 function veoUrl(date,opp){
@@ -377,6 +377,8 @@ function bindPicks(root){
     const a=b.dataset.a,v=b.dataset.v;
     if(a=="league"){STATE.q="";STATE.pickLeague=v;page(111);}
     else if(a=="leagues"){STATE.q="";page(110);}
+    else if(a=="log"){page(105);}
+    else if(a=="logall"){STATE.logAll=!STATE.logAll;page(105);}
     else if(a=="age"){STATE.age=v;page(110);}
     else if(a=="moved"){try{localStorage.setItem("lionstext-moved","1");}catch(e){}page(100);}
     else if(a=="fav"){track("favourite/toggle","favourite",true);const f=getFav();setFav(f&&f.league==STATE.league&&U(f.team)==U(STATE.team)?null:{league:STATE.league,team:STATE.team});page(100);}
@@ -491,7 +493,7 @@ function track(path,title,ev,tries){
     if((tries||0)<20)setTimeout(()=>track(path,title,ev,(tries||0)+1),500);
   }catch(e){}
 }
-const PNAMES={100:"home",101:"fixtures",102:"results",103:"table",104:"cups",110:"leagues",111:"teams"};
+const PNAMES={100:"home",101:"fixtures",102:"results",103:"table",104:"cups",105:"update log",110:"leagues",111:"teams"};
 function trackPage(p){if(p===LASTP)return;LASTP=p;track("/"+(PNAMES[p]||("p"+p)),(PNAMES[p]||"page")+" page",false);}
 const stText=(st,short)=>st=="POSTPONED"?"POSTPONED - NEW DATE TO BE CONFIRMED":st=="CANCELLED"?"CANCELLED - CHECK WITH YOUR COACH":short?"REMOVED - CHECK WITH COACH":"REMOVED - CHECK WITH YOUR COACH";
 function page(p){
@@ -680,6 +682,31 @@ function page(p){
     });
     if(!shown.length)h+=ln("NOT IN ANY CUP YET","w");
   }
+  if(p==105){
+    h+=dh("UPDATE LOG")+ln("WHAT CHANGED AT EACH FULL-TIME UPDATE","c")+ln("");
+    const all=!!STATE.logAll;
+    const fmt=u=>{const d=new Date(String(u).replace(" UTC","Z").replace(" ","T"));return isNaN(d)?U(u):String(d.getDate()).padStart(2,"0")+" "+MON[d.getMonth()]+" "+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0");};
+    h+=ln(all?"SHOWING: ALL LEAGUES":"SHOWING: "+short(LN,W-9),"y");
+    h+=morebtn("logall","",all?"  SHOW MY LEAGUE ONLY":"  SHOW ALL LEAGUES")+ln("");
+    const KIND={FT:"FULL TIME",PP:"POSTPONED",MV:"MOVED",NF:"NEW GAME",RM:"REMOVED",CUP:"CUP RESULT"};
+    const COL={FT:"g",PP:"r",MV:"y",NF:"c",RM:"m",CUP:"g"};
+    let shownE=0;
+    (CHANGES||[]).slice(0,60).forEach(e=>{
+      const its=(e.items||[]).filter(i=>all||i.l===STATE.league||(i.l==="cup"&&U(i.s).includes(T)));
+      if(!its.length)return;
+      shownE++;
+      h+=band(fmt(e.t)+" - "+its.length+(its.length>1?" CHANGES":" CHANGE"));
+      its.slice(0,25).forEach(i=>{
+        let txt=i.s,cupn="";
+        if(i.k==="CUP"){const q=txt.split("|");txt=q[0];cupn=q[1]||"";}
+        h+=ln(KIND[i.k]||i.k,"m")+lines(U(txt),U(txt).includes(T)?"y":(COL[i.k]||"w"));
+        if(cupn)h+=lines("  "+U(cupn),"c");
+      });
+      if(its.length>25)h+=ln("+ "+(its.length-25)+" MORE","m");
+      h+=ln("");
+    });
+    if(!shownE)h+=ln(CHANGES&&CHANGES.length?"NOTHING FOR THIS LEAGUE YET":"NO CHANGES RECORDED YET","w")+lines("NEW RESULTS, POSTPONEMENTS AND MOVED GAMES WILL APPEAR HERE FROM NOW ON.","m");
+  }
   if(p==110){
     h+=dh("CHOOSE A LEAGUE")+ln("")+searchBox();
     const ageOf=id=>{const m=/^U(\d+)/.exec(lshort(id,RAW.leagues[id]));return m?"U"+m[1]:"";};
@@ -711,7 +738,7 @@ function page(p){
     return String(d.getDate()).padStart(2,"0")+" "+MON[d.getMonth()]+" "+hm;};
   h+=ln("");
   if(DATA.updated){
-    h+=ln(("LAST FULL-TIME UPDATE "+updTxt(DATA.updated)).slice(0,W),"m");
+    h+=`<button class="pick" data-a="log" data-v="" style="color:var(--magenta)">${esc(("LAST FULL-TIME UPDATE "+updTxt(DATA.updated)).slice(0,W-2)+" >")}</button>`;
     if(CHECKED)h+=ln(("LAST REFRESHED FROM FA "+updTxt(CHECKED)).slice(0,W),"m");
   } else h+=ln(STATE.note,"m");
   const keys=[["fr",100,"HOME"],["fg",101,"FIXTURES"],["fy",102,"RESULTS"],["fc",103,"TABLE"],["fm",110,"TEAMS"]];
@@ -732,7 +759,7 @@ document.addEventListener("keydown",e=>{if(e.target&&e.target.tagName==="INPUT")
 
 load();
 // Loads data.json, cups.json and veo.json. First load opens the home page; later loads (pull down, or coming back to the app) redraw the page you are on.
-const APPV="14 DEC 10:15";
+const APPV="14 DEC 10:30";
 // If the site has been updated since this copy of the app loaded, reload it once so installed apps never get stuck on an old version.
 function checkVersion(){
   fetch("index.html?_="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{
@@ -759,7 +786,7 @@ function refreshData(first){
     return fetch("checked.json?_="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(c=>{CHECKED=(c&&c.checked)||null;}).catch(()=>{})
       .then(()=>fetch("cups.json?_="+Date.now(),{cache:"no-store"})).then(r=>r.ok?r.json():null).catch(()=>null).then(c=>{
       CUPS=(c&&c.cups)||[];
-      return fetch("veo.json?_="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null).then(v=>{
+      return fetch("changes.json?_="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null).then(c=>{CHANGES=(c&&c.log)||[];}).then(()=>fetch("veo.json?_="+Date.now(),{cache:"no-store"})).then(r=>r.ok?r.json():null).catch(()=>null).then(v=>{
         VEO=(v&&v.links)||[];LOADED=new Date();compute();page(first?100:cur);});});
   })
   .catch(()=>{if(first){STATE.note="COULDN'T LOAD DATA.JSON";page(100);}else{STATE.note="COULDN'T REACH SERVER - TRY AGAIN";try{page(cur);}catch(e){}}});

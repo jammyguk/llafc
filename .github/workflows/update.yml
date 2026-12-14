@@ -159,12 +159,15 @@ jobs:
       - name: Commit data.json
         run: |
           cp data.json /tmp/old.json
+          cp cups.json /tmp/oldcups.json
           cp new/data.json data.json
           # Cups are optional: only take the file if it parses as JSON with a cups list.
           if [ -f newcups/cups.json ] && php -r 'exit(is_array(json_decode(file_get_contents("newcups/cups.json"),true)["cups"]??null)?0:1);'; then cp newcups/cups.json cups.json; fi
           git config user.name "data-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data.json cups.json
+          # Log what changed (shown on the site's update log page). Never blocks the update.
+          php scripts/changelog.php /tmp/old.json data.json /tmp/oldcups.json cups.json "$(date -u '+%Y-%m-%d %H:%M:%S') UTC" changes.json || true
+          git add data.json cups.json; [ -f changes.json ] && git add changes.json || true
           changed=0; git diff --staged --quiet || changed=1
           # Record when Full-Time was last checked (shown on the site as "last refreshed").
           echo "{\"checked\":\"$(date -u '+%Y-%m-%d %H:%M:%S') UTC\"}" > checked.json

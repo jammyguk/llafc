@@ -86,7 +86,7 @@ jobs:
             [ $(( $(date +%s) - start )) -gt 19800 ] && { echo "5.5 hours - handing over"; break; }
             t0=$(date +%s); n=$((n+1)); echo "=== scan $n at $(date -u +%H:%M:%S)"
             git fetch -q origin main && git reset -q --hard origin/main   # start from the latest saved files (keeps any hand edits)
-            cp data.json /tmp/old.json
+            cp data.json /tmp/old.json; cp cups.json /tmp/oldcups.json
             php fetch.php || echo "fetch failed"
             # every 4th scan (about 20 min) also read the cups (best effort)
             if [ $((n % 4)) = 1 ]; then
@@ -95,7 +95,8 @@ jobs:
             fi
             changed=0; git diff --quiet data.json cups.json || changed=1
             echo "{\"checked\":\"$(date -u '+%Y-%m-%d %H:%M:%S') UTC\"}" > checked.json
-            git add data.json cups.json checked.json
+            php scripts/changelog.php /tmp/old.json data.json /tmp/oldcups.json cups.json "$(date -u '+%Y-%m-%d %H:%M:%S') UTC" changes.json || true
+            git add data.json cups.json checked.json; [ -f changes.json ] && git add changes.json
             git commit -q -m "$([ $changed = 1 ] && echo 'Update data' || echo 'Checked Full-Time, no changes')"
             ok=0
             for k in 1 2 3; do
