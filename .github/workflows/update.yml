@@ -162,5 +162,5 @@ jobs:
             git pull --rebase origin main
             git push
             # Private Div 1 alerts (ntfy). Safe to fail: never blocks the data update.
-            [ $changed = 1 ] && { php notify.php /tmp/old.json data.json || true; }
+            if [ "$changed" = 1 ]; then php notify.php /tmp/old.json data.json || true; fi
           fi
