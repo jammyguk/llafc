@@ -690,6 +690,7 @@ function page(p){
     h+=morebtn("logall","",all?"  SHOW MY LEAGUE ONLY":"  SHOW ALL LEAGUES")+ln("");
     const KIND={FT:"FULL TIME",PP:"POSTPONED",MV:"MOVED",NF:"NEW GAME",RM:"REMOVED",CUP:"CUP RESULT"};
     const COL={FT:"g",PP:"r",MV:"y",NF:"c",RM:"m",CUP:"g"};
+    const fd=x=>{const m=/^(\d+)\/(\d+)\/(\d+)(?:\s+(\d+:\d+))?/.exec(String(x||""));return m?(String(+m[1]).padStart(2,"0")+" "+MON[+m[2]-1]+(m[4]?" "+m[4]:"")):U(x);};
     let shownE=0;
     (CHANGES||[]).slice(0,60).forEach(e=>{
       const its=(e.items||[]).filter(i=>all||i.l===STATE.league||(i.l==="cup"&&U(i.s).includes(T)));
@@ -699,8 +700,12 @@ function page(p){
       its.slice(0,25).forEach(i=>{
         let txt=i.s,cupn="";
         if(i.k==="CUP"){const q=txt.split("|");txt=q[0];cupn=q[1]||"";}
-        h+=ln(KIND[i.k]||i.k,"m")+lines(U(txt),U(txt).includes(T)?"y":(COL[i.k]||"w"));
-        if(cupn)h+=lines("  "+U(cupn),"c");
+        const isCup=i.l==="cup";
+        const lg=isCup?U(cupn):(RAW.leagues[i.l]?U(lshort(i.l,RAW.leagues[i.l])):U(i.l));
+        h+=lines((KIND[i.k]||i.k)+"  "+(isCup?"C":"L")+" - "+lg,"m");
+        h+=lines(U(txt),U(txt).includes(T)?"y":(COL[i.k]||"w"));
+        if(i.k==="MV"&&i.o)h+=lines("WAS "+fd(i.o)+"  NOW "+fd(i.d),"c");
+        else if(i.d)h+=lines("FIXTURE "+fd(i.d),"c");
       });
       if(its.length>25)h+=ln("+ "+(its.length-25)+" MORE","m");
       h+=ln("");
@@ -759,7 +764,7 @@ document.addEventListener("keydown",e=>{if(e.target&&e.target.tagName==="INPUT")
 
 load();
 // Loads data.json, cups.json and veo.json. First load opens the home page; later loads (pull down, or coming back to the app) redraw the page you are on.
-const APPV="14 DEC 10:30";
+const APPV="14 DEC 10:45";
 // If the site has been updated since this copy of the app loaded, reload it once so installed apps never get stuck on an old version.
 function checkVersion(){
   fetch("index.html?_="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{

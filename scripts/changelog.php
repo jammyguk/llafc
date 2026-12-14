@@ -25,10 +25,10 @@ if ($oldD && $newD) {
             $score = $isNum($r['homeScore'] ?? null) && $isNum($r['awayScore'] ?? null) ? "{$r['homeScore']}-{$r['awayScore']}" : null;
             $was = $oldRes[$key($r)] ?? null;
             if (!$was) {
-                if (stripos(($r['score'] ?? '') . ($r['homeScore'] ?? ''), 'postponed') !== false) $items[] = ['l' => $id, 'k' => 'PP', 's' => "$h v $a"];
-                elseif ($score) $items[] = ['l' => $id, 'k' => 'FT', 's' => "$h $score $a"];
+                if (stripos(($r['score'] ?? '') . ($r['homeScore'] ?? ''), 'postponed') !== false) $items[] = ['l' => $id, 'k' => 'PP', 's' => "$h v $a", 'd' => $r['fixtureDateTime'] ?? ''];
+                elseif ($score) $items[] = ['l' => $id, 'k' => 'FT', 's' => "$h $score $a", 'd' => $r['fixtureDateTime'] ?? ''];
             } elseif ($score && (($was['homeScore'] ?? '') . '-' . ($was['awayScore'] ?? '')) !== $score) {
-                $items[] = ['l' => $id, 'k' => 'FT', 's' => "$h $score $a (CORRECTED)"];
+                $items[] = ['l' => $id, 'k' => 'FT', 's' => "$h $score $a (CORRECTED)", 'd' => $r['fixtureDateTime'] ?? ''];
             }
         }
         $by = function ($list) use ($pair) { $m = []; foreach ($list as $f) $m[$pair($f['homeTeam'] ?? '', $f['awayTeam'] ?? '')][] = $f; return $m; };
@@ -37,17 +37,17 @@ if ($oldD && $newD) {
             foreach ($list as $i => $f) {
                 $o = $of[$p][$i] ?? null;
                 $st = $norm($clean($f['status'] ?? ''));
-                if (!$o) { $items[] = ['l' => $id, 'k' => 'NF', 's' => "$p " . ($f['fixtureDateTime'] ?? '')]; continue; }
+                if (!$o) { $items[] = ['l' => $id, 'k' => 'NF', 's' => $p, 'd' => $f['fixtureDateTime'] ?? '']; continue; }
                 $ost = $norm($clean($o['status'] ?? ''));
-                if ($st !== $ost && $st !== '') $items[] = ['l' => $id, 'k' => 'PP', 's' => "$p ($st)"];
+                if ($st !== $ost && $st !== '') $items[] = ['l' => $id, 'k' => 'PP', 's' => "$p ($st)", 'd' => $f['fixtureDateTime'] ?? ''];
                 elseif (($f['fixtureDateTime'] ?? '') !== ($o['fixtureDateTime'] ?? '') || $clean($f['location'] ?? '') !== $clean($o['location'] ?? ''))
-                    $items[] = ['l' => $id, 'k' => 'MV', 's' => "$p " . ($o['fixtureDateTime'] ?? '?') . ' > ' . ($f['fixtureDateTime'] ?? '?')];
+                    $items[] = ['l' => $id, 'k' => 'MV', 's' => $p, 'd' => $f['fixtureDateTime'] ?? '', 'o' => $o['fixtureDateTime'] ?? ''];
             }
         }
         foreach ($of as $p => $list) {
             if (count($list) > count($nf[$p] ?? [])) {
                 $stillResult = false; foreach (($N['results'] ?? []) as $r) if ($pair($r['homeTeam'] ?? '', $r['awayTeam'] ?? '') === $p) $stillResult = true;
-                if (!$stillResult) $items[] = ['l' => $id, 'k' => 'RM', 's' => $p];
+                if (!$stillResult) $items[] = ['l' => $id, 'k' => 'RM', 's' => $p, 'd' => $list[0]['fixtureDateTime'] ?? ''];
             }
         }
     }
@@ -58,7 +58,7 @@ if ($oldC && $newC) {
         $o = $oc[$c['name']] ?? null; if (!$o) continue;
         $seen = []; foreach (($o['results'] ?? []) as $r) $seen[$r['home'] . '|' . $r['away'] . '|' . $r['date']] = 1;
         foreach (($c['results'] ?? []) as $r) if (!isset($seen[$r['home'] . '|' . $r['away'] . '|' . $r['date']]))
-            $items[] = ['l' => 'cup', 'k' => 'CUP', 's' => $r['home'] . ' ' . $r['hs'] . '-' . $r['as'] . ' ' . $r['away'] . '|' . $c['name']];
+            $items[] = ['l' => 'cup', 'k' => 'CUP', 's' => $r['home'] . ' ' . $r['hs'] . '-' . $r['as'] . ' ' . $r['away'] . '|' . $c['name'], 'd' => $r['date'] ?? ''];
     }
 }
 if (!$items) exit(0);
