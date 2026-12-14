@@ -691,6 +691,7 @@ function page(p){
     const KIND={FT:"FULL TIME",PP:"POSTPONED",MV:"MOVED",NF:"NEW GAME",RM:"REMOVED",CUP:"CUP RESULT"};
     const COL={FT:"g",PP:"r",MV:"y",NF:"c",RM:"m",CUP:"g"};
     const fd=x=>{const m=/^(\d+)\/(\d+)\/(\d+)(?:\s+(\d+:\d+))?/.exec(String(x||""));return m?(String(+m[1]).padStart(2,"0")+" "+MON[+m[2]-1]+(m[4]?" "+m[4]:"")):U(x);};
+    const fdw=x=>{const m=/^(\d+)\/(\d+)\/(\d+)/.exec(String(x||""));if(!m)return "DATE UNKNOWN";const d=new Date(2000+ +m[3],+m[2]-1,+m[1]);return DOW[d.getDay()]+" "+fd(x);};
     let shownE=0;
     (CHANGES||[]).slice(0,60).forEach(e=>{
       const its=(e.items||[]).filter(i=>all||i.l===STATE.league||(i.l==="cup"&&U(i.s).includes(T)));
@@ -702,10 +703,11 @@ function page(p){
         if(i.k==="CUP"){const q=txt.split("|");txt=q[0];cupn=q[1]||"";}
         const isCup=i.l==="cup";
         const lg=isCup?U(cupn):(RAW.leagues[i.l]?U(lshort(i.l,RAW.leagues[i.l])):U(i.l));
+        h+=lines(fdw(i.d),"c");
         h+=lines((KIND[i.k]||i.k)+"  "+(isCup?"C":"L")+" - "+lg,"m");
         h+=lines(U(txt),U(txt).includes(T)?"y":(COL[i.k]||"w"));
-        if(i.k==="MV"&&i.o)h+=lines("WAS "+fd(i.o)+"  NOW "+fd(i.d),"c");
-        else if(i.d)h+=lines("FIXTURE "+fd(i.d),"c");
+        if(i.k==="MV"&&i.o)h+=lines("WAS "+fd(i.o),"m");
+        h+=ln("");
       });
       if(its.length>25)h+=ln("+ "+(its.length-25)+" MORE","m");
       h+=ln("");
