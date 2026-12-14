@@ -106,7 +106,7 @@ jobs:
         if: failure()
         run: tail -40 api.log || true
 
-  # Reads every U12/U13 cup (fixtures and results) from FullTime into cups.json.
+  # Reads every U12 cup (fixtures and results) from FullTime into cups.json.
   # Separate job so a problem here can never stop the league data updating.
   cups:
     needs: gate

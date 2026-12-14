@@ -1,4 +1,4 @@
-// Reads every cup game for the U12 and U13 leagues from Full-Time and writes cups.json.
+// Reads every cup game for the U12 leagues from Full-Time and writes cups.json.
 // Full-Time lists all competitions on the league-wide fixtures/results pages, so one pass
 // catches every cup (County Cup, League Cup, Foxes Cup, Presidents, Chairmans, Martin Dexter...).
 // Safe by design: if anything looks wrong it leaves cups.json exactly as it was.
@@ -10,7 +10,7 @@ const url = p => `https://fulltime.thefa.com/${p}.html?league=${LEAGUE}&selected
 
 const extract = () => {
   const t = e => (e ? e.textContent.trim().replace(/\s+/g, ' ') : '');
-  const isCup = n => /\b(cup)\b/i.test(n) && /\b(u12|u13|under 12|under 13)\b/i.test(n) && !/girls/i.test(n);
+  const isCup = n => /\b(cup)\b/i.test(n) && /\b(u12|under 12)\b/i.test(n) && !/girls/i.test(n);
   const fixtures = [...document.querySelectorAll('.fixtures-table tbody tr')].map(r => ({
     comp: t(r.querySelector('td:nth-last-child(2)')),
     date: t(r.querySelector('td:nth-child(2)')),
