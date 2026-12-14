@@ -764,18 +764,6 @@ document.addEventListener("keydown",e=>{if(e.target&&e.target.tagName==="INPUT")
 
 load();
 // Loads data.json, cups.json and veo.json. First load opens the home page; later loads (pull down, or coming back to the app) redraw the page you are on.
-const APPV="14 DEC 10:45";
-// If the site has been updated since this copy of the app loaded, reload it once so installed apps never get stuck on an old version.
-function checkVersion(){
-  fetch("index.html?_="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{
-    const m=/const APPV="([^"]+)"/.exec(t);
-    if(m&&m[1]!==APPV){
-      let n=0;try{n=+sessionStorage.getItem("vreload")||0;}catch(e){}
-      if(n<2){try{sessionStorage.setItem("vreload",String(n+1));}catch(e){}
-        (navigator.serviceWorker&&navigator.serviceWorker.getRegistrations?navigator.serviceWorker.getRegistrations().then(rs=>Promise.all(rs.map(r=>r.update().catch(()=>{})))):Promise.resolve()).then(()=>caches&&caches.keys?caches.keys().then(k=>Promise.all(k.map(x=>caches.delete(x)))):0).catch(()=>{}).then(()=>location.reload());}
-    }
-  }).catch(()=>{});
-}
 function refreshData(first){
   return fetch("data.json?_="+Date.now(),{cache:"no-store"})
   .then(r=>r.json())
@@ -796,7 +784,7 @@ function refreshData(first){
   })
   .catch(()=>{if(first){STATE.note="COULDN'T LOAD DATA.JSON";page(100);}else{STATE.note="COULDN'T REACH SERVER - TRY AGAIN";try{page(cur);}catch(e){}}});
 }
-refreshData(true);checkVersion();
+refreshData(true);
 
 // Pull down from the top of the page to refresh (shows the spinning crest).
 (function(){
@@ -810,7 +798,7 @@ refreshData(true);checkVersion();
   const done=()=>{el.classList.remove("spin");el.classList.add("back");tvEl.classList.add("back");show(0);setTimeout(()=>{el.classList.remove("back");tvEl.classList.remove("back");},300);busy=false;};
   const go=()=>{busy=true;el.classList.add("spin");tvEl.classList.add("back");img.style.transform="";show(64,true);
     const t0=Date.now();
-    checkVersion();refreshData(false).then(()=>{try{track("pull-refresh","pull to refresh",true);}catch(e){}})
+    refreshData(false).then(()=>{try{track("pull-refresh","pull to refresh",true);}catch(e){}})
       .then(()=>new Promise(r=>setTimeout(r,Math.max(0,900-(Date.now()-t0))))).then(done,done);};
   window.refreshNow=()=>{if(!busy)go();};
   document.addEventListener("touchstart",e=>{
