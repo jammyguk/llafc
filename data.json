@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-15 10:42:27 UTC",
+    "updated": "2026-12-15 12:26:23 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -8487,6 +8487,38 @@
                     "homeTeam": "Iannis FC U12 Reds",
                     "awayTeam": "Harborough Town Juniors U12 2022",
                     "location": "THE GROVE COMMUNITY HUB",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Croft Juniors 2013 U12 Cobalts",
+                    "awayTeam": "Quorn U12 Wildcats",
+                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Oadby Owls U12 Falcons",
+                    "awayTeam": "Sileby Juniors U12 Stingrays",
+                    "location": "Beauchamp College 3G LE2 5TP",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Riverside United Junior U12 Seahawks",
+                    "awayTeam": "Harborough Town Juniors U12 2022",
+                    "location": "WREAKE VALLEY ACADEMY",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Shepshed Dynamo Youth &amp; Junior U12 Cobra",
+                    "awayTeam": "Narborough Foxes U12",
+                    "location": "IVESHEAD SCHOOL",
                     "competition": "Under 12 Division 14",
                     "status": ""
                 }
