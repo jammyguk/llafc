@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-16 13:42:47 UTC",
+    "updated": "2026-12-16 16:52:19 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6774,14 +6774,6 @@
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
-                    "homeTeam": "Ibstock United Juniors U12 Lions",
-                    "awayTeam": "Royce Rangers U12 Rhinos",
-                    "location": "ASHBY ROAD PLAYING FIELDS",
-                    "competition": "Under 12 Division 11",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
                     "awayTeam": "Coalville Town Ravens U12 Ruffs",
                     "location": "SOUTH KILWORTH RECREATION GROUND",
@@ -6795,6 +6787,14 @@
                     "location": "IVESHEAD SCHOOL",
                     "competition": "Under 12 Division 11",
                     "status": "Postponed Match Notes: 14 days Shepshed"
+                },
+                {
+                    "fixtureDateTime": "03\/01\/27 12:30",
+                    "homeTeam": "Ibstock United Juniors U12 Lions",
+                    "awayTeam": "Royce Rangers U12 Rhinos",
+                    "location": "ASHBY ROAD PLAYING FIELDS",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 12:30",
@@ -6838,14 +6838,6 @@
                 },
                 {
                     "fixtureDateTime": "17\/01\/27 10:30",
-                    "homeTeam": "Ibstock United Juniors U12 Lions",
-                    "awayTeam": "Coalville Town Ravens U12 Ruffs",
-                    "location": "ASHBY ROAD PLAYING FIELDS",
-                    "competition": "Under 12 Division 11",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "17\/01\/27 10:30",
                     "homeTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
                     "awayTeam": "Hathern Juniors U12 Falcons",
                     "location": "SOUTH KILWORTH RECREATION GROUND",
@@ -6857,6 +6849,14 @@
                     "homeTeam": "Shepshed Dynamo Youth &amp; Junior U12 Viper",
                     "awayTeam": "Royce Rangers U12 Raiders",
                     "location": "IVESHEAD SCHOOL",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "17\/01\/27 12:30",
+                    "homeTeam": "Ibstock United Juniors U12 Lions",
+                    "awayTeam": "Coalville Town Ravens U12 Ruffs",
+                    "location": "ASHBY ROAD PLAYING FIELDS",
                     "competition": "Under 12 Division 11",
                     "status": ""
                 },
