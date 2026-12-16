@@ -161,6 +161,9 @@ tr.tie td.rk{color:var(--warn)}
 .nu .nl i{display:block;font-style:normal;font-size:12px;opacity:.75}
 .nu.done{background:var(--panel2);color:var(--ink)}
 /* results */
+.tiealert{display:block;width:100%;text-align:left;margin:0 0 12px;padding:12px;border-radius:14px;background:var(--bad);color:#fff;border:3px solid #fff}
+.tiealert b{display:block;font:800 22px/1.1 var(--cond);text-transform:uppercase;margin-bottom:6px}
+.tiealert span{display:block;font-size:15px;line-height:1.25;margin-top:4px}
 .team.win{background:rgba(94,224,138,.15)}
 .team.loss{background:rgba(255,90,90,.10)}
 .team.drw{background:rgba(255,176,32,.13)}
@@ -655,10 +658,24 @@ function viewFinal(){
   });
   return h+`</div><p class="fine">1st and 2nd: the final. 3rd and 4th: the 3rd place game. 5th to 8th: consolation winners come 5th and 6th and consolation losers 7th and 8th, ordered by their group record (points, goal difference, goals scored).</p>`;
 }
+function tieList(){
+  if(!groupsComplete())return[];
+  const out=[];
+  ["A","B"].forEach(gr=>{const st=standings(gr);const seen={};
+    st.forEach((r,i)=>{if(!r.open)return;const k=r.pts+"/"+r.gd+"/"+r.gf;(seen[k]=seen[k]||{gr,pos:i+1,ids:[],pts:r.pts}).ids.push(r.id);});
+    Object.values(seen).forEach(x=>out.push(x));});
+  return out;
+}
+function tieAlertHtml(){
+  const t=tieList();if(!t.length)return"";
+  return `<button class="tiealert" data-act="view" data-v="tables"><b>⚠ Teams level - set the order</b>`+
+    t.map(x=>`<span>Group ${x.gr}: ${x.ids.map(i=>esc(tn(i))).join(" and ")} are level on ${x.pts} points, goal difference and goals scored (positions ${x.pos}-${x.pos+x.ids.length-1}).</span>`).join("")+
+    `<span>Decide it (e.g. penalties), then tap Groups and use ▲ ▼. Quarter-finals are provisional until then.</span></button>`;
+}
 function render(){
-  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.v===S.view));
+  document.querySelectorAll(".tab").forEach(b=>{b.classList.toggle("on",b.dataset.v===S.view);if(b.dataset.v==="tables")b.textContent=tieList().length?"Groups ⚠":"Groups";});
   const v=S.view;
-  $("#view").innerHTML=(v==="final"?"":nextUpHtml())+(v==="live"?viewLive():v==="sched"?viewSched():v==="tables"?viewTables():v==="ko"?viewKO():viewFinal());
+  $("#view").innerHTML=(v==="final"?"":nextUpHtml())+(v==="tables"?"":tieAlertHtml())+(v==="live"?viewLive():v==="sched"?viewSched():v==="tables"?viewTables():v==="ko"?viewKO():viewFinal());
   updateClock();
 }
 
