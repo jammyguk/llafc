@@ -189,8 +189,8 @@ tr.tie td.rk{color:var(--warn)}
 .pensq .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .pensq button{min-height:64px;border-radius:14px;background:var(--panel2);border:3px solid var(--line);font:800 20px/1.1 var(--cond);padding:6px}
 .pensq button.sel{background:var(--gold);color:var(--gold-ink);border-color:var(--gold)}
-.confirm{width:100%;height:68px;border-radius:16px;background:var(--ok);color:#06240f;font:800 26px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em}
-.confirm:disabled{background:var(--panel2);color:var(--mute)}
+.confirm{width:100%;height:68px;border-radius:16px;background:var(--gold);color:var(--gold-ink);border:4px solid #fff;margin-top:6px;font:800 26px/1 var(--cond);text-transform:uppercase;letter-spacing:.04em}
+.confirm:disabled{background:var(--panel2);color:var(--mute);border-color:var(--line)}
 .back{width:100%;height:50px;margin-top:10px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);font-weight:700}
 .ftable{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:12px}
 .frow{display:grid;grid-template-columns:44px 1fr;gap:8px;align-items:center;padding:11px 12px;border-top:1px solid var(--line)}
@@ -667,7 +667,7 @@ function saveSheet(m){
       <button class="${S.pen[m.id]==="a"?"sel":""}" data-act="pen" data-m="${m.id}" data-s="a">${esc(A.name)}</button></div></div>`;
   }
   const running=x&&(x.st==="running"||x.st==="paused");
-  h+=`<button class="confirm" data-act="confirmsave" data-m="${m.id}" ${ok?"":"disabled"}>${needPen?"Choose the penalties winner":"Confirm and save"}</button>`;
+  h+=`<button class="confirm" data-act="confirmsave" data-m="${m.id}" ${ok?"":"disabled"}>${needPen?"Choose the penalties winner":"✓ Confirm and save"}</button>`;
   if(running)h+=`<p class="fine">The clock for this game still shows ${mmss(mRem(m))}. Saving stops it.</p>`;
   h+=`<button class="back" data-act="back">Back without saving</button>`;
   return h;
