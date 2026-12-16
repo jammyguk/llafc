@@ -67,6 +67,17 @@ h2.bar small{font:600 13px/1 system-ui;color:var(--mute);text-transform:none;let
 .complete{font:800 26px/1.2 var(--cond);color:var(--gold);padding:8px}
 .awake{font-size:11px;color:var(--mute);margin-top:8px}
 
+/* each game's own clock */
+.mclk{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;background:rgba(0,0,0,.22);border-bottom:1px solid var(--line)}
+.mclk.own{background:rgba(255,176,32,.18);box-shadow:inset 0 0 0 2px var(--warn)}
+.md{font:800 44px/1 var(--cond);font-variant-numeric:tabular-nums;color:var(--gold)}
+.md.low{color:var(--warn)}.md.pz{color:var(--warn)}.md.zero{color:var(--bad)}
+.ms{font:700 11px/1.2 system-ui;color:var(--mute);letter-spacing:.04em;margin-top:2px}
+.mbs{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.mb{min-height:46px;padding:0 12px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);font-weight:700;font-size:14px}
+.mb.hold{background:var(--warn);color:#2a1a00;border-color:var(--warn)}
+.mb.go{background:var(--gold);color:var(--gold-ink);border-color:var(--gold)}
+.mb.sq{min-width:50px;padding:0 6px;font-size:13px}
 /* match cards */
 .mcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin-top:12px;overflow:hidden}
 .mhead{display:flex;justify-content:space-between;align-items:center;background:var(--panel2);padding:7px 12px;font:700 14px/1 var(--cond);letter-spacing:.06em;text-transform:uppercase}
@@ -209,10 +220,10 @@ const GROUP_SLOTS=[0,1,2,3,4,5];
 const KEY="llafc-xmas-cup-2026";
 function fresh(){
   const names={};Object.keys(DEFN).forEach(id=>names[id]={n:DEFN[id][0],m:DEFN[id][1]});
-  return {v:1,names,dur:7,sound:true,warn:true,sc:{},pen:{},tb:{},slotDone:{},view:"live",
+  return {v:1,names,dur:7,sound:true,warn:true,sc:{},pen:{},tb:{},slotDone:{},mc:{},view:"live",
           clock:{slot:0,st:"idle",rem:7*60000,end:0,prevRem:0,warned:false}};
 }
-function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1&&s.clock&&s.names)return s;}catch(e){}return fresh();}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1&&s.clock&&s.names){s.mc=s.mc||{};return s;}}catch(e){}return fresh();}
 let S=load();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 const $=q=>document.querySelector(q);
@@ -287,34 +298,63 @@ function alarm(){
 async function wake(){try{if("wakeLock"in navigator&&!WL){WL=await navigator.wakeLock.request("screen");WL.addEventListener("release",()=>{WL=null;});}}catch(e){}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&S.clock.st==="running"){wake();tick();}});
 const remaining=()=>S.clock.st==="running"?Math.max(0,S.clock.end-Date.now()):S.clock.rem;
-function startClock(){const c=S.clock;if(c.st==="running"||c.st==="done")return;unlockAudio();wake();c.end=Date.now()+c.rem;c.st="running";save();render();}
-function pauseClock(){const c=S.clock;if(c.st!=="running")return;c.rem=remaining();c.st="paused";save();render();}
-function finishSlot(auto,late){
-  const c=S.clock;c.prevRem=remaining();c.rem=0;c.st="done";S.slotDone[c.slot]=true;save();
-  if(auto&&!late)alarm();render();renderModal();
+const slotMs=()=>SLOTS[S.clock.slot].ms;
+/* each game has its own clock so one game can be paused while the main clock keeps running */
+function mc(m){return S.mc[m.id]||(S.mc[m.id]={st:S.slotDone[m.slot]?"done":"idle",rem:S.slotDone[m.slot]?0:S.dur*60000,end:0,by:"",prev:0,warned:false});}
+const mRem=m=>{const x=mc(m);return x.st==="running"?Math.max(0,x.end-Date.now()):x.rem;};
+function startClock(){
+  const c=S.clock;if(c.st==="running"||c.st==="done"||c.st==="ended")return;
+  unlockAudio();wake();const now=Date.now();
+  c.end=now+c.rem;c.st="running";
+  slotMs().forEach(m=>{const x=mc(m);if(x.st==="idle"||(x.st==="paused"&&x.by==="main")){x.end=now+x.rem;x.st="running";x.by="";}});
+  save();render();
 }
-function setSlot(i){const c=S.clock;c.slot=i;c.warned=false;
-  if(S.slotDone[i]){c.st="done";c.rem=0;}else{c.st="idle";c.rem=S.dur*60000;}save();}
+function pauseClock(){
+  const c=S.clock;if(c.st!=="running")return;
+  c.rem=remaining();c.st="paused";
+  slotMs().forEach(m=>{const x=mc(m);if(x.st==="running"){x.rem=mRem(m);x.st="paused";x.by="main";}});
+  save();render();
+}
+function finishSlot(){
+  const c=S.clock;let mx=0;
+  slotMs().forEach(m=>{const x=mc(m);if(x.st!=="done"){x.prev=mRem(m);x.rem=0;x.st="done";x.by="";}mx=Math.max(mx,x.prev);});
+  c.prevRem=Math.max(mx,remaining());c.rem=0;c.st="done";S.slotDone[c.slot]=true;save();render();renderModal();
+}
+function setSlot(i){
+  const c=S.clock;c.slot=i;c.warned=false;
+  SLOTS[i].ms.forEach(m=>{delete S.mc[m.id];});
+  if(S.slotDone[i]){c.st="done";c.rem=0;}else{c.st="idle";c.rem=S.dur*60000;}save();
+}
 function canNav(){return S.clock.st==="idle"||S.clock.st==="done";}
 function tick(){
-  const c=S.clock,now=new Date();
-  const w=$("#wall");if(w)w.textContent=hhmm(now);
-  if(c.st==="running"){
-    const r=remaining();
-    if(r<=0){finishSlot(true,Date.now()-c.end>8000);return;}
-    if(S.warn&&!c.warned&&r<=60000&&S.dur*60000>90000){c.warned=true;beep(660,.18,0);beep(660,.18,.3);save();}
+  const c=S.clock,now=Date.now();
+  const w=$("#wall");if(w)w.textContent=hhmm(new Date(now));
+  let changed=false,ended=false,warn=false;
+  if(c.st==="running"||c.st==="paused"||c.st==="ended"){
+    slotMs().forEach(m=>{const x=mc(m);if(x.st!=="running")return;const r=x.end-now;
+      if(r<=0){x.rem=0;x.prev=0;x.st="done";changed=true;if(-r<8000)ended=true;}
+      else if(S.warn&&!x.warned&&r<=60000&&S.dur*60000>90000){x.warned=true;warn=true;changed=true;}});
+    if(ended)alarm();else if(warn){beep(660,.18,0);beep(660,.18,.3);}
+    if(c.st==="running"&&c.end-now<=0){c.rem=0;c.st="ended";changed=true;}
+    if(slotMs().every(m=>mc(m).st==="done")){finishSlot();return;}
+    if(changed){save();render();return;}
   }
   updateClock();
 }
 function updateClock(){
+  const c=S.clock;
+  slotMs().forEach(m=>{const x=mc(m),r=mRem(m),e=document.getElementById("md-"+m.id),st=document.getElementById("ms-"+m.id);
+    if(e){e.textContent=mmss(r);e.className="md"+(x.st==="running"&&r<=60000?" low":x.st==="paused"?" pz":x.st==="done"?" zero":"");}
+    if(st)st.textContent=x.st==="running"?"LIVE":x.st==="paused"?(x.by==="own"?"PAUSED - THIS GAME ONLY":"PAUSED"):x.st==="done"?"FULL TIME":"READY";});
   const d=$("#digits");if(!d)return;
-  const c=S.clock,r=remaining();
+  const r=remaining();
   d.textContent=mmss(r);
-  d.className="digits"+(c.st==="running"&&r<=60000?" low":"")+(c.st==="done"?" zero":"");
+  d.className="digits"+(c.st==="running"&&r<=60000?" low":"")+(c.st==="done"||c.st==="ended"?" zero":"");
   const sub=$("#sub");if(!sub)return;
   let txt="",cls="sub";
-  if(c.st==="running")txt="LIVE · full time at "+hhmm(new Date(c.end));
-  else if(c.st==="paused")txt="PAUSED";
+  if(c.st==="running")txt="MAIN CLOCK · full time at "+hhmm(new Date(c.end));
+  else if(c.st==="paused")txt="ALL GAMES PAUSED";
+  else if(c.st==="ended"){txt="Still playing: "+slotMs().filter(m=>mc(m).st!=="done").map(m=>"Pitch "+m.p+" "+mmss(mRem(m))).join(" · ");cls+=" late";}
   else if(c.st==="done")txt="FULL TIME";
   else{const diff=sched(SLOTS[c.slot].t)-Date.now();
     if(diff>0)txt="Scheduled "+t12(SLOTS[c.slot].t)+" · in "+hms(diff);
@@ -347,10 +387,18 @@ function scoreBlock(m){
   }
   return h;
 }
+function mclock(m){
+  const x=mc(m),cs=S.clock.st,live=cs==="running"||cs==="ended";
+  let b="";
+  if(x.st==="running")b+=`<button class="mb hold" data-act="mpause" data-m="${m.id}">Pause this game</button>`;
+  else if(x.st==="paused"&&x.by==="own")b+=`<button class="mb go" data-act="mresume" data-m="${m.id}" ${live?"":"disabled"}>Resume this game</button>`;
+  if(x.st!=="done"&&cs!=="idle")b+=`<button class="mb sq" data-act="madj" data-m="${m.id}" data-v="-10" aria-label="Take 10 seconds off Pitch ${m.p}">−10s</button><button class="mb sq" data-act="madj" data-m="${m.id}" data-v="10" aria-label="Add 10 seconds to Pitch ${m.p}">+10s</button>`;
+  return `<div class="mclk${x.st==="paused"&&x.by==="own"?" own":""}"><div class="mt"><div class="md" id="md-${m.id}">0:00</div><div class="ms" id="ms-${m.id}"></div></div><div class="mbs">${b}</div></div>`;
+}
 function matchCard(m){
   const head=m.g?`<div class="mhead ${m.g}"><span>Pitch ${m.p} · ${esc(m.name)}</span><em>${m.id}</em></div>`
                  :`<div class="mhead"><span>Pitch ${m.p} · ${esc(m.name)}</span><em>${t12(m.time)}</em></div>`;
-  return `<div class="mcard">${head}${scoreBlock(m)}</div>`;
+  return `<div class="mcard">${head}${mclock(m)}${scoreBlock(m)}</div>`;
 }
 function controls(){
   const c=S.clock,last=c.slot===SLOTS.length-1;
@@ -359,7 +407,9 @@ function controls(){
       `<button class="big gold" data-act="nextslot">Next: ${t12(SLOTS[c.slot+1].t)} ›</button>`)+
       `<button class="link" data-act="undo">Undo full time</button>`;
   }
-  const main=c.st==="running"?`<button class="big" data-act="pause">Pause</button>`
+  if(c.st==="ended"){const sure=CONF.ft&&Date.now()-CONF.ft<3000;
+    return `<button class="big${sure?"":" gold"}" data-act="ft">${sure?"Sure? End all games":"Full time (end all games)"}</button>`;}
+  const main=c.st==="running"?`<button class="big" data-act="pause">Pause all games</button>`
     :`<button class="big gold" data-act="start">${c.st==="paused"?"Resume":"Start"}</button>`;
   const sure=a=>CONF[a]&&Date.now()-CONF[a]<3000;
   return main+`<div class="row">
@@ -488,12 +538,26 @@ function resultsText(){
 const ACT={
   view(d){S.view=d.v;save();render();window.scrollTo(0,0);},
   start:startClock,pause:pauseClock,
-  adj(d){const c=S.clock;if(c.st==="done")return;
-    if(c.st==="running")c.end+=+d.v*1000;else c.rem=Math.max(0,c.rem+ +d.v*1000);
-    if(+d.v>0&&remaining()>60000)c.warned=false;save();updateClock();},
-  reset(){const c=S.clock;if(c.st!=="idle"&&!confirmTap("reset"))return;c.st="idle";c.rem=S.dur*60000;c.warned=false;save();render();},
-  ft(){const c=S.clock;if(c.st==="done")return;if(!confirmTap("ft"))return;finishSlot(false);},
-  undo(){const c=S.clock;if(c.st!=="done")return;S.slotDone[c.slot]=false;c.rem=Math.max(c.prevRem,1000);c.st="paused";c.warned=c.rem<=60000;save();render();},
+  adj(d){const c=S.clock;if(c.st==="done"||c.st==="ended")return;const dl=+d.v*1000;
+    if(c.st==="running")c.end+=dl;else c.rem=Math.max(0,c.rem+dl);
+    slotMs().forEach(m=>{const x=mc(m);
+      if(x.st==="running")x.end+=dl;
+      else if(x.st==="idle"||(x.st==="paused"&&x.by==="main"))x.rem=Math.max(0,x.rem+dl);
+      if(dl>0&&mRem(m)>60000)x.warned=false;});
+    save();updateClock();},
+  reset(){const c=S.clock;if(c.st!=="idle"&&!confirmTap("reset"))return;
+    c.st="idle";c.rem=S.dur*60000;c.warned=false;slotMs().forEach(m=>{delete S.mc[m.id];});save();render();},
+  ft(){const c=S.clock;if(c.st==="done")return;if(!confirmTap("ft"))return;finishSlot();},
+  undo(){const c=S.clock;if(c.st!=="done")return;S.slotDone[c.slot]=false;
+    slotMs().forEach(m=>{const x=mc(m);x.rem=Math.max(x.prev,1000);x.st="paused";x.by="main";x.warned=x.rem<=60000;});
+    c.rem=Math.max(c.prevRem,1000);c.st="paused";c.warned=c.rem<=60000;save();render();},
+  mpause(d){const m=MATCH[d.m],x=mc(m);if(x.st!=="running")return;x.rem=mRem(m);x.st="paused";x.by="own";save();render();},
+  mresume(d){const m=MATCH[d.m],x=mc(m);if(x.st!=="paused")return;
+    if(S.clock.st!=="running"&&S.clock.st!=="ended"){toast("Resume the main clock first");return;}
+    x.end=Date.now()+x.rem;x.st="running";x.by="";x.warned=x.rem<=60000;save();render();},
+  madj(d){const m=MATCH[d.m],x=mc(m),dl=+d.v*1000;if(x.st==="done")return;
+    if(x.st==="running")x.end+=dl;else x.rem=Math.max(0,x.rem+dl);
+    if(dl>0&&mRem(m)>60000)x.warned=false;save();updateClock();},
   nextslot(){if(S.clock.slot<SLOTS.length-1){setSlot(S.clock.slot+1);render();window.scrollTo(0,0);}},
   prev(){if(canNav()&&S.clock.slot>0){setSlot(S.clock.slot-1);render();}},
   next(){if(canNav()&&S.clock.slot<SLOTS.length-1){setSlot(S.clock.slot+1);render();}},
@@ -521,7 +585,7 @@ document.addEventListener("input",e=>{
 document.addEventListener("change",e=>{
   const el=e.target,a=el.dataset&&el.dataset.actChange;if(!a)return;
   if(a==="dur"){const v=Math.max(1,Math.min(30,Math.round(+el.value||7)));S.dur=v;el.value=v;
-    if(S.clock.st==="idle")S.clock.rem=v*60000;}
+    if(S.clock.st==="idle"){S.clock.rem=v*60000;slotMs().forEach(m=>{delete S.mc[m.id];});}}
   if(a==="sound")S.sound=el.checked;if(a==="warn")S.warn=el.checked;
   save();render();
 });
@@ -530,8 +594,7 @@ document.addEventListener("change",e=>{
 ['gesturestart','gesturechange','gestureend'].forEach(ev=>document.addEventListener(ev,e=>e.preventDefault()));
 
 /* ============ go ============ */
-if(S.clock.st==="running"&&Date.now()>S.clock.end){finishSlot(true,Date.now()-S.clock.end>8000);}
-else if(S.clock.st==="running")wake();
+if(S.clock.st==="running"||S.clock.st==="ended")wake();
 render();
 setInterval(tick,250);tick();
 </script>
