@@ -203,6 +203,8 @@ tr.tie td.rk{color:var(--warn)}
 .frow.p1{background:rgba(246,201,21,.12)}
 .chip.un{background:var(--warn);color:#2a1a00;border-color:var(--warn)}
 .chip.tbd{background:transparent;color:var(--mute)}
+.tl{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.4)}
+.nu .tl{text-decoration-color:rgba(0,0,0,.4)}
 /* tabs */
 nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#071a13;border-top:2px solid var(--gold);padding-bottom:env(safe-area-inset-bottom)}
 nav.tabs .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding-top:6px;padding-bottom:6px}
@@ -267,6 +269,18 @@ const SLOTS=[
  {t:"18:27",label:"Semi-finals + consolation",ms:[k("SF1",1,"QF1W","QF2W","Semi-final 1"),k("SF2",2,"QF3W","QF4W","Semi-final 2"),k("C2",3,"QF3L","QF4L","Consolation 2")]},
  {t:"18:36",label:"Grand final + 3rd place",ms:[k("GFN",1,"SF1W","SF2W","Grand final"),k("P3",2,"SF1L","SF2L","3rd place")]}
 ];
+const R="Reds",B="Bronzes",Y="Yellows",G="Golds",V="Silvers";
+const SQUAD={
+ SS:[["Jack Lowry",R],["Avi",B],["Marley",Y],["Ben",Y],["Ruben",G],["Rex",G],["Logan",V]],
+ GF:[["Arlo",R],["Remy",B],["Ripper",Y],["Eric",Y],["Oscar",G],["Jayce",V]],
+ SU:[["Jacob",R],["Frankie",R],["Harry",B],["Charlie Young",Y],["William",G],["Yosser",V]],
+ RR:[["Logan",R],["Paolo",B],["Archie",B],["Max",Y],["Omaansh",Y],["Archie",G],["Isaac",V]],
+ GR:[["Jojo",R],["Gregory",R],["Riley",B],["Terence",Y],["Moza",G],["Flynn",V],["Kodi",V]],
+ TT:[["Ashton",R],["Jonte",B],["Ollie",B],["Yousef",Y],["Ross",G],["Diro",V]],
+ EA:[["Harlow",R],["Ralph",B],["Arthur",Y],["Oscar",Y],["Oscar",G],["Kasey",V]],
+ JC:[["Jack A",R],["Alex",B],["Charlie Cousins",Y],["Travis",Y],["Ralph",G],["Ernie",V]]};
+const DOT={Reds:"🔴",Bronzes:"🟤",Yellows:"🟡",Golds:"🥇",Silvers:"🥈"};
+const EMO={SS:"🎅",RR:"🦌",SU:"⛄",GF:"💚",EA:"🧝",JC:"🔔",GR:"🍪",TT:"🦃"};
 const MATCH={};SLOTS.forEach((sl,i)=>sl.ms.forEach(m=>{m.slot=i;m.time=sl.t;MATCH[m.id]=m;}));
 const GROUP_MATCHES=SLOTS.slice(0,6).flatMap(sl=>sl.ms);
 
@@ -291,6 +305,7 @@ const hhmm=d=>pad(d.getHours())+":"+pad(d.getMinutes());
 const mmss=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+":"+pad(s%60);};
 const hms=ms=>{const s=Math.max(0,Math.floor(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);return h?h+":"+pad(m)+":"+pad(s%60):m+":"+pad(s%60);};
 const sched=t=>{const[h,m]=t.split(":").map(Number);const d=new Date();d.setHours(h,m,0,0);return d.getTime();};
+const nm=(id,txt)=>id?`<span class="tl" data-act="squad" data-t="${id}">${esc(txt||tn(id))}</span>`:esc(txt||"");
 const isSaved=id=>!!S.saved[id];
 const slotSaved=i=>SLOTS[i].ms.every(m=>isSaved(m.id));
 
@@ -491,7 +506,7 @@ function nextUpHtml(){
   }
   const lines=x.sl.ms.map(m=>{const a=sideInfo(m,"h"),b=sideInfo(m,"a");
     const mg=(a.mgr||b.mgr)?`<i>${esc(a.mgr)}${a.mgr&&b.mgr?" v ":""}${esc(b.mgr)}${a.prov||b.prov?" · provisional":""}</i>`:"";
-    return `<div class="nl"><b>Pitch ${m.p}:</b> ${esc(a.name)} v ${esc(b.name)}${mg}</div>`;}).join("");
+    return `<div class="nl"><b>Pitch ${m.p}:</b> ${nm(a.id,a.name)} v ${nm(b.id,b.name)}${mg}</div>`;}).join("");
   return `<div class="nu${x.soon?" soon":""}" id="nu"><div class="nh"><b>Next up · ${t12(x.sl.t)}</b><span id="nu-cd">${x.cd}</span></div>${lines}</div>`;
 }
 
@@ -510,7 +525,7 @@ function scoreBlock(m){
       bottom=`<div class="pm"><button class="minus" data-act="goal" data-m="${m.id}" data-s="${kk}" data-d="-1" aria-label="Take a goal off ${esc(i.name)}">−</button>
       <button class="plus" data-act="goal" data-m="${m.id}" data-s="${kk}" data-d="1" aria-label="Goal for ${esc(i.name)}">+1</button></div>`;
     }
-    return `<div class="team${i.id?"":" tbc"}${cls}"><div class="tname">${esc(i.name)}</div>
+    return `<div class="team${i.id?"":" tbc"}${cls}"><div class="tname">${nm(i.id,i.name)}</div>
       <div class="tmgr">${esc(i.mgr)}${i.prov?" · provisional":""}</div>
       <div class="score" aria-label="${esc(i.name)} score">${s[kk]}</div>${bottom}</div>`;
   };
@@ -586,9 +601,9 @@ function viewSched(){
       const a=sideInfo(m,"h"),b=sideInfo(m,"a"),s=sc(m.id),sv=isSaved(m.id),v=sv?verdict(m):null;
       const wh=sv&&(v.kind==="win"||v.kind==="pens")&&v.side==="h",wa=sv&&(v.kind==="win"||v.kind==="pens")&&v.side==="a";
       h+=`<button class="mrow" data-act="edit" data-m="${m.id}"><span class="pit">P${m.p}</span>
-        <span class="tm r${wh?" w":""}${a.id?"":" tbc"}">${esc(a.name)}</span>
+        <span class="tm r${wh?" w":""}${a.id?"":" tbc"}">${nm(a.id,a.name)}</span>
         <span class="sco">${sv||s.h+s.a>0?s.h+"–"+s.a:"v"}</span>
-        <span class="tm${wa?" w":""}${b.id?"":" tbc"}">${esc(b.name)}</span></button>`;
+        <span class="tm${wa?" w":""}${b.id?"":" tbc"}">${nm(b.id,b.name)}</span></button>`;
       if(sv&&(v.kind==="draw"||v.kind==="pens"))h+=`<div class="kfoot" style="padding:0 12px 8px;margin-top:-4px">${v.kind==="draw"?"Draw":esc(v.text)}</div>`;
     });
     h+=`</div>`;
@@ -603,7 +618,7 @@ function viewTables(){
       <colgroup><col style="width:24px"><col><col style="width:24px"><col style="width:24px"><col style="width:24px"><col style="width:24px"><col style="width:26px"><col style="width:32px"><col style="width:34px">${anyTie?'<col style="width:62px">':""}</colgroup>
       <tr><th></th><th class="t">Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GD</th><th>Pts</th>${anyTie?"<th>Tie</th>":""}</tr>`;
     st.forEach((r,i)=>{
-      h+=`<tr class="${r.tied?"tie":""}"><td class="rk">${i+1}</td><td class="t">${esc(tn(r.id))}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}</td>
+      h+=`<tr class="${r.tied?"tie":""}"><td class="rk">${i+1}</td><td class="t">${nm(r.id)}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gf}</td>
         <td>${r.gd>0?"+"+r.gd:r.gd}</td><td class="pts">${r.pts}</td>
         ${anyTie?`<td>${r.tied?`<span class="tbtn"><button data-act="tb" data-t="${r.id}" data-d="1" aria-label="Move ${esc(tn(r.id))} up">▲</button><button data-act="tb" data-t="${r.id}" data-d="-1" aria-label="Move ${esc(tn(r.id))} down">▼</button></span>`:""}</td>`:""}</tr>`;
     });
@@ -614,7 +629,7 @@ function viewTables(){
 function koCard(m){
   const s=sc(m.id),sv=isSaved(m.id),v=sv?verdict(m):null;
   const row=kk=>{const i=sideInfo(m,kk),win=sv&&(v.kind==="win"||v.kind==="pens")&&v.side===kk;
-    return `<span class="kl${win?" win":""}"><span class="n${i.id?"":" tbc"}">${esc(i.name)}</span><span class="s">${sv||s.h+s.a>0?s[kk]:"–"}</span></span>`;};
+    return `<span class="kl${win?" win":""}"><span class="n${i.id?"":" tbc"}">${nm(i.id,i.name)}</span><span class="s">${sv||s.h+s.a>0?s[kk]:"–"}</span></span>`;};
   let foot="";
   if(sv)foot=`<div class="kfoot">${esc(v.text)}</div>`;
   else if(started(m))foot=`<div class="kfoot" style="color:var(--warn)">Not saved yet</div>`;
@@ -635,7 +650,7 @@ function viewFinal(){
   if(gf&&gf.w)h+=`<div class="champ">🏆<b>${esc(tn(gf.w))}</b><small>Champions</small></div>`;
   h+=`<h2 class="bar">Final table <small>${rows.filter(r=>r.id).length} of 8 decided</small></h2><div class="ftable">`;
   rows.forEach(r=>{
-    h+=`<div class="frow p${r.pos}"><div class="pos">${r.pos}</div><div><div class="nm${r.id?"":" tbc"}">${r.id?esc(tn(r.id)):"To be decided"}</div>
+    h+=`<div class="frow p${r.pos}"><div class="pos">${r.pos}</div><div><div class="nm${r.id?"":" tbc"}">${r.id?nm(r.id):"To be decided"}</div>
       <small>${r.id?esc(r.how)+" · "+esc(r.grp||""):(r.pos>4?"Decided once both consolation games are saved":r.pos>2?"Decided by the 3rd place game":"Decided by the final")}</small></div></div>`;
   });
   return h+`</div><p class="fine">1st and 2nd: the final. 3rd and 4th: the 3rd place game. 5th to 8th: consolation winners come 5th and 6th and consolation losers 7th and 8th, ordered by their group record (points, goal difference, goals scored).</p>`;
@@ -676,6 +691,13 @@ function renderModal(){
   if(!MODAL)return;
   const sh=$("#sheet");
   if(MODAL.type==="save"){sh.innerHTML=saveSheet(MATCH[MODAL.m]);return;}
+  if(MODAL.type==="squad"){
+    const id=MODAL.t,sq=SQUAD[id]||[],gr=GROUPS.A.includes(id)?"A":"B";
+    sh.innerHTML=`<div class="top"><b>${EMO[id]||""} ${esc(tn(id))}</b><button class="close" data-act="closem">Done</button></div>
+      <p class="fine" style="margin:0 0 10px">Manager: <b>${esc(mgr(id))}</b> · Group ${gr} · ${sq.length} players</p>
+      <div class="ftable" style="margin-top:0">${sq.map(p=>`<div class="frow" style="grid-template-columns:1fr auto"><span class="nm" style="font-size:20px">${esc(p[0])}</span><span style="font-size:16px">${DOT[p[1]]||""} ${p[1]}</span></div>`).join("")}</div>`;
+    return;
+  }
   if(MODAL.type==="edit"){
     const m=MATCH[MODAL.m];
     sh.innerHTML=`<div class="top"><b>${esc(m.name)} · ${t12(m.time)}</b><button class="close" data-act="closem">Done</button></div>
@@ -747,6 +769,7 @@ const ACT={
   unsave(d){S.saved[d.m]=false;afterSaveChange();persist();render();renderModal();toast("Result reopened. Save it again when it is right.");},
   back(){const f=MODAL&&MODAL.from;if(f){openModal(f);render();}else closeModal();},
   tb(d){S.tb[d.t]=(S.tb[d.t]||0)+ +d.d;persist();render();},
+  squad(d){openModal({type:"squad",t:d.t});},
   edit(d){openModal({type:"edit",m:d.m});},
   setup(){openModal({type:"setup"});},
   closem(){closeModal();},
