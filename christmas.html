@@ -208,6 +208,9 @@ tr.tie td.rk{color:var(--warn)}
 .chip.tbd{background:transparent;color:var(--mute)}
 .tl{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.4)}
 .nu .tl{text-decoration-color:rgba(0,0,0,.4)}
+body.ro .pm,body.ro .saverow,body.ro .mbs,body.ro #ctl,body.ro .awake,body.ro .nav,body.ro .tbtn,body.ro #setupbtn{display:none!important}
+.pinbox{width:100%;height:60px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--ink);font:800 30px/1 var(--cond);text-align:center;letter-spacing:.3em;margin:10px 0;-webkit-user-select:text;user-select:text}
+.pinerr{color:#ff8a8a;text-align:center;min-height:20px;font-weight:700}
 /* tabs */
 nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#071a13;border-top:2px solid var(--gold);padding-bottom:env(safe-area-inset-bottom)}
 nav.tabs .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding-top:6px;padding-bottom:6px}
@@ -236,9 +239,10 @@ textarea{height:170px;padding:8px;font:13px/1.35 ui-monospace,Menlo,monospace}
 <header>
   <div class="wrap">
     <img class="crest" src="crest-white.png" alt="Loughborough Lions AFC" width="44" height="48">
-    <div class="brand"><b>Christmas Cup</b><span>U12s scorer</span></div>
+    <div class="brand"><b>Christmas Cup</b><span id="syncline">U12s scorer</span></div>
     <div class="wall"><span id="wall">--:--</span><small>now</small></div>
-    <button class="gear" data-act="setup" aria-label="Setup and results">Setup</button>
+    <button class="gear" id="setupbtn" data-act="setup" aria-label="Setup and results">Setup</button>
+    <button class="gear" id="unlockbtn" data-act="unlock" aria-label="Unlock to score" style="display:none">🔒</button>
   </div>
 </header>
 <main class="wrap" id="view"></main>
@@ -296,7 +300,49 @@ function fresh(){
 }
 function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===2&&s.clock&&s.names)return s;}catch(e){}return fresh();}
 let S=load();
-function persist(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+const SYNC_URL="";   /* set to the Cloudflare worker address to share the event live */
+let PIN="";try{PIN=localStorage.getItem("xmas-pin")||"";}catch(e){}
+let RO=!!SYNC_URL&&!PIN;   /* read-only viewer */
+const SY={ok:0,err:false,dirty:false,t:0};
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}if(SYNC_URL&&!RO){SY.dirty=true;clearTimeout(SY.t);SY.t=setTimeout(push,250);}}
+function push(){
+  if(!SYNC_URL||RO)return;
+  fetch(SYNC_URL+"/state",{method:"PUT",headers:{"content-type":"application/json","x-pin":PIN},body:JSON.stringify(Object.assign({},S,{rev:Date.now()}))})
+   .then(r=>{if(r.status===401){PIN="";try{localStorage.removeItem("xmas-pin");}catch(e){}RO=true;applyRO();render();toast("PIN no longer accepted. View only.");}
+     else if(r.ok){SY.dirty=false;SY.ok=Date.now();SY.err=false;}else SY.err=true;syncLine();})
+   .catch(()=>{SY.err=true;syncLine();});
+}
+async function poll(){
+  if(!SYNC_URL||!RO||document.hidden)return;
+  try{const r=await fetch(SYNC_URL+"/state?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)throw 0;const j=await r.json();SY.ok=Date.now();SY.err=false;
+    if(j&&j.v===2&&j.names&&j.clock&&j.rev!==S.rev){const view=S.view;S=j;S.view=view;render();if(MODAL&&MODAL.type!=="pin")renderModal();}
+  }catch(e){SY.err=true;}
+  syncLine();
+}
+function syncLine(){
+  const el=document.getElementById("syncline");if(!el||!SYNC_URL)return;
+  const t=SY.ok?hhmm(new Date(SY.ok))+":"+pad(new Date(SY.ok).getSeconds()):"";
+  if(RO)el.textContent=SY.err?"Reconnecting…":"Live view · updated "+t;
+  else el.textContent=SY.err||(SY.dirty&&Date.now()-SY.ok>8000)?"NOT SYNCED - retrying":"Scorer · shared live ✓";
+  el.style.color=!RO&&(SY.err||(SY.dirty&&Date.now()-SY.ok>8000))?"#ff8a8a":"";
+}
+function applyRO(){
+  document.body.classList.toggle("ro",RO);
+  const u=document.getElementById("unlockbtn");if(u)u.style.display=RO?"":"none";
+  const sb=document.getElementById("setupbtn");if(sb)sb.style.display=RO?"none":"";
+  syncLine();
+}
+async function tryPin(p){
+  const r=await fetch(SYNC_URL+"/check",{method:"POST",headers:{"x-pin":p}});
+  if(!r.ok)return false;
+  PIN=p;try{localStorage.setItem("xmas-pin",p);}catch(e){}
+  RO=false;
+  try{const g=await fetch(SYNC_URL+"/state?t="+Date.now(),{cache:"no-store"});const j=await g.json();
+    if(j&&j.v===2&&j.names&&j.clock){const view=S.view;S=j;S.view=view;try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+    else push();}catch(e){push();}
+  return true;
+}
 const $=q=>document.querySelector(q);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
@@ -437,6 +483,7 @@ function afterSaveChange(){
 function tick(){
   const c=S.clock,now=Date.now();
   const w=$("#wall");if(w)w.textContent=hhmm(new Date(now));
+  if(RO){updateClock();return;}
   let changed=false,ended=false,warn=false;
   if(c.st==="running"||c.st==="paused"||c.st==="ended"){
     slotMs().forEach(m=>{const x=mc(m);if(x.st!=="running")return;const r=x.end-now;
@@ -667,13 +714,14 @@ function tieList(){
   return out;
 }
 function tieAlertHtml(){
+  if(RO)return"";
   const t=tieList();if(!t.length)return"";
   return `<button class="tiealert" data-act="view" data-v="tables"><b>⚠ Teams level - set the order</b>`+
     t.map(x=>`<span>Group ${x.gr}: ${x.ids.map(i=>esc(tn(i))).join(" and ")} are level on ${x.pts} points, goal difference and goals scored (positions ${x.pos}-${x.pos+x.ids.length-1}).</span>`).join("")+
     `<span>Decide it (e.g. penalties), then tap Groups and use ▲ ▼. Quarter-finals are provisional until then.</span></button>`;
 }
 function render(){
-  document.querySelectorAll(".tab").forEach(b=>{b.classList.toggle("on",b.dataset.v===S.view);if(b.dataset.v==="tables")b.textContent=tieList().length?"Groups ⚠":"Groups";});
+  document.querySelectorAll(".tab").forEach(b=>{b.classList.toggle("on",b.dataset.v===S.view);if(b.dataset.v==="tables")b.textContent=!RO&&tieList().length?"Groups ⚠":"Groups";});
   const v=S.view;
   $("#view").innerHTML=(v==="final"?"":nextUpHtml())+(v==="tables"?"":tieAlertHtml())+(v==="live"?viewLive():v==="sched"?viewSched():v==="tables"?viewTables():v==="ko"?viewKO():viewFinal());
   updateClock();
@@ -708,6 +756,14 @@ function renderModal(){
   if(!MODAL)return;
   const sh=$("#sheet");
   if(MODAL.type==="save"){sh.innerHTML=saveSheet(MATCH[MODAL.m]);return;}
+  if(MODAL.type==="pin"){
+    sh.innerHTML=`<div class="top"><b>Scorer sign-in</b><button class="close" data-act="closem">Cancel</button></div>
+      <p class="fine" style="margin:0">Enter the PIN to score this event. Everyone else sees a live read-only view.</p>
+      <input id="pin" class="pinbox" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN">
+      <div class="pinerr" id="pinerr"></div>
+      <button class="confirm" data-act="pinok">Unlock</button>`;
+    return;
+  }
   if(MODAL.type==="squad"){
     const id=MODAL.t,sq=SQUAD[id]||[],gr=GROUPS.A.includes(id)?"A":"B";
     sh.innerHTML=`<div class="top"><b>${EMO[id]||""} ${esc(tn(id))}</b><button class="close" data-act="closem">Done</button></div>
@@ -734,7 +790,7 @@ function renderModal(){
     <h2 class="bar">Results</h2>
     <textarea id="res" readonly>${esc(resultsText())}</textarea>
     <div class="btns"><button data-act="copy">Copy results</button>
-    <button class="danger" data-act="wipe">${CONF.wipe&&Date.now()-CONF.wipe<3000?"Tap again to erase everything":"Reset whole event"}</button></div>`;
+    ${SYNC_URL?`<button data-act="lock">Lock (view only)</button>`:""}<button class="danger" data-act="wipe">${CONF.wipe&&Date.now()-CONF.wipe<3000?"Tap again to erase everything":"Reset whole event"}</button></div>`;
 }
 function resultsText(){
   const L=[];L.push("CHRISTMAS CUP · LLAFC U12s");
@@ -786,6 +842,11 @@ const ACT={
   unsave(d){S.saved[d.m]=false;afterSaveChange();persist();render();renderModal();toast("Result reopened. Save it again when it is right.");},
   back(){const f=MODAL&&MODAL.from;if(f){openModal(f);render();}else closeModal();},
   tb(d){S.tb[d.t]=(S.tb[d.t]||0)+ +d.d;persist();render();},
+  unlock(){openModal({type:"pin"});setTimeout(()=>{const i=$("#pin");if(i)i.focus();},50);},
+  pinok(){const v=($("#pin")||{}).value||"";if(!v)return;$("#pinerr").textContent="Checking…";
+    tryPin(v.trim()).then(ok=>{if(ok){MODAL=null;$("#modal").classList.remove("open");$("#sheet").innerHTML="";applyRO();render();toast("Unlocked. You are the scorer.");}
+      else $("#pinerr").textContent="Wrong PIN";}).catch(()=>{$("#pinerr").textContent="No connection";});},
+  lock(){PIN="";try{localStorage.removeItem("xmas-pin");}catch(e){}RO=!!SYNC_URL;applyRO();closeModal();},
   squad(d){openModal({type:"squad",t:d.t});},
   edit(d){openModal({type:"edit",m:d.m});},
   setup(){openModal({type:"setup"});},
@@ -797,6 +858,7 @@ const ACT={
 document.addEventListener("click",e=>{
   if(e.target.id==="modal"){closeModal();return;}
   const b=e.target.closest("[data-act]");if(!b||b.disabled)return;
+  if(RO&&!["view","squad","closem","unlock","pinok"].includes(b.dataset.act))return;
   const f=ACT[b.dataset.act];if(f)f(b.dataset);
 });
 document.addEventListener("input",e=>{
@@ -814,7 +876,9 @@ document.addEventListener("change",e=>{
 ["gesturestart","gesturechange","gestureend"].forEach(ev=>document.addEventListener(ev,e=>e.preventDefault()));
 
 /* ============ go ============ */
-if(S.clock.st==="running"||S.clock.st==="ended")wake();
+applyRO();
+if(!RO&&(S.clock.st==="running"||S.clock.st==="ended"))wake();
+if(SYNC_URL){poll();setInterval(poll,3000);setInterval(()=>{if(!RO&&SY.dirty)push();syncLine();},4000);}
 render();
 setInterval(tick,250);tick();
 </script>
