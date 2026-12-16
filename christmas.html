@@ -303,19 +303,24 @@ let S=load();
 const SYNC_URL="https://red-sun-7c92.lions-website-6d6.workers.dev";   /* set to the Cloudflare worker address to share the event live */
 let PIN="";try{PIN=localStorage.getItem("xmas-pin")||"";}catch(e){}
 let RO=!!SYNC_URL&&!PIN;   /* read-only viewer */
-const SY={ok:0,err:false,dirty:false,t:0};
+let DEV="";try{DEV=localStorage.getItem("xmas-dev");if(!DEV){DEV=Math.random().toString(36).slice(2);localStorage.setItem("xmas-dev",DEV);}}catch(e){DEV=Math.random().toString(36).slice(2);}
+const SY={ok:0,err:false,dirty:false,t:0,pushed:0};
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}if(SYNC_URL&&!RO){SY.dirty=true;clearTimeout(SY.t);SY.t=setTimeout(push,250);}}
 function push(){
   if(!SYNC_URL||RO)return;
-  fetch(SYNC_URL+"/state",{method:"PUT",headers:{"content-type":"application/json","x-pin":PIN},body:JSON.stringify(Object.assign({},S,{rev:Date.now()}))})
+  fetch(SYNC_URL+"/state",{method:"PUT",headers:{"content-type":"application/json","x-pin":PIN},body:JSON.stringify(Object.assign({},S,{rev:(SY.cur=Date.now()),by:DEV}))})
    .then(r=>{if(r.status===401){PIN="";try{localStorage.removeItem("xmas-pin");}catch(e){}RO=true;applyRO();render();toast("PIN no longer accepted. View only.");}
-     else if(r.ok){SY.dirty=false;SY.ok=Date.now();SY.err=false;}else SY.err=true;syncLine();})
+     else if(r.ok){SY.pushed=SY.cur;SY.dirty=false;SY.ok=Date.now();SY.err=false;}else SY.err=true;syncLine();})
    .catch(()=>{SY.err=true;syncLine();});
 }
 async function poll(){
-  if(!SYNC_URL||!RO||document.hidden)return;
+  if(!SYNC_URL||document.hidden)return;
   try{const r=await fetch(SYNC_URL+"/state?t="+Date.now(),{cache:"no-store"});
     if(!r.ok)throw 0;const j=await r.json();SY.ok=Date.now();SY.err=false;
+    if(!RO){
+      if(j&&j.v===2&&j.by&&j.by!==DEV&&j.rev>SY.pushed){const view=S.view;S=j;S.view=view;RO=true;applyRO();render();toast("Another phone has taken over scoring. This one is now view only.");}
+      syncLine();return;
+    }
     if(j&&j.v===2&&j.names&&j.clock&&j.rev!==S.rev){const view=S.view;S=j;S.view=view;render();if(MODAL&&MODAL.type!=="pin")renderModal();}
   }catch(e){SY.err=true;}
   syncLine();
@@ -329,7 +334,7 @@ function syncLine(){
 }
 function applyRO(){
   document.body.classList.toggle("ro",RO);
-  const u=document.getElementById("unlockbtn");if(u)u.style.display=RO?"":"none";
+  const u=document.getElementById("unlockbtn");if(u){u.style.display=RO?"":"none";u.textContent=PIN?"Take over":"🔒";}
   const sb=document.getElementById("setupbtn");if(sb)sb.style.display=RO?"none":"";
   syncLine();
 }
@@ -339,8 +344,9 @@ async function tryPin(p){
   PIN=p;try{localStorage.setItem("xmas-pin",p);}catch(e){}
   RO=false;
   try{const g=await fetch(SYNC_URL+"/state?t="+Date.now(),{cache:"no-store"});const j=await g.json();
-    if(j&&j.v===2&&j.names&&j.clock){const view=S.view;S=j;S.view=view;try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
-    else push();}catch(e){push();}
+    if(j&&j.v===2&&j.names&&j.clock){const view=S.view;S=j;S.view=view;SY.pushed=j.rev||0;try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+    }catch(e){}
+  push();
   return true;
 }
 const $=q=>document.querySelector(q);
@@ -842,7 +848,8 @@ const ACT={
   unsave(d){S.saved[d.m]=false;afterSaveChange();persist();render();renderModal();toast("Result reopened. Save it again when it is right.");},
   back(){const f=MODAL&&MODAL.from;if(f){openModal(f);render();}else closeModal();},
   tb(d){S.tb[d.t]=(S.tb[d.t]||0)+ +d.d;persist();render();},
-  unlock(){openModal({type:"pin"});setTimeout(()=>{const i=$("#pin");if(i)i.focus();},50);},
+  unlock(){if(PIN){tryPin(PIN).then(ok=>{if(ok){applyRO();render();toast("You are the scorer now.");}else{PIN="";try{localStorage.removeItem("xmas-pin");}catch(e){}applyRO();openModal({type:"pin"});}}).catch(()=>toast("No connection"));return;}
+    openModal({type:"pin"});setTimeout(()=>{const i=$("#pin");if(i)i.focus();},50);},
   pinok(){const v=($("#pin")||{}).value||"";if(!v)return;$("#pinerr").textContent="Checking…";
     tryPin(v.trim()).then(ok=>{if(ok){MODAL=null;$("#modal").classList.remove("open");$("#sheet").innerHTML="";applyRO();render();toast("Unlocked. You are the scorer.");}
       else $("#pinerr").textContent="Wrong PIN";}).catch(()=>{$("#pinerr").textContent="No connection";});},
