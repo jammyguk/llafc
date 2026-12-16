@@ -300,7 +300,7 @@ function fresh(){
 }
 function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===2&&s.clock&&s.names)return s;}catch(e){}return fresh();}
 let S=load();
-const SYNC_URL="";   /* set to the Cloudflare worker address to share the event live */
+const SYNC_URL="https://red-sun-7c92.lions-website-6d6.workers.dev";   /* set to the Cloudflare worker address to share the event live */
 let PIN="";try{PIN=localStorage.getItem("xmas-pin")||"";}catch(e){}
 let RO=!!SYNC_URL&&!PIN;   /* read-only viewer */
 const SY={ok:0,err:false,dirty:false,t:0};
