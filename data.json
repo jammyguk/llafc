@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 10:42:52 UTC",
+    "updated": "2026-12-17 10:52:46 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6400,6 +6400,62 @@
                     "location": "Birds Barn, Fleckney Road LE8 0HJ",
                     "competition": "Under 12 Division 10",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Groby Juniors U12 Gladiators",
+                    "awayTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
+                    "location": "Groby Community College LE6 0FP",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Ibstock United Juniors U12 Tigers",
+                    "awayTeam": "Groby Juniors U12 Gladiators",
+                    "location": "ASHBY ROAD PLAYING FIELDS",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Loughborough Dynamo Junior U12 Golds",
+                    "awayTeam": "Beaumont Park U12 Tigers",
+                    "location": "NANPANTAN SPORTS GROUND",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Allexton &amp; New Parks Junior U12 Hawks",
+                    "awayTeam": "Kibworth Town U12 Falcons",
+                    "location": "THE HEREWOODE ACADEMY",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Coalville Town Ravens U12 Robins",
+                    "awayTeam": "Allexton &amp; New Parks Junior U12 Hawks",
+                    "location": "Scotland Playing Fields LE67 3SJ",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Groby Juniors U12 Gladiators",
+                    "awayTeam": "Kibworth Town U12 Falcons",
+                    "location": "Groby Community College LE6 0FP",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Ibstock United Juniors U12 Tigers",
+                    "awayTeam": "Sileby Juniors U12 Sparrow Hawks",
+                    "location": "ASHBY ROAD PLAYING FIELDS",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
                 }
             ],
             "results": [
@@ -6419,15 +6475,6 @@
                     "homeScore": "2",
                     "awayScore": "9",
                     "awayTeam": "Loughborough Dynamo Junior U12 Golds",
-                    "division": "Under 12 Division 10"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Ibstock United Juniors U12 Tigers",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Beaumont Park U12 Tigers",
                     "division": "Under 12 Division 10"
                 },
                 {
@@ -8707,7 +8754,7 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "28\/03\/27 12:30",
+                    "fixtureDateTime": "04\/04\/27 12:30",
                     "homeTeam": "Croft Juniors 2013 U12 Cobalts",
                     "awayTeam": "Narborough Foxes U12",
                     "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
