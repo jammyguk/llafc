@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 21:42:34 UTC",
+    "updated": "2026-12-17 22:03:35 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7525,22 +7525,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "14\/03\/27 10:30",
-                    "homeTeam": "Borough Alliance Junior U12 Pumas",
-                    "awayTeam": "Leicester Nirvana Juniors U12 Greens",
-                    "location": "SYMINGTONS RECREATION GROUND",
-                    "competition": "Under 12 Division 12",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "14\/03\/27 12:30",
-                    "homeTeam": "AFC Barwell U12 Raptors",
-                    "awayTeam": "Lutterworth Town Juniors U12 AFC",
-                    "location": "AFC BARWELL",
-                    "competition": "Under 12 Division 12",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "21\/03\/27 10:30",
                     "homeTeam": "Lutterworth Town Juniors U12 AFC",
                     "awayTeam": "Anstey Nomads U12 47's",
@@ -7989,7 +7973,7 @@
                     "awayTeam": "Karma Leicester F.C. U12 Blue",
                     "location": "THURLASTON FOOTBALL CLUB",
                     "competition": "Under 12 Division 13",
-                    "status": "Postponed"
+                    "status": "Postponed Match Notes: 14 days Karma"
                 },
                 {
                     "fixtureDateTime": "17\/01\/27 10:30",
