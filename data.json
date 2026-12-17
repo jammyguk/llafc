@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 10:32:46 UTC",
+    "updated": "2026-12-17 10:42:52 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7287,17 +7287,17 @@
                 },
                 {
                     "fixtureDateTime": "10\/01\/27 10:30",
-                    "homeTeam": "Glen Villa Juniors U12 Jaguars",
-                    "awayTeam": "Loughborough Dynamo Junior U12 Ambers",
-                    "location": "Great Glen Recreation Ground LE8 9FA",
+                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
+                    "awayTeam": "AFC Barwell U12 Raptors",
+                    "location": "MOORBARNS LANE",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "10\/01\/27 10:30",
-                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
-                    "awayTeam": "AFC Barwell U12 Raptors",
-                    "location": "MOORBARNS LANE",
+                    "fixtureDateTime": "10\/01\/27 12:30",
+                    "homeTeam": "Glen Villa Juniors U12 Jaguars",
+                    "awayTeam": "Loughborough Dynamo Junior U12 Ambers",
+                    "location": "Great Glen Recreation Ground LE8 9FA",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
@@ -7322,6 +7322,14 @@
                     "homeTeam": "Loughborough Dynamo Junior U12 Ambers",
                     "awayTeam": "Lutterworth Town Juniors U12 AFC",
                     "location": "NANPANTAN SPORTS GROUND",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "17\/01\/27 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Golds",
+                    "awayTeam": "Borough Alliance Junior U12 Pumas",
+                    "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
@@ -7375,14 +7383,6 @@
                 },
                 {
                     "fixtureDateTime": "31\/01\/27 10:30",
-                    "homeTeam": "Glen Villa Juniors U12 Jaguars",
-                    "awayTeam": "Borough Alliance Junior U12 Pumas",
-                    "location": "Great Glen Recreation Ground LE8 9FA",
-                    "competition": "Under 12 Division 12",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "31\/01\/27 10:30",
                     "homeTeam": "Loughborough Lions AFC U12 Golds",
                     "awayTeam": "Rothley Imps Junior U12 Renegades",
                     "location": "Charnwood College LE11 4SQ",
@@ -7394,6 +7394,14 @@
                     "homeTeam": "AFC Barwell U12 Raptors",
                     "awayTeam": "Leicester Nirvana Juniors U12 Greens",
                     "location": "AFC BARWELL",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "31\/01\/27 12:30",
+                    "homeTeam": "Glen Villa Juniors U12 Jaguars",
+                    "awayTeam": "Borough Alliance Junior U12 Pumas",
+                    "location": "Great Glen Recreation Ground LE8 9FA",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
@@ -7431,17 +7439,17 @@
                 },
                 {
                     "fixtureDateTime": "28\/02\/27 10:30",
-                    "homeTeam": "Leicester Nirvana Juniors U12 Greens",
-                    "awayTeam": "Lutterworth Town Juniors U12 AFC",
-                    "location": "HAMILTON PARK",
+                    "homeTeam": "Loughborough Lions AFC U12 Golds",
+                    "awayTeam": "Glen Villa Juniors U12 Jaguars",
+                    "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "28\/02\/27 10:30",
-                    "homeTeam": "Loughborough Lions AFC U12 Golds",
-                    "awayTeam": "Glen Villa Juniors U12 Jaguars",
-                    "location": "Charnwood College LE11 4SQ",
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Leicester Nirvana Juniors U12 Greens",
+                    "awayTeam": "Lutterworth Town Juniors U12 AFC",
+                    "location": "HAMILTON PARK",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
@@ -7498,6 +7506,22 @@
                     "homeTeam": "Lutterworth Town Juniors U12 AFC",
                     "awayTeam": "Anstey Nomads U12 47's",
                     "location": "MOORBARNS LANE",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/03\/27 12:30",
+                    "homeTeam": "AFC Barwell U12 Raptors",
+                    "awayTeam": "Loughborough Lions AFC U12 Golds",
+                    "location": "AFC BARWELL",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "04\/04\/27 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Golds",
+                    "awayTeam": "Leicester Nirvana Juniors U12 Greens",
+                    "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 }
