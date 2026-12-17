@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 10:28:48 UTC",
+    "updated": "2026-12-17 10:32:46 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7422,6 +7422,14 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Rothley Imps Junior U12 Renegades",
+                    "awayTeam": "Leicester Nirvana Juniors U12 Greens",
+                    "location": "ROTHLEY SPORTS &amp; SOCIAL CLUB",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "28\/02\/27 10:30",
                     "homeTeam": "Leicester Nirvana Juniors U12 Greens",
                     "awayTeam": "Lutterworth Town Juniors U12 AFC",
@@ -7434,14 +7442,6 @@
                     "homeTeam": "Loughborough Lions AFC U12 Golds",
                     "awayTeam": "Glen Villa Juniors U12 Jaguars",
                     "location": "Charnwood College LE11 4SQ",
-                    "competition": "Under 12 Division 12",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "28\/02\/27 12:30",
-                    "homeTeam": "AFC Barwell U12 Raptors",
-                    "awayTeam": "Loughborough Lions AFC U12 Golds",
-                    "location": "AFC BARWELL",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
@@ -7490,6 +7490,14 @@
                     "homeTeam": "AFC Barwell U12 Raptors",
                     "awayTeam": "Lutterworth Town Juniors U12 AFC",
                     "location": "AFC BARWELL",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/03\/27 10:30",
+                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
+                    "awayTeam": "Anstey Nomads U12 47's",
+                    "location": "MOORBARNS LANE",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 }
