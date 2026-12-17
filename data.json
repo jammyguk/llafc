@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 10:12:24 UTC",
+    "updated": "2026-12-17 10:22:38 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7394,6 +7394,30 @@
                     "homeTeam": "AFC Barwell U12 Raptors",
                     "awayTeam": "Leicester Nirvana Juniors U12 Greens",
                     "location": "AFC BARWELL",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Loughborough Dynamo Junior U12 Ambers",
+                    "awayTeam": "AFC Barwell U12 Raptors",
+                    "location": "NANPANTAN SPORTS GROUND",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
+                    "awayTeam": "Glen Villa Juniors U12 Jaguars",
+                    "location": "MOORBARNS LANE",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Anstey Nomads U12 47's",
+                    "awayTeam": "Loughborough Lions AFC U12 Golds",
+                    "location": "THE MARTIN HIGH SCHOOL",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 }
