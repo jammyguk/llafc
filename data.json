@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 10:52:46 UTC",
+    "updated": "2026-12-17 11:03:23 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6218,14 +6218,6 @@
                     "status": "Postponed"
                 },
                 {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Ibstock United Juniors U12 Tigers",
-                    "awayTeam": "Beaumont Park U12 Tigers",
-                    "location": "ASHBY ROAD PLAYING FIELDS",
-                    "competition": "Under 12 Division 10",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Croft Juniors 2013 U12 Diamonds",
                     "awayTeam": "Groby Juniors U12 Gladiators",
@@ -6434,7 +6426,7 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "fixtureDateTime": "07\/03\/27 10:30",
                     "homeTeam": "Coalville Town Ravens U12 Robins",
                     "awayTeam": "Allexton &amp; New Parks Junior U12 Hawks",
                     "location": "Scotland Playing Fields LE67 3SJ",
@@ -6442,7 +6434,7 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "fixtureDateTime": "07\/03\/27 10:30",
                     "homeTeam": "Groby Juniors U12 Gladiators",
                     "awayTeam": "Kibworth Town U12 Falcons",
                     "location": "Groby Community College LE6 0FP",
@@ -6450,7 +6442,7 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "fixtureDateTime": "07\/03\/27 10:30",
                     "homeTeam": "Ibstock United Juniors U12 Tigers",
                     "awayTeam": "Sileby Juniors U12 Sparrow Hawks",
                     "location": "ASHBY ROAD PLAYING FIELDS",
