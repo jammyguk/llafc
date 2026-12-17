@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 10:05:50 UTC",
+    "updated": "2026-12-17 10:12:24 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -8420,14 +8420,6 @@
                 },
                 {
                     "fixtureDateTime": "24\/01\/27 10:30",
-                    "homeTeam": "Croft Juniors 2013 U12 Cobalts",
-                    "awayTeam": "Sileby Juniors U12 Stingrays",
-                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
-                    "competition": "Under 12 Division 14",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "24\/01\/27 10:30",
                     "homeTeam": "Narborough Foxes U12",
                     "awayTeam": "Iannis FC U12 Reds",
                     "location": "BROCKINGTON COLLEGE",
@@ -8439,6 +8431,14 @@
                     "homeTeam": "Riverside United Junior U12 Seahawks",
                     "awayTeam": "Quorn U12 Wildcats",
                     "location": "WREAKE VALLEY ACADEMY",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "24\/01\/27 12:30",
+                    "homeTeam": "Croft Juniors 2013 U12 Cobalts",
+                    "awayTeam": "Sileby Juniors U12 Stingrays",
+                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
                     "competition": "Under 12 Division 14",
                     "status": ""
                 },
@@ -8524,6 +8524,14 @@
                 },
                 {
                     "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Croft Juniors 2013 U12 Cobalts",
+                    "awayTeam": "Riverside United Junior U12 Seahawks",
+                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 12:30",
                     "homeTeam": "Harborough Town Juniors U12 2022",
                     "awayTeam": "Croft Juniors 2013 U12 Cobalts",
                     "location": "Harborough Town FC LE16 9HF",
