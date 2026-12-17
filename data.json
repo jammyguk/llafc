@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 10:22:38 UTC",
+    "updated": "2026-12-17 10:28:48 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7295,17 +7295,17 @@
                 },
                 {
                     "fixtureDateTime": "10\/01\/27 10:30",
-                    "homeTeam": "Leicester Nirvana Juniors U12 Greens",
-                    "awayTeam": "Loughborough Lions AFC U12 Golds",
-                    "location": "HAMILTON PARK",
+                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
+                    "awayTeam": "AFC Barwell U12 Raptors",
+                    "location": "MOORBARNS LANE",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "10\/01\/27 10:30",
-                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
-                    "awayTeam": "AFC Barwell U12 Raptors",
-                    "location": "MOORBARNS LANE",
+                    "fixtureDateTime": "10\/01\/27 12:30",
+                    "homeTeam": "Leicester Nirvana Juniors U12 Greens",
+                    "awayTeam": "Loughborough Lions AFC U12 Golds",
+                    "location": "HAMILTON PARK",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
@@ -7418,6 +7418,78 @@
                     "homeTeam": "Anstey Nomads U12 47's",
                     "awayTeam": "Loughborough Lions AFC U12 Golds",
                     "location": "THE MARTIN HIGH SCHOOL",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Leicester Nirvana Juniors U12 Greens",
+                    "awayTeam": "Lutterworth Town Juniors U12 AFC",
+                    "location": "HAMILTON PARK",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Golds",
+                    "awayTeam": "Glen Villa Juniors U12 Jaguars",
+                    "location": "Charnwood College LE11 4SQ",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "AFC Barwell U12 Raptors",
+                    "awayTeam": "Loughborough Lions AFC U12 Golds",
+                    "location": "AFC BARWELL",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Rothley Imps Junior U12 Renegades",
+                    "awayTeam": "Anstey Nomads U12 47's",
+                    "location": "ROTHLEY SPORTS &amp; SOCIAL CLUB",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
+                    "awayTeam": "Loughborough Dynamo Junior U12 Ambers",
+                    "location": "MOORBARNS LANE",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 12:30",
+                    "homeTeam": "Anstey Nomads U12 47's",
+                    "awayTeam": "Glen Villa Juniors U12 Jaguars",
+                    "location": "THE MARTIN HIGH SCHOOL",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 12:30",
+                    "homeTeam": "Leicester Nirvana Juniors U12 Greens",
+                    "awayTeam": "AFC Barwell U12 Raptors",
+                    "location": "HAMILTON PARK",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Borough Alliance Junior U12 Pumas",
+                    "awayTeam": "Leicester Nirvana Juniors U12 Greens",
+                    "location": "SYMINGTONS RECREATION GROUND",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 12:30",
+                    "homeTeam": "AFC Barwell U12 Raptors",
+                    "awayTeam": "Lutterworth Town Juniors U12 AFC",
+                    "location": "AFC BARWELL",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 }
