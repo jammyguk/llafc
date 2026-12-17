@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-17 09:52:44 UTC",
+    "updated": "2026-12-17 10:05:50 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -8459,6 +8459,14 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "31\/01\/27 10:30",
+                    "homeTeam": "Oadby Owls U12 Falcons",
+                    "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Cobra",
+                    "location": "Beauchamp College 3G LE2 5TP",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "31\/01\/27 12:30",
                     "homeTeam": "Sileby Juniors U12 Stingrays",
                     "awayTeam": "Quorn U12 Wildcats",
@@ -8531,6 +8539,14 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/03\/27 14:00",
+                    "homeTeam": "Iannis FC U12 Reds",
+                    "awayTeam": "Oadby Owls U12 Falcons",
+                    "location": "THE GROVE COMMUNITY HUB",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "14\/03\/27 10:30",
                     "homeTeam": "Shepshed Dynamo Youth &amp; Junior U12 Cobra",
                     "awayTeam": "Riverside United Junior U12 Seahawks",
@@ -8551,14 +8567,6 @@
                     "homeTeam": "Riverside United Junior U12 Seahawks",
                     "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Cobra",
                     "location": "WREAKE VALLEY ACADEMY",
-                    "competition": "Under 12 Division 14",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "28\/03\/27 10:30",
-                    "homeTeam": "Oadby Owls U12 Falcons",
-                    "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Cobra",
-                    "location": "Beauchamp College 3G LE2 5TP",
                     "competition": "Under 12 Division 14",
                     "status": ""
                 },
