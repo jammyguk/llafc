@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-18 11:15:16 UTC",
+    "updated": "2026-12-19 12:33:19 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -1407,7 +1407,7 @@
                     "awayTeam": "Community Football Academy U12 Foxes",
                     "location": "CLARENDON PARK",
                     "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
+                    "status": "Postponed Match Notes: Broken fixture CFA"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
@@ -1455,7 +1455,7 @@
                     "awayTeam": "Ingles U12 Reds",
                     "location": "JUDGEMEADOW COMMUNITY COLLEGE",
                     "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
+                    "status": "Postponed Match Notes: 14 days CFA"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
