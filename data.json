@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 16:33:19 UTC",
+    "updated": "2026-12-20 16:35:37 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -5731,14 +5731,6 @@
             "name": "U12 Division 9",
             "fixtures": [
                 {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "Thompsons United U12 Blazes",
-                    "awayTeam": "AFC Andrews U12 Ants",
-                    "location": "ULLESTHORPE PLAYING FIELD",
-                    "competition": "Under 12 Division 9",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Anstey Nomads U12 22's",
                     "awayTeam": "Asfordby U12 Foxes",
@@ -5959,15 +5951,6 @@
                     "homeScore": "0",
                     "awayScore": "5",
                     "awayTeam": "Kirby Muxloe U12 Knights",
-                    "division": "Under 12 Division 9"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "Thompsons United U12 Blazes",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "AFC Andrews U12 Ants",
                     "division": "Under 12 Division 9"
                 },
                 {
