@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 15:22:47 UTC",
+    "updated": "2026-12-20 16:13:20 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -653,14 +653,6 @@
                     "status": "Postponed Match Notes: 14 days Blaby"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 14:00",
-                    "homeTeam": "Iannis FC U12",
-                    "awayTeam": "Quorn U12 Jaguars",
-                    "location": "THE GROVE COMMUNITY HUB",
-                    "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "Beaumont Park U12 Pumas",
                     "awayTeam": "Narborough Foxes U12 Reds",
@@ -870,6 +862,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "20\/12\/26 14:00",
+                    "homeTeam": "Iannis FC U12",
+                    "score": "2 - 1 (HT 0-0)",
+                    "homeScore": "2",
+                    "awayScore": "1",
+                    "awayTeam": "Quorn U12 Jaguars",
+                    "division": "U12 Div2 The Black Horse Aylestone"
+                },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Coalville Town Ravens U12 Raptors",
@@ -1460,14 +1461,6 @@
                     "status": "Postponed Match Notes: Broken fixture CFA"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 14:00",
-                    "homeTeam": "Harborough Town Juniors U12 Rangers",
-                    "awayTeam": "East Goscote United U12 Boys",
-                    "location": "Harborough Town Juniors U12 Rangers",
-                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "Carib Sport &amp; Social Football Club U12 S",
                     "awayTeam": "FC Burbage U12 Lions",
@@ -1701,6 +1694,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "20\/12\/26 14:00",
+                    "homeTeam": "Harborough Town Juniors U12 Rangers",
+                    "score": "2 - 1 (HT 1-1)",
+                    "homeScore": "2",
+                    "awayScore": "1",
+                    "awayTeam": "East Goscote United U12 Boys",
+                    "division": "U12 ESF26 - The Ultimate Tour Div 3"
+                },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Hinckley Town Juniors U12 Hurricanes",
