@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 00:52:46 UTC",
+    "updated": "2026-12-20 10:42:55 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3737,14 +3737,6 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Barrow Town U12 Eagles",
-                    "awayTeam": "Stoneygate Lions U12 Blues",
-                    "location": "RIVERSIDE PARK (BARROW UPON SOAR)",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
                     "awayTeam": "Glen Villa Juniors U12 Panthers",
                     "location": "COSBY RECREATION GROUND",
@@ -3984,6 +3976,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Fleckney Athletic Junior U12 Foxes",
+                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Barrow Town U12 Eagles",
+                    "score": "0 - 2 (HT 0-2)",
+                    "homeScore": "0",
+                    "awayScore": "2",
+                    "awayTeam": "Stoneygate Lions U12 Blues",
                     "division": "U12 A.B. WALLACE TROPHIES Div 6"
                 },
                 {
@@ -5751,14 +5752,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Stoke Golding U12 Swords",
-                    "awayTeam": "Leicester United Football Club U12 Reds",
-                    "location": "REDMOOR ACADEMY",
-                    "competition": "Under 12 Division 9",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Anstey Nomads U12 22's",
                     "awayTeam": "Asfordby U12 Foxes",
@@ -5943,6 +5936,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Asfordby U12 Foxes",
+                    "division": "Under 12 Division 9"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Stoke Golding U12 Swords",
+                    "score": "2 - 0 (HT 2-0)",
+                    "homeScore": "2",
+                    "awayScore": "0",
+                    "awayTeam": "Leicester United Football Club U12 Reds",
                     "division": "Under 12 Division 9"
                 },
                 {
