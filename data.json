@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 13:42:53 UTC",
+    "updated": "2026-12-20 13:52:37 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -11,14 +11,6 @@
                     "location": "BEAUMONT LEYS SCHOOL",
                     "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
                     "status": "Postponed Match Notes: 14 days Studs"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Croft Juniors 2013 U12 Blues",
-                    "awayTeam": "Beaumont Park U12 Panthers",
-                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
-                    "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
-                    "status": "Match Notes: game reversed due college at charnwood closed"
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
@@ -197,6 +189,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Studs Junior U12",
+                    "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Croft Juniors 2013 U12 Blues",
+                    "score": "3 - 2",
+                    "homeScore": "3",
+                    "awayScore": "2",
+                    "awayTeam": "Beaumont Park U12 Panthers",
                     "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
                 },
                 {
@@ -3065,14 +3066,6 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Harborough Town Juniors U12 2012",
-                    "awayTeam": "Wigston Willow U12 Pumas",
-                    "location": "Harborough Town FC LE16 9HF",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Karma Leicester F.C. U12",
                     "awayTeam": "Sporting Markfield U12 Foxes",
                     "location": "THE GROVE COMMUNITY HUB",
@@ -3289,6 +3282,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Harborough Town Juniors U12 2012",
+                    "score": "4 - 0 (HT 0-0)",
+                    "homeScore": "4",
+                    "awayScore": "0",
+                    "awayTeam": "Wigston Willow U12 Pumas",
+                    "division": "U12 Industrial Laundry Equipment Div 5"
+                },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Karma Leicester F.C. U12",
@@ -8304,7 +8306,7 @@
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Hinckley Borough FC U12 Boys",
-                    "score": "3 - 1",
+                    "score": "3 - 1 (HT 1-0)",
                     "homeScore": "3",
                     "awayScore": "1",
                     "awayTeam": "Karma Leicester F.C. U12 Blue",
@@ -8712,14 +8714,6 @@
             "name": "U12 Division 14",
             "fixtures": [
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Narborough Foxes U12",
-                    "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Cobra",
-                    "location": "BROCKINGTON COLLEGE",
-                    "competition": "Under 12 Division 14",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Croft Juniors 2013 U12 Cobalts",
                     "awayTeam": "Iannis FC U12 Reds",
@@ -8985,6 +8979,15 @@
                     "homeScore": "3",
                     "awayScore": "1",
                     "awayTeam": "Oadby Owls U12 Falcons",
+                    "division": "Under 12 Division 14"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Narborough Foxes U12",
+                    "score": "13 - 5 (HT 4-1)",
+                    "homeScore": "13",
+                    "awayScore": "5",
+                    "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Cobra",
                     "division": "Under 12 Division 14"
                 },
                 {
