@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 00:22:50 UTC",
+    "updated": "2026-12-20 00:35:25 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -206,6 +206,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Beaumont Park U12 Jaguars",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Studs Junior U12",
+                    "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Harborough Town Juniors U12 Reds Sunday",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Loughborough Lions AFC U12 Reds",
+                    "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Croft Juniors 2013 U12 Blues",
@@ -2468,33 +2486,6 @@
             ],
             "results": [
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Tiger",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Anstey Nomads U12 24's",
-                    "division": "Under 12 Division 4 Cotton Counselling"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Uppingham Town U12",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Rothley Imps Junior U12 Warriors",
-                    "division": "Under 12 Division 4 Cotton Counselling"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Whetstone Athletic U12 Panthers",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Houghton Rangers Junior U12 Foxes",
-                    "division": "Under 12 Division 4 Cotton Counselling"
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Anstey Nomads U12 24's",
                     "score": "Postponed P - P",
@@ -3923,6 +3914,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Borough Alliance Junior U12 Wolves",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Fleckney Athletic Junior U12 Foxes",
+                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Glen Villa Juniors U12 Panthers",
+                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Birstall United U12 Bears",
@@ -5847,6 +5856,15 @@
             ],
             "results": [
                 {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Anstey Nomads U12 22's",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Asfordby U12 Foxes",
+                    "division": "Under 12 Division 9"
+                },
+                {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Anstey Nomads U12 22's",
                     "score": "0 - 5 (HT 0-3)",
@@ -6533,6 +6551,15 @@
             ],
             "results": [
                 {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Croft Juniors 2013 U12 Diamonds",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Groby Juniors U12 Gladiators",
+                    "division": "Under 12 Division 10"
+                },
+                {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Allexton &amp; New Parks Junior U12 Hawks",
                     "score": "2 - 4",
@@ -7046,6 +7073,24 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Coalville Town Ravens U12 Redwings",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Coalville Town Ravens U12 Ruffs",
+                    "division": "Under 12 Division 11"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Royce Rangers U12 Raiders",
+                    "division": "Under 12 Division 11"
+                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Melton Foxes FC U12 Foxes",
@@ -8820,15 +8865,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Croft Juniors 2013 U12 Cobalts",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Iannis FC U12 Reds",
-                    "division": "Under 12 Division 14"
-                },
                 {
                     "fixtureDateTime": "13\/12\/26 14:00",
                     "homeTeam": "Iannis FC U12 Reds",
