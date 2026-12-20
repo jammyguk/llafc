@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 14:13:06 UTC",
+    "updated": "2026-12-20 14:42:23 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -638,14 +638,6 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Coalville Town Ravens U12 Raptors",
-                    "awayTeam": "Barrow Town U12 Hawks",
-                    "location": "Coalville Town Ravens U12 Raptors",
-                    "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Kirby Muxloe U12 Kings",
                     "awayTeam": "Beaumont Park U12 Pumas",
                     "location": "KIRBY MUXLOE RECREATION GROUND",
@@ -878,6 +870,15 @@
                 }
             ],
             "results": [
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Coalville Town Ravens U12 Raptors",
+                    "score": "1 - 6",
+                    "homeScore": "1",
+                    "awayScore": "6",
+                    "awayTeam": "Barrow Town U12 Hawks",
+                    "division": "U12 Div2 The Black Horse Aylestone"
+                },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Kirby Muxloe U12 Kings",
