@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 13:03:11 UTC",
+    "updated": "2026-12-20 13:27:34 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6424,14 +6424,6 @@
                     "status": "Postponed"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
-                    "awayTeam": "Allexton &amp; New Parks Junior U12 Hawks",
-                    "location": "BROUGHTON ASTLEY LEISURE CENTRE",
-                    "competition": "Under 12 Division 10",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Beaumont Park U12 Tigers",
                     "awayTeam": "Kibworth Town U12 Falcons",
@@ -6656,6 +6648,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Groby Juniors U12 Gladiators",
+                    "division": "Under 12 Division 10"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
+                    "score": "1 - 11 (HT 0-8)",
+                    "homeScore": "1",
+                    "awayScore": "11",
+                    "awayTeam": "Allexton &amp; New Parks Junior U12 Hawks",
                     "division": "Under 12 Division 10"
                 },
                 {
