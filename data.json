@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 11:37:54 UTC",
+    "updated": "2026-12-20 11:42:54 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -5744,14 +5744,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Loughborough Lions AFC U12 Yellows",
-                    "awayTeam": "Market Bosworth Town Juniors U12",
-                    "location": "Charnwood College LE11 4SQ",
-                    "competition": "Under 12 Division 9",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Anstey Nomads U12 22's",
                     "awayTeam": "Asfordby U12 Foxes",
@@ -5940,10 +5932,19 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Yellows",
+                    "score": "6 - 2",
+                    "homeScore": "6",
+                    "awayScore": "2",
+                    "awayTeam": "Market Bosworth Town Juniors U12",
+                    "division": "Under 12 Division 9"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Stoke Golding U12 Swords",
-                    "score": "4 - 0 (HT 2-0)",
+                    "score": "4 - 1 (HT 2-0)",
                     "homeScore": "4",
-                    "awayScore": "0",
+                    "awayScore": "1",
                     "awayTeam": "Leicester United Football Club U12 Reds",
                     "division": "Under 12 Division 9"
                 },
