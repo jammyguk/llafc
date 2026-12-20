@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 10:42:55 UTC",
+    "updated": "2026-12-20 11:18:20 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3981,9 +3981,9 @@
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Barrow Town U12 Eagles",
-                    "score": "0 - 2 (HT 0-2)",
-                    "homeScore": "0",
-                    "awayScore": "2",
+                    "score": "2 - 3 (HT 2-3)",
+                    "homeScore": "2",
+                    "awayScore": "3",
                     "awayTeam": "Stoneygate Lions U12 Blues",
                     "division": "U12 A.B. WALLACE TROPHIES Div 6"
                 },
