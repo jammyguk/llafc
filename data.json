@@ -1,17 +1,9 @@
 {
-    "updated": "2026-12-20 12:36:36 UTC",
+    "updated": "2026-12-20 12:42:39 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
             "fixtures": [
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Whetstone Athletic U12 Lions",
-                    "awayTeam": "Heather Juniors U12 Lions",
-                    "location": "ELIZABETH PARK",
-                    "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
-                    "status": ""
-                },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Beaumont Park U12 Jaguars",
@@ -223,6 +215,15 @@
                     "homeScore": "5",
                     "awayScore": "0",
                     "awayTeam": "Melton Town U12 Tigers",
+                    "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Whetstone Athletic U12 Lions",
+                    "score": "1 - 3",
+                    "homeScore": "1",
+                    "awayScore": "3",
+                    "awayTeam": "Heather Juniors U12 Lions",
                     "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
                 },
                 {
@@ -8979,8 +8980,8 @@
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Sileby Juniors U12 Stingrays",
-                    "score": "0 - 1 (HT 0-1)",
-                    "homeScore": "0",
+                    "score": "1 - 1 (HT 1-1)",
+                    "homeScore": "1",
                     "awayScore": "1",
                     "awayTeam": "Oadby Owls U12 Falcons",
                     "division": "Under 12 Division 14"
