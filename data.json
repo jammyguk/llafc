@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 11:18:20 UTC",
+    "updated": "2026-12-20 11:21:05 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3981,8 +3981,8 @@
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Barrow Town U12 Eagles",
-                    "score": "2 - 3 (HT 2-3)",
-                    "homeScore": "2",
+                    "score": "3 - 3 (HT 2-3)",
+                    "homeScore": "3",
                     "awayScore": "3",
                     "awayTeam": "Stoneygate Lions U12 Blues",
                     "division": "U12 A.B. WALLACE TROPHIES Div 6"
@@ -5941,8 +5941,8 @@
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Stoke Golding U12 Swords",
-                    "score": "2 - 0 (HT 2-0)",
-                    "homeScore": "2",
+                    "score": "4 - 0 (HT 2-0)",
+                    "homeScore": "4",
                     "awayScore": "0",
                     "awayTeam": "Leicester United Football Club U12 Reds",
                     "division": "Under 12 Division 9"
