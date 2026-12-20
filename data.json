@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 00:12:21 UTC",
+    "updated": "2026-12-20 00:22:50 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -206,24 +206,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Beaumont Park U12 Jaguars",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Studs Junior U12",
-                    "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Harborough Town Juniors U12 Reds Sunday",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Loughborough Lions AFC U12 Reds",
-                    "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
-                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Croft Juniors 2013 U12 Blues",
@@ -883,33 +865,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Kirby Muxloe U12 Kings",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Beaumont Park U12 Pumas",
-                    "division": "U12 Div2 The Black Horse Aylestone"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Mountsorrel Juniors U12 Shadowcats",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Blaby &amp; Whetstone U12 Rangers",
-                    "division": "U12 Div2 The Black Horse Aylestone"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Narborough Foxes U12 Reds",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Harborough Town Juniors U12 94",
-                    "division": "U12 Div2 The Black Horse Aylestone"
-                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Barrow Town U12 Hawks",
@@ -2513,6 +2468,33 @@
             ],
             "results": [
                 {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Tiger",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Anstey Nomads U12 24's",
+                    "division": "Under 12 Division 4 Cotton Counselling"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Uppingham Town U12",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Rothley Imps Junior U12 Warriors",
+                    "division": "Under 12 Division 4 Cotton Counselling"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Whetstone Athletic U12 Panthers",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Houghton Rangers Junior U12 Foxes",
+                    "division": "Under 12 Division 4 Cotton Counselling"
+                },
+                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Anstey Nomads U12 24's",
                     "score": "Postponed P - P",
@@ -3942,24 +3924,6 @@
             ],
             "results": [
                 {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Borough Alliance Junior U12 Wolves",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Fleckney Athletic Junior U12 Foxes",
-                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Glen Villa Juniors U12 Panthers",
-                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
-                },
-                {
                     "fixtureDateTime": "13\/12\/26 10:30",
                     "homeTeam": "Birstall United U12 Bears",
                     "score": "4 - 2",
@@ -5245,6 +5209,24 @@
             ],
             "results": [
                 {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Aylestone Park Youth U12 94",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Thurmaston Magpies Junior U12 Lightning",
+                    "division": "Under 12 Division 8"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Coalville Town Ravens U12 Rooks",
+                    "score": "Postponed P - P",
+                    "homeScore": "Postponed P",
+                    "awayScore": "P",
+                    "awayTeam": "Harborough Town Juniors U12 2016",
+                    "division": "Under 12 Division 8"
+                },
+                {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "AFC Market Bosworth Juniors U12 Wolves",
                     "score": "3 - 0 (HT 0-0)",
@@ -5864,15 +5846,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Anstey Nomads U12 22's",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Asfordby U12 Foxes",
-                    "division": "Under 12 Division 9"
-                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Anstey Nomads U12 22's",
@@ -8181,24 +8154,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Amanah All Stars U12 Amanah All Stars",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Croft Juniors 2013 U12 Royals",
-                    "division": "Under 12 Division 13"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Loughborough Lions AFC U12 Silvers",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Birstall United U12 Lions",
-                    "division": "Under 12 Division 13"
-                },
                 {
                     "fixtureDateTime": "13\/12\/26 12:30",
                     "homeTeam": "Thurlaston Magpies Junior U12 Falcons",
