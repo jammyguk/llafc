@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 12:00:42 UTC",
+    "updated": "2026-12-20 12:03:17 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -2266,14 +2266,6 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "AFC Andrews U12 Foxes",
-                    "awayTeam": "Kegworth Imps U12",
-                    "location": "AYLESTONE RECREATION GROUND",
-                    "competition": "Under 12 Division 4 Cotton Counselling",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Tiger",
                     "awayTeam": "Anstey Nomads U12 24's",
                     "location": "BROUGHTON ASTLEY LEISURE CENTRE",
@@ -4479,14 +4471,6 @@
                     "status": "Postponed Match Notes: Broken fixture Highfields"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Melton Foxes FC U12 Lions",
-                    "awayTeam": "Hinckley Town Juniors U12 Dragons",
-                    "location": "MARS SPORTS GROUND",
-                    "competition": "Under 12 Division 7",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Whetstone Athletic U12 Tigers",
                     "awayTeam": "Stoke Golding U12 Dragons",
@@ -4672,6 +4656,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Oadby Owls U12 Tawnys",
+                    "division": "Under 12 Division 7"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Melton Foxes FC U12 Lions",
+                    "score": "2 - 2",
+                    "homeScore": "2",
+                    "awayScore": "2",
+                    "awayTeam": "Hinckley Town Juniors U12 Dragons",
                     "division": "Under 12 Division 7"
                 },
                 {
@@ -8716,14 +8709,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Quorn U12 Wildcats",
-                    "awayTeam": "Harborough Town Juniors U12 2022",
-                    "location": "FARLEY WAY STADIUM",
-                    "competition": "Under 12 Division 14",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Croft Juniors 2013 U12 Cobalts",
                     "awayTeam": "Iannis FC U12 Reds",
@@ -8988,6 +8973,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Iannis FC U12 Reds",
+                    "division": "Under 12 Division 14"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Quorn U12 Wildcats",
+                    "score": "2 - 3",
+                    "homeScore": "2",
+                    "awayScore": "3",
+                    "awayTeam": "Harborough Town Juniors U12 2022",
                     "division": "Under 12 Division 14"
                 },
                 {
