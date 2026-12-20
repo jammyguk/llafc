@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 14:42:23 UTC",
+    "updated": "2026-12-20 15:02:52 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7017,14 +7017,6 @@
                     "status": "Postponed Match Notes: 14 days Royce"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Royce Rangers U12 Rhinos",
-                    "awayTeam": "Hathern Juniors U12 Falcons",
-                    "location": "ROYCE RANGERS FC",
-                    "competition": "Under 12 Division 11",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
                     "awayTeam": "Coalville Town Ravens U12 Ruffs",
@@ -7194,6 +7186,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Royce Rangers U12 Raiders",
+                    "division": "Under 12 Division 11"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 12:30",
+                    "homeTeam": "Royce Rangers U12 Rhinos",
+                    "score": "4 - 2",
+                    "homeScore": "4",
+                    "awayScore": "2",
+                    "awayTeam": "Hathern Juniors U12 Falcons",
                     "division": "Under 12 Division 11"
                 },
                 {
