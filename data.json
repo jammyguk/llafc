@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-20 12:24:58 UTC",
+    "updated": "2026-12-20 12:27:52 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -223,6 +223,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Loughborough Lions AFC U12 Reds",
+                    "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Harborough Town Juniors U12 ETP Sunday",
+                    "score": "5 - 0",
+                    "homeScore": "5",
+                    "awayScore": "0",
+                    "awayTeam": "Melton Town U12 Tigers",
                     "division": "U12 Div 1 D&amp;J Mobile Catering Ltd"
                 },
                 {
@@ -1457,14 +1466,6 @@
                     "status": "Postponed Match Notes: Broken fixture CFA"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Leicester Nirvana Juniors U12 Reds",
-                    "awayTeam": "Carib Sport &amp; Social Football Club U12 S",
-                    "location": "HAMILTON PARK",
-                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 14:00",
                     "homeTeam": "Harborough Town Juniors U12 Rangers",
                     "awayTeam": "East Goscote United U12 Boys",
@@ -1722,6 +1723,15 @@
                     "homeScore": "1",
                     "awayScore": "2",
                     "awayTeam": "FC Burbage U12 Lions",
+                    "division": "U12 ESF26 - The Ultimate Tour Div 3"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "Leicester Nirvana Juniors U12 Reds",
+                    "score": "2 - 0 (HT 1-0)",
+                    "homeScore": "2",
+                    "awayScore": "0",
+                    "awayTeam": "Carib Sport &amp; Social Football Club U12 S",
                     "division": "U12 ESF26 - The Ultimate Tour Div 3"
                 },
                 {
@@ -2277,14 +2287,6 @@
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "GNG Juniors U12 Lions",
-                    "awayTeam": "Kirby Muxloe U12 88's",
-                    "location": "RIVERSIDE FOOTBALL GROUND",
-                    "competition": "Under 12 Division 4 Cotton Counselling",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Uppingham Town U12",
                     "awayTeam": "Rothley Imps Junior U12 Warriors",
                     "location": "TODS PIECE",
@@ -2533,6 +2535,15 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Anstey Nomads U12 24's",
+                    "division": "Under 12 Division 4 Cotton Counselling"
+                },
+                {
+                    "fixtureDateTime": "20\/12\/26 10:30",
+                    "homeTeam": "GNG Juniors U12 Lions",
+                    "score": "2 - 3",
+                    "homeScore": "2",
+                    "awayScore": "3",
+                    "awayTeam": "Kirby Muxloe U12 88's",
                     "division": "Under 12 Division 4 Cotton Counselling"
                 },
                 {
@@ -3739,14 +3750,6 @@
                     "location": "COSBY RECREATION GROUND",
                     "competition": "U12 A.B. WALLACE TROPHIES Div 6",
                     "status": "Postponed Match Notes: Broken fixture Glen villa"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Kibworth Town U12 Eagles",
-                    "awayTeam": "Birstall United U12 Bears",
-                    "location": "BIRDS BARN",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": ""
                 },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
