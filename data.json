@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 11:35:25 UTC",
+    "updated": "2026-12-28 11:43:02 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -181,18 +181,18 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "21\/02\/27 10:30",
-                    "homeTeam": "Heather Juniors U12 Lions",
-                    "awayTeam": "Whetstone Athletic U12 Lions",
-                    "location": "HEATHER ST JOHNS FC (ST JOHNS PARK)",
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Whetstone Athletic U12 Lions",
+                    "awayTeam": "Harborough Town Juniors U12 Reds Sunday",
+                    "location": "ELIZABETH PARK",
                     "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
                     "status": ""
                 },
                 {
                     "fixtureDateTime": "21\/02\/27 10:30",
-                    "homeTeam": "Whetstone Athletic U12 Lions",
-                    "awayTeam": "Harborough Town Juniors U12 Reds Sunday",
-                    "location": "ELIZABETH PARK",
+                    "homeTeam": "Heather Juniors U12 Lions",
+                    "awayTeam": "Whetstone Athletic U12 Lions",
+                    "location": "HEATHER ST JOHNS FC (ST JOHNS PARK)",
                     "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
                     "status": ""
                 },
@@ -931,6 +931,38 @@
                     "location": "KIRBY MUXLOE RECREATION GROUND",
                     "competition": "U12 Div2 The Black Horse Aylestone",
                     "status": "Postponed Match Notes: Kirby resigned"
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Anstey Nomads U12 23's",
+                    "awayTeam": "Coalville Town Ravens U12 Raptors",
+                    "location": "RATBY SPORTS CLUB",
+                    "competition": "U12 Div2 The Black Horse Aylestone",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Blaby &amp; Whetstone U12 Rangers",
+                    "awayTeam": "Beaumont Park U12 Pumas",
+                    "location": "BLABY AND WHETSTONE YOUTH CLUB",
+                    "competition": "U12 Div2 The Black Horse Aylestone",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Quorn U12 Jaguars",
+                    "awayTeam": "Oadby Owls U12 Juniors",
+                    "location": "FARLEY WAY STADIUM",
+                    "competition": "U12 Div2 The Black Horse Aylestone",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 14:00",
+                    "homeTeam": "Iannis FC U12",
+                    "awayTeam": "Narborough Foxes U12 Reds",
+                    "location": "THE GROVE COMMUNITY HUB",
+                    "competition": "U12 Div2 The Black Horse Aylestone",
+                    "status": ""
                 },
                 {
                     "fixtureDateTime": "21\/02\/27 10:30",
@@ -1829,6 +1861,30 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Community Football Academy U12 Foxes",
+                    "awayTeam": "Leicester Nirvana Juniors U12 Reds",
+                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Ingles U12 Reds",
+                    "awayTeam": "Sporting Markfield U12 Tigers",
+                    "location": "LITTLE HAW LANE PLAYING FIELDS",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 14:00",
+                    "homeTeam": "Harborough Town Juniors U12 Rangers",
+                    "awayTeam": "Wigston Willow U12 Panthers",
+                    "location": "Harborough Town Juniors U12 Rangers",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "21\/02\/27 10:30",
                     "homeTeam": "Leicester Nirvana Juniors U12 Reds",
                     "awayTeam": "East Goscote United U12 Boys",
@@ -2718,6 +2774,46 @@
                     "homeTeam": "Whetstone Athletic U12 Panthers",
                     "awayTeam": "Anstey Nomads U12 24's",
                     "location": "ELIZABETH PARK",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Coalville Town Ravens U12 Ravens",
+                    "awayTeam": "Uppingham Town U12",
+                    "location": "COALVILLE FC (VOLTAGE SOLUTIONS STADIUM)",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Tiger",
+                    "awayTeam": "AFC Andrews U12 Foxes",
+                    "location": "BROUGHTON ASTLEY LEISURE CENTRE",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "GNG Juniors U12 Lions",
+                    "awayTeam": "Rothley Imps Junior U12 Warriors",
+                    "location": "RIVERSIDE FOOTBALL GROUND",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Kirby Muxloe U12 88's",
+                    "awayTeam": "Houghton Rangers Junior U12 Foxes",
+                    "location": "KIRBY MUXLOE RECREATION GROUND",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Sileby Juniors U12 Snow Leopards",
+                    "awayTeam": "Whetstone Athletic U12 Panthers",
+                    "location": "SILEBY MEMORIAL PARK",
                     "competition": "Under 12 Division 4 Cotton Counselling",
                     "status": ""
                 },
