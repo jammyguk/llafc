@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 10:53:13 UTC",
+    "updated": "2026-12-28 11:02:59 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -1689,6 +1689,94 @@
                     "homeTeam": "Royce Rangers U12 Raptors",
                     "awayTeam": "East Goscote United U12 Boys",
                     "location": "ROYCE RANGERS FC",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Leicester Nirvana Juniors U12 Reds",
+                    "awayTeam": "East Goscote United U12 Boys",
+                    "location": "HAMILTON PARK",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Sporting Markfield U12 Tigers",
+                    "awayTeam": "Ingles U12 Reds",
+                    "location": "SOUTH CHARNWOOD HIGH SCHOOL",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Whetstone Athletic U12 Jaguars",
+                    "awayTeam": "Community Football Academy U12 Foxes",
+                    "location": "ELIZABETH PARK",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Wigston Willow U12 Panthers",
+                    "awayTeam": "Carib Sport &amp; Social Football Club U12 S",
+                    "location": "WIGSTON ACADEMY",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 14:00",
+                    "homeTeam": "Harborough Town Juniors U12 Rangers",
+                    "awayTeam": "Hinckley Town Juniors U12 Hurricanes",
+                    "location": "Harborough Town Juniors U12 Rangers",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Community Football Academy U12 Foxes",
+                    "awayTeam": "Whetstone Athletic U12 Jaguars",
+                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "FC Burbage U12 Lions",
+                    "awayTeam": "Wigston Willow U12 Panthers",
+                    "location": "COLTS CLOSE RECREATION PARK",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Hinckley Town Juniors U12 Hurricanes",
+                    "awayTeam": "Sporting Markfield U12 Tigers",
+                    "location": "CLARENDON PARK",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Ingles U12 Reds",
+                    "awayTeam": "Harborough Town Juniors U12 Rangers",
+                    "location": "LITTLE HAW LANE PLAYING FIELDS",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Carib Sport &amp; Social Football Club U12 S",
+                    "awayTeam": "Royce Rangers U12 Raptors",
+                    "location": "VICTORIA PARK (LEICESTER)",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "East Goscote United U12 Boys",
+                    "awayTeam": "Leicester Nirvana Juniors U12 Reds",
+                    "location": "WREAKE VALLEY ACADEMY",
                     "competition": "U12 ESF26 - The Ultimate Tour Div 3",
                     "status": ""
                 }
