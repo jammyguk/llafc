@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 12:19:38 UTC",
+    "updated": "2026-12-28 12:23:18 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7779,6 +7779,30 @@
                     "location": "ROYCE RANGERS FC",
                     "competition": "Under 12 Division 11",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Ibstock United Juniors U12 Lions",
+                    "awayTeam": "Royce Rangers U12 Raiders",
+                    "location": "ASHBY ROAD PLAYING FIELDS",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Melton Foxes FC U12 Foxes",
+                    "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
+                    "location": "MARS SPORTS GROUND",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Royce Rangers U12 Rhinos",
+                    "awayTeam": "Coalville Town Ravens U12 Ruffs",
+                    "location": "ROYCE RANGERS FC",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
                 }
             ],
             "results": [
@@ -8905,6 +8929,38 @@
                     "homeTeam": "Thurlaston Magpies Junior U12 Falcons",
                     "awayTeam": "Hinckley RFC U12 Stars",
                     "location": "THURLASTON FOOTBALL CLUB",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Birstall United U12 Lions",
+                    "awayTeam": "Amanah All Stars U12 Amanah All Stars",
+                    "location": "BIRSTALL UNITED FOOTBALL CLUB",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Hinckley RFC U12 Stars",
+                    "awayTeam": "Thurlaston Magpies Junior U12 Falcons",
+                    "location": "Hinckley RFC U12 Stars",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Karma Leicester F.C. U12 Blue",
+                    "awayTeam": "Beaumont Town 2012 U12 Pumas",
+                    "location": "THE GROVE COMMUNITY HUB",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Silvers",
+                    "awayTeam": "Hinckley Borough FC U12 Boys",
+                    "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 13",
                     "status": ""
                 }
