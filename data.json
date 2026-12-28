@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 18:59:08 UTC",
+    "updated": "2026-12-28 19:03:40 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6602,6 +6602,38 @@
                     "fixtureDateTime": "07\/02\/27 12:30",
                     "homeTeam": "Thompsons United U12 Blazes",
                     "awayTeam": "Market Bosworth Town Juniors U12",
+                    "location": "ULLESTHORPE PLAYING FIELD",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Asfordby U12 Foxes",
+                    "awayTeam": "AFC Andrews U12 Ants",
+                    "location": "ASFORDBY ACRES",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Market Bosworth Town Juniors U12",
+                    "awayTeam": "Leicester United Football Club U12 Reds",
+                    "location": "MARKET BOSWORTH SPORTS CLUB",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Yellows",
+                    "awayTeam": "Stoke Golding U12 Swords",
+                    "location": "Charnwood College LE11 4SQ",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Thompsons United U12 Blazes",
+                    "awayTeam": "Leicester St Andrews Junior U12 Corinthi",
                     "location": "ULLESTHORPE PLAYING FIELD",
                     "competition": "Under 12 Division 9",
                     "status": ""
