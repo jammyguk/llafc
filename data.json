@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 19:12:40 UTC",
+    "updated": "2026-12-28 19:22:36 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -7757,28 +7757,12 @@
             "name": "U12 Division 11",
             "fixtures": [
                 {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "Royce Rangers U12 Rhinos",
-                    "awayTeam": "Royce Rangers U12 Raiders",
-                    "location": "ROYCE RANGERS FC",
-                    "competition": "Under 12 Division 11",
-                    "status": "Postponed"
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Coalville Town Ravens U12 Redwings",
                     "awayTeam": "Coalville Town Ravens U12 Ruffs",
                     "location": "THE NEWBRIDGE SCHOOL",
                     "competition": "Under 12 Division 11",
                     "status": "Postponed Match Notes: broken fixture Redwings"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
-                    "awayTeam": "Royce Rangers U12 Raiders",
-                    "location": "SOUTH KILWORTH RECREATION GROUND",
-                    "competition": "Under 12 Division 11",
-                    "status": "Postponed Match Notes: 14 days Royce"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -7957,6 +7941,30 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Coalville Town Ravens U12 Ruffs",
+                    "awayTeam": "Coalville Town Ravens U12 Redwings",
+                    "location": "COALVILLE FC (VOLTAGE SOLUTIONS STADIUM)",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
+                    "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Viper",
+                    "location": "SOUTH KILWORTH RECREATION GROUND",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Royce Rangers U12 Rhinos",
+                    "awayTeam": "Royce Rangers U12 Raiders",
+                    "location": "ROYCE RANGERS FC",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "28\/02\/27 10:30",
                     "homeTeam": "Hathern Juniors U12 Falcons",
                     "awayTeam": "Coalville Town Ravens U12 Redwings",
@@ -7997,15 +8005,6 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Coalville Town Ravens U12 Ruffs",
-                    "division": "Under 12 Division 11"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Royce Rangers U12 Raiders",
                     "division": "Under 12 Division 11"
                 },
                 {
@@ -8051,15 +8050,6 @@
                     "homeScore": "6",
                     "awayScore": "1",
                     "awayTeam": "Ibstock United Juniors U12 Lions",
-                    "division": "Under 12 Division 11"
-                },
-                {
-                    "fixtureDateTime": "06\/12\/26 12:30",
-                    "homeTeam": "Royce Rangers U12 Rhinos",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Royce Rangers U12 Raiders",
                     "division": "Under 12 Division 11"
                 },
                 {
@@ -9004,22 +8994,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "10\/01\/27 12:30",
-                    "homeTeam": "Thurlaston Magpies Junior U12 Falcons",
-                    "awayTeam": "Karma Leicester F.C. U12 Blue",
-                    "location": "THURLASTON FOOTBALL CLUB",
-                    "competition": "Under 12 Division 13",
-                    "status": "Postponed Match Notes: 14 days Karma"
-                },
-                {
-                    "fixtureDateTime": "17\/01\/27 10:30",
-                    "homeTeam": "Amanah All Stars U12 Amanah All Stars",
-                    "awayTeam": "Thurlaston Magpies Junior U12 Falcons",
-                    "location": "CHETWYND JUNIOR SCHOOL",
-                    "competition": "Under 12 Division 13",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "17\/01\/27 10:30",
                     "homeTeam": "Croft Juniors 2013 U12 Royals",
                     "awayTeam": "Hinckley RFC U12 Stars",
@@ -9040,6 +9014,14 @@
                     "homeTeam": "Karma Leicester F.C. U12 Blue",
                     "awayTeam": "Birstall United U12 Lions",
                     "location": "THE GROVE COMMUNITY HUB",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "17\/01\/27 12:30",
+                    "homeTeam": "Amanah All Stars U12 Amanah All Stars",
+                    "awayTeam": "Thurlaston Magpies Junior U12 Falcons",
+                    "location": "CHETWYND JUNIOR SCHOOL",
                     "competition": "Under 12 Division 13",
                     "status": ""
                 },
@@ -9077,14 +9059,6 @@
                 },
                 {
                     "fixtureDateTime": "31\/01\/27 10:30",
-                    "homeTeam": "Amanah All Stars U12 Amanah All Stars",
-                    "awayTeam": "Hinckley Borough FC U12 Boys",
-                    "location": "CHETWYND JUNIOR SCHOOL",
-                    "competition": "Under 12 Division 13",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "31\/01\/27 10:30",
                     "homeTeam": "Beaumont Town 2012 U12 Pumas",
                     "awayTeam": "Birstall United U12 Lions",
                     "location": "MOWMACRE SPORTS GROUND",
@@ -9096,6 +9070,14 @@
                     "homeTeam": "Croft Juniors 2013 U12 Royals",
                     "awayTeam": "Glenfield United FC U12 Foxes",
                     "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "31\/01\/27 12:30",
+                    "homeTeam": "Amanah All Stars U12 Amanah All Stars",
+                    "awayTeam": "Hinckley Borough FC U12 Boys",
+                    "location": "CHETWYND JUNIOR SCHOOL",
                     "competition": "Under 12 Division 13",
                     "status": ""
                 },
@@ -9135,6 +9117,62 @@
                     "fixtureDateTime": "07\/02\/27 10:30",
                     "homeTeam": "Loughborough Lions AFC U12 Silvers",
                     "awayTeam": "Hinckley Borough FC U12 Boys",
+                    "location": "Charnwood College LE11 4SQ",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Birstall United U12 Lions",
+                    "awayTeam": "Hinckley Borough FC U12 Boys",
+                    "location": "BIRSTALL UNITED FOOTBALL CLUB",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Croft Juniors 2013 U12 Royals",
+                    "awayTeam": "Beaumont Town 2012 U12 Pumas",
+                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Hinckley RFC U12 Stars",
+                    "awayTeam": "Loughborough Lions AFC U12 Silvers",
+                    "location": "Hinckley RFC U12 Stars",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Amanah All Stars U12 Amanah All Stars",
+                    "awayTeam": "Birstall United U12 Lions",
+                    "location": "CHETWYND JUNIOR SCHOOL",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Beaumont Town 2012 U12 Pumas",
+                    "awayTeam": "Amanah All Stars U12 Amanah All Stars",
+                    "location": "MOWMACRE SPORTS GROUND",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Thurlaston Magpies Junior U12 Falcons",
+                    "awayTeam": "Karma Leicester F.C. U12 Blue",
+                    "location": "THURLASTON FOOTBALL CLUB",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Silvers",
+                    "awayTeam": "Glenfield United FC U12 Foxes",
                     "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 13",
                     "status": ""
