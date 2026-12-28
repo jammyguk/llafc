@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-22 10:12:40 UTC",
+    "updated": "2026-12-28 10:33:07 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3732,14 +3732,6 @@
                     "status": "Postponed Match Notes: Broken fixture Glen villa"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Borough Alliance Junior U12 Wolves",
-                    "awayTeam": "Fleckney Athletic Junior U12 Foxes",
-                    "location": "SYMINGTONS RECREATION GROUND",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": "Postponed Match Notes: Broken fixture Borough"
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "Birstall United U12 Bears",
                     "awayTeam": "Kibworth Town U12 Eagles",
@@ -3946,18 +3938,41 @@
                     "location": "SYMINGTONS RECREATION GROUND",
                     "competition": "U12 A.B. WALLACE TROPHIES Div 6",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Barrow Town U12 Eagles",
+                    "awayTeam": "Glen Villa Juniors U12 Panthers",
+                    "location": "RIVERSIDE PARK (BARROW UPON SOAR)",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Community Football Academy U12",
+                    "awayTeam": "Cosby United Youth &amp; Junior U12 Sharks",
+                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Stoneygate Lions U12 Blues",
+                    "awayTeam": "Hinckley Town Juniors U12 Warriors",
+                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Borough Alliance Junior U12 Wolves",
+                    "awayTeam": "Fleckney Athletic Junior U12 Foxes",
+                    "location": "SYMINGTONS RECREATION GROUND",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Borough Alliance Junior U12 Wolves",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Fleckney Athletic Junior U12 Foxes",
-                    "division": "U12 A.B. WALLACE TROPHIES Div 6"
-                },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Anstey Nomads U12 Reds",
