@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 11:16:00 UTC",
+    "updated": "2026-12-28 11:22:43 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -177,6 +177,38 @@
                     "homeTeam": "Harborough Town Juniors U12 Reds Sunday",
                     "awayTeam": "Beaumont Park U12 Jaguars",
                     "location": "Harborough Town Juniors U12 Reds Sunday",
+                    "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Heather Juniors U12 Lions",
+                    "awayTeam": "Whetstone Athletic U12 Lions",
+                    "location": "HEATHER ST JOHNS FC (ST JOHNS PARK)",
+                    "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Beaumont Park U12 Jaguars",
+                    "awayTeam": "Harborough Town Juniors U12 ETP Sunday",
+                    "location": "BEAUMONT LEYS SCHOOL",
+                    "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Beaumont Park U12 Panthers",
+                    "awayTeam": "Loughborough Lions AFC U12 Reds",
+                    "location": "SOUTH CHARNWOOD HIGH SCHOOL",
+                    "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Croft Juniors 2013 U12 Blues",
+                    "awayTeam": "Studs Junior U12",
+                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
                     "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
                     "status": ""
                 },
@@ -6145,14 +6177,6 @@
                 },
                 {
                     "fixtureDateTime": "10\/01\/27 10:30",
-                    "homeTeam": "Anstey Nomads U12 22's",
-                    "awayTeam": "Loughborough Lions AFC U12 Yellows",
-                    "location": "RATBY SPORTS CLUB",
-                    "competition": "Under 12 Division 9",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "10\/01\/27 10:30",
                     "homeTeam": "Asfordby U12 Foxes",
                     "awayTeam": "Thompsons United U12 Blazes",
                     "location": "ASFORDBY ACRES",
@@ -6172,6 +6196,14 @@
                     "homeTeam": "Leicester St Andrews Junior U12 Corinthi",
                     "awayTeam": "Market Bosworth Town Juniors U12",
                     "location": "ST ANDREWS SPORTS CLUB",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "10\/01\/27 12:30",
+                    "homeTeam": "Anstey Nomads U12 22's",
+                    "awayTeam": "Loughborough Lions AFC U12 Yellows",
+                    "location": "RATBY SPORTS CLUB",
                     "competition": "Under 12 Division 9",
                     "status": ""
                 },
@@ -7875,17 +7907,17 @@
                 },
                 {
                     "fixtureDateTime": "10\/01\/27 10:30",
-                    "homeTeam": "Anstey Nomads U12 47's",
-                    "awayTeam": "Borough Alliance Junior U12 Pumas",
-                    "location": "THE MARTIN HIGH SCHOOL",
+                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
+                    "awayTeam": "AFC Barwell U12 Raptors",
+                    "location": "MOORBARNS LANE",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "10\/01\/27 10:30",
-                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
-                    "awayTeam": "AFC Barwell U12 Raptors",
-                    "location": "MOORBARNS LANE",
+                    "fixtureDateTime": "10\/01\/27 12:30",
+                    "homeTeam": "Anstey Nomads U12 47's",
+                    "awayTeam": "Borough Alliance Junior U12 Pumas",
+                    "location": "THE MARTIN HIGH SCHOOL",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
@@ -7946,14 +7978,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "24\/01\/27 10:30",
-                    "homeTeam": "Loughborough Lions AFC U12 Golds",
-                    "awayTeam": "Lutterworth Town Juniors U12 AFC",
-                    "location": "Charnwood College LE11 4SQ",
-                    "competition": "Under 12 Division 12",
-                    "status": ""
-                },
-                {
                     "fixtureDateTime": "24\/01\/27 12:30",
                     "homeTeam": "AFC Barwell U12 Raptors",
                     "awayTeam": "Borough Alliance Junior U12 Pumas",
@@ -7966,6 +7990,14 @@
                     "homeTeam": "Leicester Nirvana Juniors U12 Greens",
                     "awayTeam": "Glen Villa Juniors U12 Jaguars",
                     "location": "HAMILTON PARK",
+                    "competition": "Under 12 Division 12",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "24\/01\/27 12:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Golds",
+                    "awayTeam": "Lutterworth Town Juniors U12 AFC",
+                    "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
