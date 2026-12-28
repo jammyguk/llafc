@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 19:53:29 UTC",
+    "updated": "2026-12-28 23:34:47 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -9162,18 +9162,18 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "28\/02\/27 10:30",
-                    "homeTeam": "Loughborough Lions AFC U12 Silvers",
-                    "awayTeam": "Glenfield United FC U12 Foxes",
-                    "location": "Charnwood College LE11 4SQ",
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Beaumont Town 2012 U12 Pumas",
+                    "awayTeam": "Amanah All Stars U12 Amanah All Stars",
+                    "location": "MOWMACRE SPORTS GROUND",
                     "competition": "Under 12 Division 13",
                     "status": ""
                 },
                 {
                     "fixtureDateTime": "28\/02\/27 12:30",
-                    "homeTeam": "Beaumont Town 2012 U12 Pumas",
-                    "awayTeam": "Amanah All Stars U12 Amanah All Stars",
-                    "location": "MOWMACRE SPORTS GROUND",
+                    "homeTeam": "Loughborough Lions AFC U12 Silvers",
+                    "awayTeam": "Glenfield United FC U12 Foxes",
+                    "location": "Charnwood College LE11 4SQ",
                     "competition": "Under 12 Division 13",
                     "status": ""
                 }
