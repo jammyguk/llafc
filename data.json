@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 11:43:02 UTC",
+    "updated": "2026-12-28 12:07:30 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -3650,6 +3650,38 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Lutterworth Athletic Youth U12 Thunder",
+                    "awayTeam": "Sporting Markfield U12 Foxes",
+                    "location": "Steve Rendall Park Hall Lane LE17 4LN",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Mowbray Rangers U12 Jaguars",
+                    "awayTeam": "Saffron Dynamo U12 Phoenix",
+                    "location": "MOWBRAY RANGERS FC",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Wigston Willow U12 Pumas",
+                    "awayTeam": "Anstey Nomads U12 Swifts",
+                    "location": "WIGSTON ACADEMY",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 12:30",
+                    "homeTeam": "Karma Leicester F.C. U12",
+                    "awayTeam": "Groby Juniors U12 Spartans",
+                    "location": "THE GROVE COMMUNITY HUB",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "21\/02\/27 10:30",
                     "homeTeam": "Anstey Nomads U12 Swifts",
                     "awayTeam": "Oadby Owls U12 Eagles",
@@ -4382,6 +4414,46 @@
                     "homeTeam": "Borough Alliance Junior U12 Wolves",
                     "awayTeam": "Cosby United Youth &amp; Junior U12 Sharks",
                     "location": "SYMINGTONS RECREATION GROUND",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Anstey Nomads U12 Reds",
+                    "awayTeam": "Borough Alliance Junior U12 Wolves",
+                    "location": "ANSTEY NOMADS FC",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Chetwynd A U12 Cobras",
+                    "awayTeam": "Community Football Academy U12",
+                    "location": "CHETWYND JUNIOR SCHOOL",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Fleckney Athletic Junior U12 Foxes",
+                    "awayTeam": "Birstall United U12 Bears",
+                    "location": "LODGE ROAD RECREATION GROUND",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 10:30",
+                    "homeTeam": "Glen Villa Juniors U12 Panthers",
+                    "awayTeam": "Kibworth Town U12 Eagles",
+                    "location": "Great Glen Recreation Ground LE8 9FA",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/02\/27 14:00",
+                    "homeTeam": "Cosby United Youth &amp; Junior U12 Sharks",
+                    "awayTeam": "Barrow Town U12 Eagles",
+                    "location": "COSBY RECREATION GROUND",
                     "competition": "U12 A.B. WALLACE TROPHIES Div 6",
                     "status": ""
                 },
