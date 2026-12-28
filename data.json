@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 19:03:40 UTC",
+    "updated": "2026-12-28 19:12:40 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6607,6 +6607,22 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Leicester United Football Club U12 Reds",
+                    "awayTeam": "Market Bosworth Town Juniors U12",
+                    "location": "BLABY ROAD PARK",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Stoke Golding U12 Swords",
+                    "awayTeam": "AFC Andrews U12 Ants",
+                    "location": "REDMOOR ACADEMY",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "28\/02\/27 10:30",
                     "homeTeam": "Asfordby U12 Foxes",
                     "awayTeam": "AFC Andrews U12 Ants",
@@ -7312,6 +7328,62 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Groby Juniors U12 Gladiators",
+                    "awayTeam": "Coalville Town Ravens U12 Robins",
+                    "location": "Groby Community College LE6 0FP",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Loughborough Dynamo Junior U12 Golds",
+                    "awayTeam": "Ibstock United Juniors U12 Tigers",
+                    "location": "NANPANTAN SPORTS GROUND",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Kibworth Town U12 Falcons",
+                    "awayTeam": "Sileby Juniors U12 Sparrow Hawks",
+                    "location": "Birds Barn, Fleckney Road LE8 0HJ",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Beaumont Park U12 Tigers",
+                    "awayTeam": "Allexton &amp; New Parks Junior U12 Hawks",
+                    "location": "BEAUMONT PARK",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Ibstock United Juniors U12 Tigers",
+                    "awayTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
+                    "location": "ASHBY ROAD PLAYING FIELDS",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Loughborough Dynamo Junior U12 Golds",
+                    "awayTeam": "Kibworth Town U12 Falcons",
+                    "location": "NANPANTAN SPORTS GROUND",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Sileby Juniors U12 Sparrow Hawks",
+                    "awayTeam": "Coalville Town Ravens U12 Robins",
+                    "location": "SILEBY MEMORIAL PARK",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "07\/03\/27 10:30",
                     "homeTeam": "Coalville Town Ravens U12 Robins",
                     "awayTeam": "Allexton &amp; New Parks Junior U12 Hawks",
@@ -7693,14 +7765,6 @@
                     "status": "Postponed"
                 },
                 {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "Royce Rangers U12 Raiders",
-                    "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
-                    "location": "ROYCE RANGERS FC",
-                    "competition": "Under 12 Division 11",
-                    "status": "Postponed Match Notes: Boken fixture North Kilworth"
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Coalville Town Ravens U12 Redwings",
                     "awayTeam": "Coalville Town Ravens U12 Ruffs",
@@ -7891,6 +7955,38 @@
                     "location": "ROYCE RANGERS FC",
                     "competition": "Under 12 Division 11",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Hathern Juniors U12 Falcons",
+                    "awayTeam": "Coalville Town Ravens U12 Redwings",
+                    "location": "PASTURE LANE PLAYING FIELDS",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Ibstock United Juniors U12 Lions",
+                    "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Viper",
+                    "location": "ASHBY ROAD PLAYING FIELDS",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Melton Foxes FC U12 Foxes",
+                    "awayTeam": "Coalville Town Ravens U12 Ruffs",
+                    "location": "MARS SPORTS GROUND",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Royce Rangers U12 Raiders",
+                    "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
+                    "location": "ROYCE RANGERS FC",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
                 }
             ],
             "results": [
@@ -7928,15 +8024,6 @@
                     "homeScore": "4",
                     "awayScore": "2",
                     "awayTeam": "Coalville Town Ravens U12 Redwings",
-                    "division": "Under 12 Division 11"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 12:30",
-                    "homeTeam": "Royce Rangers U12 Raiders",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
                     "division": "Under 12 Division 11"
                 },
                 {
