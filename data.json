@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-28 10:42:49 UTC",
+    "updated": "2026-12-28 10:53:13 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -2282,14 +2282,6 @@
                     "status": "Postponed Match Notes: 14 days Rothley"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Whetstone Athletic U12 Panthers",
-                    "awayTeam": "Houghton Rangers Junior U12 Foxes",
-                    "location": "ELIZABETH PARK",
-                    "competition": "Under 12 Division 4 Cotton Counselling",
-                    "status": "Postponed Match Notes: 14 days Houghton"
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "Anstey Nomads U12 24's",
                     "awayTeam": "Sileby Juniors U12 Snow Leopards",
@@ -2504,6 +2496,94 @@
                     "location": "ELIZABETH PARK",
                     "competition": "Under 12 Division 4 Cotton Counselling",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "GNG Juniors U12 Lions",
+                    "awayTeam": "Sileby Juniors U12 Snow Leopards",
+                    "location": "RIVERSIDE FOOTBALL GROUND",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Kegworth Imps U12",
+                    "awayTeam": "Kirby Muxloe U12 88's",
+                    "location": "Kegworth Imps JFC LE12 5HD",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Rothley Imps Junior U12 Warriors",
+                    "awayTeam": "AFC Andrews U12 Foxes",
+                    "location": "ROTHLEY SPORTS &amp; SOCIAL CLUB",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Uppingham Town U12",
+                    "awayTeam": "Anstey Nomads U12 24's",
+                    "location": "TODS PIECE",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Whetstone Athletic U12 Panthers",
+                    "awayTeam": "Houghton Rangers Junior U12 Foxes",
+                    "location": "ELIZABETH PARK",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Anstey Nomads U12 24's",
+                    "awayTeam": "AFC Andrews U12 Foxes",
+                    "location": "RATBY SPORTS CLUB",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Coalville Town Ravens U12 Ravens",
+                    "awayTeam": "Whetstone Athletic U12 Panthers",
+                    "location": "COALVILLE FC (VOLTAGE SOLUTIONS STADIUM)",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Tiger",
+                    "awayTeam": "Rothley Imps Junior U12 Warriors",
+                    "location": "BROUGHTON ASTLEY LEISURE CENTRE",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Kirby Muxloe U12 88's",
+                    "awayTeam": "Uppingham Town U12",
+                    "location": "KIRBY MUXLOE RECREATION GROUND",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Sileby Juniors U12 Snow Leopards",
+                    "awayTeam": "GNG Juniors U12 Lions",
+                    "location": "SILEBY MEMORIAL PARK",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Houghton Rangers Junior U12 Foxes",
+                    "awayTeam": "Kegworth Imps U12",
+                    "location": "Houghton Playing Field LE7 9GR",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
                 }
             ],
             "results": [
@@ -2541,15 +2621,6 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Rothley Imps Junior U12 Warriors",
-                    "division": "Under 12 Division 4 Cotton Counselling"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Whetstone Athletic U12 Panthers",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Houghton Rangers Junior U12 Foxes",
                     "division": "Under 12 Division 4 Cotton Counselling"
                 },
                 {
@@ -3067,14 +3138,6 @@
                     "status": "Postponed Match Notes: 14 days Rothley"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Saffron Dynamo U12 Phoenix",
-                    "awayTeam": "Mowbray Rangers U12 Jaguars",
-                    "location": "SAFFRON DYNAMO FC",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": "Postponed Match Notes: Broken fixture Mowbray"
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "Anstey Nomads U12 Swifts",
                     "awayTeam": "Lutterworth Athletic Youth U12 Thunder",
@@ -3267,6 +3330,38 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Anstey Nomads U12 Swifts",
+                    "awayTeam": "Oadby Owls U12 Eagles",
+                    "location": "RATBY SPORTS CLUB",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Groby Juniors U12 Spartans",
+                    "awayTeam": "Lutterworth Athletic Youth U12 Thunder",
+                    "location": "Groby Community College LE6 0FP",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Karma Leicester F.C. U12",
+                    "awayTeam": "Wigston Willow U12 Pumas",
+                    "location": "THE GROVE COMMUNITY HUB",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 12:30",
+                    "homeTeam": "Saffron Dynamo U12 Phoenix",
+                    "awayTeam": "Mowbray Rangers U12 Jaguars",
+                    "location": "SAFFRON DYNAMO FC",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "28\/02\/27 10:30",
                     "homeTeam": "Lutterworth Athletic Youth U12 Thunder",
                     "awayTeam": "Karma Leicester F.C. U12",
@@ -3333,15 +3428,6 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Rothley Imps Junior U12 Raptors",
-                    "division": "U12 Industrial Laundry Equipment Div 5"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Saffron Dynamo U12 Phoenix",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Mowbray Rangers U12 Jaguars",
                     "division": "U12 Industrial Laundry Equipment Div 5"
                 },
                 {
