@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-29 21:43:09 UTC",
+    "updated": "2026-12-29 21:52:35 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -757,14 +757,6 @@
                     "status": ""
                 },
                 {
-                    "fixtureDateTime": "03\/01\/27 10:30",
-                    "homeTeam": "Quorn U12 Jaguars",
-                    "awayTeam": "Anstey Nomads U12 23's",
-                    "location": "FARLEY WAY STADIUM",
-                    "competition": "U12 Div2 The Black Horse Aylestone",
-                    "status": "Postponed Match Notes: 14 days Anstey"
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 12:30",
                     "homeTeam": "Barrow Town U12 Hawks",
                     "awayTeam": "Mountsorrel Juniors U12 Shadowcats",
@@ -981,6 +973,22 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Narborough Foxes U12 Reds",
+                    "awayTeam": "Iannis FC U12",
+                    "location": "BROCKINGTON COLLEGE",
+                    "competition": "U12 Div2 The Black Horse Aylestone",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Quorn U12 Jaguars",
+                    "awayTeam": "Anstey Nomads U12 23's",
+                    "location": "FARLEY WAY STADIUM",
+                    "competition": "U12 Div2 The Black Horse Aylestone",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "21\/02\/27 12:30",
                     "homeTeam": "Barrow Town U12 Hawks",
                     "awayTeam": "Blaby &amp; Whetstone U12 Rangers",
@@ -991,7 +999,7 @@
                 {
                     "fixtureDateTime": "21\/02\/27 12:30",
                     "homeTeam": "Mountsorrel Juniors U12 Shadowcats",
-                    "awayTeam": "Iannis FC U12",
+                    "awayTeam": "Oadby Owls U12 Juniors",
                     "location": "Halstead Rd Playing Fields Mountsorrel LE12 7HD",
                     "competition": "U12 Div2 The Black Horse Aylestone",
                     "status": ""
