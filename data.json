@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-29 21:52:35 UTC",
+    "updated": "2026-12-29 22:22:39 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -5039,28 +5039,12 @@
             "name": "U12 Division 7",
             "fixtures": [
                 {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Hinckley Town Juniors U12 Dragons",
-                    "awayTeam": "Melton Foxes FC U12 Lions",
-                    "location": "CLARENDON PARK",
-                    "competition": "Under 12 Division 7",
-                    "status": "Postponed Match Notes: 14 days Melton"
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Highfield Rangers J&amp;Y U12 Tigers",
                     "awayTeam": "Oadby Owls U12 Tawnys",
                     "location": "HIGHFIELD RANGERS FC",
                     "competition": "Under 12 Division 7",
                     "status": "Postponed Match Notes: Broken fixture Highfields"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 14:00",
-                    "homeTeam": "Thurlaston Magpies Junior U12 Raptors",
-                    "awayTeam": "AFC Barwell U12 Dragons",
-                    "location": "THURLASTON FOOTBALL CLUB",
-                    "competition": "Under 12 Division 7",
-                    "status": "Postponed Match Notes: 14 days AFC"
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
@@ -5245,18 +5229,49 @@
                     "location": "ELIZABETH PARK",
                     "competition": "Under 12 Division 7",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Oadby Owls U12 Tawnys",
+                    "awayTeam": "Community Football Academy U12 Shubaan",
+                    "location": "BEAUCHAMP COLLEGE",
+                    "competition": "Under 12 Division 7",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Queniborough Athletic Juniors FC U12",
+                    "awayTeam": "Highfield Rangers J&amp;Y U12 Tigers",
+                    "location": "REARSBY ROAD",
+                    "competition": "Under 12 Division 7",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 10:30",
+                    "homeTeam": "Hinckley Town Juniors U12 Dragons",
+                    "awayTeam": "Highfield Rangers J&amp;Y U12 Tigers",
+                    "location": "CLARENDON PARK",
+                    "competition": "Under 12 Division 7",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 12:30",
+                    "homeTeam": "Whetstone Athletic U12 Tigers",
+                    "awayTeam": "AFC Barwell U12 Dragons",
+                    "location": "ELIZABETH PARK",
+                    "competition": "Under 12 Division 7",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "28\/02\/27 14:00",
+                    "homeTeam": "Thurlaston Magpies Junior U12 Raptors",
+                    "awayTeam": "Melton Foxes FC U12 Lions",
+                    "location": "THURLASTON FOOTBALL CLUB",
+                    "competition": "Under 12 Division 7",
+                    "status": ""
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 14:00",
-                    "homeTeam": "Thurlaston Magpies Junior U12 Raptors",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "AFC Barwell U12 Dragons",
-                    "division": "Under 12 Division 7"
-                },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Whetstone Athletic U12 Tigers",
@@ -5309,15 +5324,6 @@
                     "homeScore": "4",
                     "awayScore": "2",
                     "awayTeam": "Whetstone Athletic U12 Tigers",
-                    "division": "Under 12 Division 7"
-                },
-                {
-                    "fixtureDateTime": "13\/12\/26 10:30",
-                    "homeTeam": "Hinckley Town Juniors U12 Dragons",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Melton Foxes FC U12 Lions",
                     "division": "Under 12 Division 7"
                 },
                 {
