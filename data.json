@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-29 22:22:39 UTC",
+    "updated": "2026-12-30 21:42:20 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6429,14 +6429,6 @@
             "name": "U12 Division 9",
             "fixtures": [
                 {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Anstey Nomads U12 22's",
-                    "awayTeam": "Asfordby U12 Foxes",
-                    "location": "RATBY SPORTS CLUB",
-                    "competition": "Under 12 Division 9",
-                    "status": "Postponed Match Notes: 14 days Anstey"
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "Leicester St Andrews Junior U12 Corinthi",
                     "awayTeam": "AFC Andrews U12 Ants",
@@ -6630,6 +6622,14 @@
                 },
                 {
                     "fixtureDateTime": "21\/02\/27 10:30",
+                    "homeTeam": "Asfordby U12 Foxes",
+                    "awayTeam": "Anstey Nomads U12 22's",
+                    "location": "ASFORDBY ACRES",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "21\/02\/27 10:30",
                     "homeTeam": "Leicester United Football Club U12 Reds",
                     "awayTeam": "Market Bosworth Town Juniors U12",
                     "location": "BLABY ROAD PARK",
@@ -6678,15 +6678,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Anstey Nomads U12 22's",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Asfordby U12 Foxes",
-                    "division": "Under 12 Division 9"
-                },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Leicester St Andrews Junior U12 Corinthi",
