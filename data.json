@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-30 21:42:20 UTC",
+    "updated": "2026-12-30 21:53:40 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -9603,14 +9603,6 @@
             "name": "U12 Division 14",
             "fixtures": [
                 {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Croft Juniors 2013 U12 Cobalts",
-                    "awayTeam": "Iannis FC U12 Reds",
-                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
-                    "competition": "Under 12 Division 14",
-                    "status": "Postponed Match Notes: Broken fixture Croft"
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 12:30",
                     "homeTeam": "Oadby Owls U12 Falcons",
                     "awayTeam": "Narborough Foxes U12",
@@ -9849,18 +9841,17 @@
                     "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
                     "competition": "Under 12 Division 14",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "11\/04\/27 12:30",
+                    "homeTeam": "Croft Juniors 2013 U12 Cobalts",
+                    "awayTeam": "Iannis FC U12 Reds",
+                    "location": "STONEY STANTON WAR MEMORIAL PLAYING FIELDS",
+                    "competition": "Under 12 Division 14",
+                    "status": ""
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 12:30",
-                    "homeTeam": "Croft Juniors 2013 U12 Cobalts",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Iannis FC U12 Reds",
-                    "division": "Under 12 Division 14"
-                },
                 {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Sileby Juniors U12 Stingrays",
