@@ -1,5 +1,5 @@
 {
-    "updated": "2026-12-31 21:22:41 UTC",
+    "updated": "2027-01-01 22:02:15 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -256,6 +256,22 @@
                     "fixtureDateTime": "28\/02\/27 10:30",
                     "homeTeam": "Whetstone Athletic U12 Lions",
                     "awayTeam": "Beaumont Park U12 Jaguars",
+                    "location": "ELIZABETH PARK",
+                    "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Loughborough Lions AFC U12 Reds",
+                    "awayTeam": "Studs Junior U12",
+                    "location": "Charnwood College LE11 4SQ",
+                    "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Whetstone Athletic U12 Lions",
+                    "awayTeam": "Beaumont Park U12 Panthers",
                     "location": "ELIZABETH PARK",
                     "competition": "U12 Div 1 D&amp;J Mobile Catering Ltd",
                     "status": ""
