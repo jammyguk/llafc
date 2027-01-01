@@ -1,5 +1,5 @@
 {
-    "updated": "2027-01-01 22:04:51 UTC",
+    "updated": "2027-01-01 22:12:25 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -4648,6 +4648,38 @@
                     "location": "COSBY RECREATION GROUND",
                     "competition": "U12 A.B. WALLACE TROPHIES Div 6",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Birstall United U12 Bears",
+                    "awayTeam": "Borough Alliance Junior U12 Wolves",
+                    "location": "BIRSTALL UNITED FOOTBALL CLUB",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Chetwynd A U12 Cobras",
+                    "awayTeam": "Anstey Nomads U12 Reds",
+                    "location": "CHETWYND JUNIOR SCHOOL",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Community Football Academy U12",
+                    "awayTeam": "Hinckley Town Juniors U12 Warriors",
+                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Stoneygate Lions U12 Blues",
+                    "awayTeam": "Fleckney Athletic Junior U12 Foxes",
+                    "location": "JUDGEMEADOW COMMUNITY COLLEGE",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
                 }
             ],
             "results": [
@@ -5823,14 +5855,6 @@
                 },
                 {
                     "fixtureDateTime": "03\/01\/27 10:30",
-                    "homeTeam": "FC Burbage U12 Jaguars",
-                    "awayTeam": "Aylestone Park Youth U12 94",
-                    "location": "COLTS CLOSE RECREATION PARK",
-                    "competition": "Under 12 Division 8",
-                    "status": "Postponed Match Notes: 14 days FC Burbage"
-                },
-                {
-                    "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "Mountsorrel Juniors U12 Tigers",
                     "awayTeam": "Loughborough Lions AFC U12 Bronzes",
                     "location": "HALSTEAD ROAD PLAYING FIELDS",
@@ -6090,6 +6114,30 @@
                     "homeTeam": "Quorn U12 Panthers",
                     "awayTeam": "Aylestone Park Youth U12 94",
                     "location": "FARLEY WAY STADIUM",
+                    "competition": "Under 12 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "FC Burbage U12 Jaguars",
+                    "awayTeam": "Aylestone Park Youth U12 94",
+                    "location": "COLTS CLOSE RECREATION PARK",
+                    "competition": "Under 12 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Thurmaston Magpies Junior U12 Lightning",
+                    "awayTeam": "Loughborough Lions AFC U12 Bronzes",
+                    "location": "JUBILEE PARK (THURMASTON)",
+                    "competition": "Under 12 Division 8",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 12:30",
+                    "homeTeam": "Thurmaston Magpies Junior U12 Storm",
+                    "awayTeam": "Mountsorrel Juniors U12 Tigers",
+                    "location": "JUBILEE PARK (THURMASTON)",
                     "competition": "Under 12 Division 8",
                     "status": ""
                 }
