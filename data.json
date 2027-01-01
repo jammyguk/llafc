@@ -1,5 +1,5 @@
 {
-    "updated": "2027-01-01 22:33:03 UTC",
+    "updated": "2027-01-01 22:43:01 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -2069,6 +2069,30 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Ingles U12 Reds",
+                    "awayTeam": "Community Football Academy U12 Foxes",
+                    "location": "LITTLE HAW LANE PLAYING FIELDS",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Wigston Willow U12 Panthers",
+                    "awayTeam": "Leicester Nirvana Juniors U12 Reds",
+                    "location": "WIGSTON ACADEMY",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 14:00",
+                    "homeTeam": "Harborough Town Juniors U12 Rangers",
+                    "awayTeam": "Sporting Markfield U12 Tigers",
+                    "location": "Harborough Town Juniors U12 Rangers",
+                    "competition": "U12 ESF26 - The Ultimate Tour Div 3",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "14\/03\/27 10:30",
                     "homeTeam": "Sporting Markfield U12 Tigers",
                     "awayTeam": "Hinckley Town Juniors U12 Hurricanes",
@@ -3026,6 +3050,46 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Anstey Nomads U12 24's",
+                    "awayTeam": "GNG Juniors U12 Lions",
+                    "location": "RATBY SPORTS CLUB",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Coalville Town Ravens U12 Ravens",
+                    "awayTeam": "Rothley Imps Junior U12 Warriors",
+                    "location": "COALVILLE FC (VOLTAGE SOLUTIONS STADIUM)",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Dunton &amp; Broughton United Jnrs U12 Tiger",
+                    "awayTeam": "Whetstone Athletic U12 Panthers",
+                    "location": "BROUGHTON ASTLEY LEISURE CENTRE",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Kirby Muxloe U12 88's",
+                    "awayTeam": "AFC Andrews U12 Foxes",
+                    "location": "KIRBY MUXLOE RECREATION GROUND",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Sileby Juniors U12 Snow Leopards",
+                    "awayTeam": "Uppingham Town U12",
+                    "location": "SILEBY MEMORIAL PARK",
+                    "competition": "Under 12 Division 4 Cotton Counselling",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "14\/03\/27 10:30",
                     "homeTeam": "Kegworth Imps U12",
                     "awayTeam": "Uppingham Town U12",
@@ -3570,14 +3634,6 @@
                     "status": "Postponed Match Notes: 14 days Lutterworth"
                 },
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Lutterworth Athletic Youth U12 Thunder",
-                    "awayTeam": "Anstey Nomads U12 Swifts",
-                    "location": "Steve Rendall Park Hall Lane LE17 4LN",
-                    "competition": "U12 Industrial Laundry Equipment Div 5",
-                    "status": "Postponed Match Notes: 14 days Anstey"
-                },
-                {
                     "fixtureDateTime": "20\/12\/26 12:30",
                     "homeTeam": "Karma Leicester F.C. U12",
                     "awayTeam": "Sporting Markfield U12 Foxes",
@@ -3890,6 +3946,30 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Lutterworth Athletic Youth U12 Thunder",
+                    "awayTeam": "Anstey Nomads U12 Swifts",
+                    "location": "Steve Rendall Park Hall Lane LE17 4LN",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Mowbray Rangers U12 Jaguars",
+                    "awayTeam": "Groby Juniors U12 Spartans",
+                    "location": "MOWBRAY RANGERS FC",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Wigston Willow U12 Pumas",
+                    "awayTeam": "Harborough Town Juniors U12 2012",
+                    "location": "WIGSTON ACADEMY",
+                    "competition": "U12 Industrial Laundry Equipment Div 5",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "14\/03\/27 10:30",
                     "homeTeam": "Groby Juniors U12 Spartans",
                     "awayTeam": "Rothley Imps Junior U12 Raptors",
@@ -3940,15 +4020,6 @@
                     "homeScore": "Postponed P",
                     "awayScore": "P",
                     "awayTeam": "Rothley Imps Junior U12 Raptors",
-                    "division": "U12 Industrial Laundry Equipment Div 5"
-                },
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Lutterworth Athletic Youth U12 Thunder",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Anstey Nomads U12 Swifts",
                     "division": "U12 Industrial Laundry Equipment Div 5"
                 },
                 {
