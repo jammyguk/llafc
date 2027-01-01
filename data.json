@@ -1,5 +1,5 @@
 {
-    "updated": "2027-01-01 23:03:49 UTC",
+    "updated": "2027-01-01 23:18:28 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -8163,6 +8163,30 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Hathern Juniors U12 Falcons",
+                    "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
+                    "location": "PASTURE LANE PLAYING FIELDS",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 12:30",
+                    "homeTeam": "Melton Foxes FC U12 Foxes",
+                    "awayTeam": "Shepshed Dynamo Youth &amp; Junior U12 Viper",
+                    "location": "MARS SPORTS GROUND",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 12:30",
+                    "homeTeam": "Royce Rangers U12 Raiders",
+                    "awayTeam": "Royce Rangers U12 Rhinos",
+                    "location": "ROYCE RANGERS FC",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "14\/03\/27 12:30",
                     "homeTeam": "Coalville Town Ravens U12 Redwings",
                     "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
@@ -9088,14 +9112,6 @@
             "name": "U12 Division 13",
             "fixtures": [
                 {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Amanah All Stars U12 Amanah All Stars",
-                    "awayTeam": "Croft Juniors 2013 U12 Royals",
-                    "location": "CHETWYND JUNIOR SCHOOL",
-                    "competition": "Under 12 Division 13",
-                    "status": "Postponed Match Notes: Broken fixture Croft"
-                },
-                {
                     "fixtureDateTime": "03\/01\/27 10:30",
                     "homeTeam": "Amanah All Stars U12 Amanah All Stars",
                     "awayTeam": "Glenfield United FC U12 Foxes",
@@ -9352,6 +9368,22 @@
                     "status": ""
                 },
                 {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Birstall United U12 Lions",
+                    "awayTeam": "Thurlaston Magpies Junior U12 Falcons",
+                    "location": "BIRSTALL UNITED FOOTBALL CLUB",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "07\/03\/27 10:30",
+                    "homeTeam": "Karma Leicester F.C. U12 Blue",
+                    "awayTeam": "Hinckley Borough FC U12 Boys",
+                    "location": "THE GROVE COMMUNITY HUB",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
                     "fixtureDateTime": "14\/03\/27 10:30",
                     "homeTeam": "Glenfield United FC U12 Foxes",
                     "awayTeam": "Thurlaston Magpies Junior U12 Falcons",
@@ -9361,15 +9393,6 @@
                 }
             ],
             "results": [
-                {
-                    "fixtureDateTime": "20\/12\/26 10:30",
-                    "homeTeam": "Amanah All Stars U12 Amanah All Stars",
-                    "score": "Postponed P - P",
-                    "homeScore": "Postponed P",
-                    "awayScore": "P",
-                    "awayTeam": "Croft Juniors 2013 U12 Royals",
-                    "division": "Under 12 Division 13"
-                },
                 {
                     "fixtureDateTime": "20\/12\/26 10:30",
                     "homeTeam": "Hinckley Borough FC U12 Boys",
