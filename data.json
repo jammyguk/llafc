@@ -1,5 +1,5 @@
 {
-    "updated": "2027-01-01 22:12:25 UTC",
+    "updated": "2027-01-01 22:22:45 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -6827,6 +6827,30 @@
                     "location": "ULLESTHORPE PLAYING FIELD",
                     "competition": "Under 12 Division 9",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Leicester St Andrews Junior U12 Corinthi",
+                    "awayTeam": "Asfordby U12 Foxes",
+                    "location": "ST ANDREWS SPORTS CLUB",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Leicester United Football Club U12 Reds",
+                    "awayTeam": "Kirby Muxloe U12 Knights",
+                    "location": "BLABY ROAD PARK",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Stoke Golding U12 Swords",
+                    "awayTeam": "Loughborough Lions AFC U12 Yellows",
+                    "location": "REDMOOR ACADEMY",
+                    "competition": "Under 12 Division 9",
+                    "status": ""
                 }
             ],
             "results": [
@@ -7571,6 +7595,22 @@
                     "location": "ASHBY ROAD PLAYING FIELDS",
                     "competition": "Under 12 Division 10",
                     "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Groby Juniors U12 Gladiators",
+                    "awayTeam": "Allexton &amp; New Parks Junior U12 Hawks",
+                    "location": "Groby Community College LE6 0FP",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 12:30",
+                    "homeTeam": "Kibworth Town U12 Falcons",
+                    "awayTeam": "Dunton &amp; Broughton United Jnrs U12 Jagua",
+                    "location": "Birds Barn, Fleckney Road LE8 0HJ",
+                    "competition": "Under 12 Division 10",
+                    "status": ""
                 }
             ],
             "results": [
@@ -8158,6 +8198,14 @@
                     "homeTeam": "Royce Rangers U12 Raiders",
                     "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
                     "location": "ROYCE RANGERS FC",
+                    "competition": "Under 12 Division 11",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 12:30",
+                    "homeTeam": "Coalville Town Ravens U12 Redwings",
+                    "awayTeam": "North Kilworth Junior &amp; Youth U12 Tigers",
+                    "location": "THE NEWBRIDGE SCHOOL",
                     "competition": "Under 12 Division 11",
                     "status": ""
                 }
@@ -9339,6 +9387,14 @@
                     "homeTeam": "Loughborough Lions AFC U12 Silvers",
                     "awayTeam": "Glenfield United FC U12 Foxes",
                     "location": "Charnwood College LE11 4SQ",
+                    "competition": "Under 12 Division 13",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "14\/03\/27 10:30",
+                    "homeTeam": "Glenfield United FC U12 Foxes",
+                    "awayTeam": "Thurlaston Magpies Junior U12 Falcons",
+                    "location": "BEAUMONT LEYS SCHOOL",
                     "competition": "Under 12 Division 13",
                     "status": ""
                 }
