@@ -1,5 +1,5 @@
 {
-    "updated": "2027-01-02 00:17:10 UTC",
+    "updated": "2027-01-02 00:22:51 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -5189,6 +5189,14 @@
                     "fixtureDateTime": "17\/01\/27 10:30",
                     "homeTeam": "Hinckley Town Juniors U12 Dragons",
                     "awayTeam": "Stoke Golding U12 Dragons",
+                    "location": "CLARENDON PARK",
+                    "competition": "Under 12 Division 7",
+                    "status": "Postponed Match Notes: 14 days Dragons"
+                },
+                {
+                    "fixtureDateTime": "17\/01\/27 10:30",
+                    "homeTeam": "Hinckley Town Juniors U12 Dragons",
+                    "awayTeam": "Thurlaston Magpies Junior U12 Raptors",
                     "location": "CLARENDON PARK",
                     "competition": "Under 12 Division 7",
                     "status": ""
