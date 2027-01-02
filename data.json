@@ -1,5 +1,5 @@
 {
-    "updated": "2027-01-02 00:03:08 UTC",
+    "updated": "2027-01-02 00:17:10 UTC",
     "leagues": {
         "u12-div1": {
             "name": "U12 Div 1 D&J Mobile Catering Ltd",
@@ -4295,6 +4295,14 @@
                 },
                 {
                     "fixtureDateTime": "10\/01\/27 10:30",
+                    "homeTeam": "Anstey Nomads U12 Reds",
+                    "awayTeam": "Fleckney Athletic Junior U12 Foxes",
+                    "location": "BEAUMONT PARK",
+                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
+                    "status": ""
+                },
+                {
+                    "fixtureDateTime": "10\/01\/27 10:30",
                     "homeTeam": "Chetwynd A U12 Cobras",
                     "awayTeam": "Glen Villa Juniors U12 Panthers",
                     "location": "CHETWYND JUNIOR SCHOOL",
@@ -4306,14 +4314,6 @@
                     "homeTeam": "Kibworth Town U12 Eagles",
                     "awayTeam": "Community Football Academy U12",
                     "location": "BIRDS BARN",
-                    "competition": "U12 A.B. WALLACE TROPHIES Div 6",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "10\/01\/27 12:30",
-                    "homeTeam": "Anstey Nomads U12 Reds",
-                    "awayTeam": "Fleckney Athletic Junior U12 Foxes",
-                    "location": "ANSTEY NOMADS FC",
                     "competition": "U12 A.B. WALLACE TROPHIES Div 6",
                     "status": ""
                 },
@@ -8672,14 +8672,6 @@
                     "homeTeam": "Loughborough Dynamo Junior U12 Ambers",
                     "awayTeam": "AFC Barwell U12 Raptors",
                     "location": "NANPANTAN SPORTS GROUND",
-                    "competition": "Under 12 Division 12",
-                    "status": ""
-                },
-                {
-                    "fixtureDateTime": "07\/02\/27 10:30",
-                    "homeTeam": "Lutterworth Town Juniors U12 AFC",
-                    "awayTeam": "Glen Villa Juniors U12 Jaguars",
-                    "location": "MOORBARNS LANE",
                     "competition": "Under 12 Division 12",
                     "status": ""
                 },
